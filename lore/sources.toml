@@ -1,0 +1,244 @@
+# Registry of every text source that feeds the lore map.
+#
+# Each source table points at one file (path) or many files (glob). Fields:
+#   id      unique, stable id; passage ids are "<id>/<work>#<n>"
+#   game    key from [games] below
+#   type    dialogue | text | manual | cluebook | guide | interview | design
+#             dialogue  = NPC conversation
+#             text      = in-game books, scrolls, signs, plaques, intro/endgame text
+#             manual    = documentation shipped in the box (manual, cloth map, lore book)
+#             cluebook  = official Origin hint books
+#             guide     = third-party strategy guides
+#             interview = developer interviews, letters, talks
+#             design    = design docs, cut content, unreleased material
+#   canon   primary (in the game) | official (Origin, outside the game) |
+#           secondary (third party) | developer (designers' own words, not shipped) |
+#           fan (fan-written: chronologies, essays, fan fiction; hidden by default)
+#   parser  how the file is split into passages (see src/lore_parsers.py)
+#   title   display name for single-file sources (globs use the file stem)
+#   origin  who produced the text / transcript, for attribution
+#   url     where it was obtained (REQUIRED for new sources; every passage links back here)
+#   strip   optional list of regexes removed before parsing (OCR page headers etc.)
+
+[games]
+akalabeth = { name = "Akalabeth", order = 0 }
+u1 = { name = "Ultima I", order = 1 }
+u2 = { name = "Ultima II", order = 2 }
+u3 = { name = "Ultima III", order = 3 }
+u4 = { name = "Ultima IV", order = 4 }
+u5 = { name = "Ultima V", order = 5 }
+u6 = { name = "Ultima VI", order = 6 }
+u7 = { name = "Ultima VII", order = 7 }
+u7p2 = { name = "Serpent Isle", order = 8 }
+u8 = { name = "Ultima VIII", order = 9 }
+u9 = { name = "Ultima IX", order = 10 }
+uw1 = { name = "Underworld I", order = 11 }
+uw2 = { name = "Underworld II", order = 12 }
+se = { name = "Savage Empire", order = 13 }
+md = { name = "Martian Dreams", order = 14 }
+meta = { name = "Series-wide", order = 15 }
+
+# ---------------------------------------------------------------- Ultima I-III
+[[source]]
+id = "u1-transcript"
+game = "u1"
+type = "text"
+canon = "primary"
+parser = "caps_sections"
+path = "Original/U1/transcript.md"
+title = "Ultima I transcript"
+origin = "Notable Ultima, The Literal Ultima (Underworld Dragon)"
+url = "http://www.notableultima.com/literal/Transcript_U1.html"
+
+[[source]]
+id = "u2-transcript"
+game = "u2"
+type = "text"
+canon = "primary"
+parser = "caps_sections"
+path = "Original/U2/transcript.md"
+title = "Ultima II transcript"
+origin = "Notable Ultima, The Literal Ultima (Underworld Dragon)"
+url = "http://www.notableultima.com/literal/Transcript_U2.html"
+
+[[source]]
+id = "u3-transcript"
+game = "u3"
+type = "dialogue"
+canon = "primary"
+parser = "caps_sections"
+path = "Original/U3/transcript.md"
+title = "Ultima III transcript"
+origin = "Notable Ultima, The Literal Ultima (Underworld Dragon)"
+url = "http://www.notableultima.com/literal/Transcript_U3.html"
+
+# ---------------------------------------------------------------- Ultima IV
+[[source]]
+id = "u4-dialogue"
+game = "u4"
+type = "dialogue"
+canon = "primary"
+parser = "u4_npcs"
+path = "Original/U4/dialogue.md"
+title = "Ultima IV dialogue"
+origin = "Notable Ultima, The Literal Ultima (Underworld Dragon)"
+url = "http://www.notableultima.com/literal/Transcript_U4.html"
+
+# ---------------------------------------------------------------- Ultima V
+[[source]]
+id = "u5-dialogue"
+game = "u5"
+type = "dialogue"
+canon = "primary"
+parser = "u5_npcs"
+path = "Original/U5/transcript.md"
+title = "Ultima V dialogue"
+origin = "Notable Ultima, The Literal Ultima (Underworld Dragon)"
+url = "http://www.notableultima.com/literal/Transcript_U5.html"
+
+[[source]]
+id = "u5-signs"
+game = "u5"
+type = "text"
+canon = "primary"
+parser = "lines"
+path = "Original/U5/signs.md"
+title = "Ultima V signs"
+origin = "Notable Ultima, The Literal Ultima (Underworld Dragon)"
+url = "http://www.notableultima.com/literal/Signs_U5.html"
+
+# ---------------------------------------------------------------- Ultima VI
+[[source]]
+id = "u6-dialogue"
+game = "u6"
+type = "dialogue"
+canon = "primary"
+parser = "u6_npcs"
+path = "Original/U6/dialogue.md"
+title = "Ultima VI dialogue (partial: 106 of 202 NPCs)"
+origin = "Notable Ultima, The Literal Ultima (Underworld Dragon)"
+url = "http://www.notableultima.com/literal/Transcript_U6.zip"
+
+[[source]]
+id = "u6-books"
+game = "u6"
+type = "text"
+canon = "primary"
+parser = "caps_books"
+path = "Original/U6/books.md"
+title = "Ultima VI books"
+origin = "Notable Ultima, The Literal Ultima (Underworld Dragon)"
+url = "http://www.notableultima.com/literal/Books_U6.html"
+
+[[source]]
+id = "u6-signs"
+game = "u6"
+type = "text"
+canon = "primary"
+parser = "lines"
+path = "Original/U6/signs.md"
+title = "Ultima VI signs"
+origin = "Notable Ultima, The Literal Ultima (Underworld Dragon)"
+url = "http://www.notableultima.com/literal/Signs_U6.html"
+
+# ---------------------------------------------------------------- Ultima VII
+[[source]]
+id = "u7-dialogue"
+game = "u7"
+type = "dialogue"
+canon = "primary"
+parser = "u7_npcs"
+path = "Original/U7/dialogue.md"
+title = "Ultima VII dialogue"
+origin = "Notable Ultima, The Literal Ultima (Underworld Dragon)"
+url = "http://www.notableultima.com/literal/Transcript_U7.zip"
+
+[[source]]
+id = "u7-books"
+game = "u7"
+type = "text"
+canon = "primary"
+parser = "caps_books"
+path = "Original/U7/books.md"
+title = "Ultima VII books"
+origin = "Notable Ultima, The Literal Ultima (Underworld Dragon)"
+url = "http://www.notableultima.com/literal/Books_U7.html"
+
+[[source]]
+id = "u7p2-books"
+game = "u7p2"
+type = "text"
+canon = "primary"
+parser = "caps_books"
+path = "Original/U7P2/books.md"
+title = "Serpent Isle books"
+origin = "Notable Ultima, The Literal Ultima (Underworld Dragon)"
+url = "http://www.notableultima.com/literal/Books_SI.html"
+
+# ---------------------------------------------------------------- Ultima VIII
+[[source]]
+id = "u8-books"
+game = "u8"
+type = "text"
+canon = "primary"
+parser = "whole_file"
+glob = "Original/U8/books/*.md"
+title = "Ultima VIII books"
+origin = "Notable Ultima, The Literal Ultima (Underworld Dragon)"
+url = "http://www.notableultima.com/literal/Books_U8.html"
+
+[[source]]
+id = "u8-dialogue"
+game = "u8"
+type = "dialogue"
+canon = "primary"
+parser = "line_chunks"
+glob = "Original/U8/dialogue/*.txt"
+title = "Ultima VIII dialogue (per-NPC string dumps)"
+origin = "UNKNOWN: not on Notable Ultima (its U8 transcript was never posted). Record where this dump came from."
+url = ""
+
+[[source]]
+id = "u8-manual"
+game = "u8"
+type = "manual"
+canon = "official"
+parser = "prose"
+path = "Original/U8/chronicles.txt"
+title = "The Chronicle of Pagan (manual)"
+origin = "OCR scan; original scan location not recorded yet"
+url = ""
+
+[[source]]
+id = "u8-cluebook"
+game = "u8"
+type = "cluebook"
+canon = "official"
+parser = "prose"
+path = "Original/U8/cluebook.txt"
+title = "Pagan Cluebook (Pentology)"
+origin = "OCR scan; original scan location not recorded yet"
+url = ""
+
+[[source]]
+id = "u8-prima"
+game = "u8"
+type = "guide"
+canon = "secondary"
+parser = "prose"
+path = "Original/U8/prima.txt"
+strip = ['(?im)^.*Pagan:.{0,25}(Strat|Guide|VIII|VITI).*$', '(?im)^.*(Citimate|Cltimate|Ultimate) Strat.*$']
+title = "Prima: The Ultimate Strategy Guide"
+origin = "OCR scan; original scan location not recorded yet"
+url = ""
+
+[[source]]
+id = "u8-lostvale"
+game = "u8"
+type = "design"
+canon = "developer"
+parser = "prose"
+path = "Original/U8/lostvale.txt"
+title = "The Lost Vale (cancelled expansion) design documents"
+origin = "OCR scan; original scan location not recorded yet"
+url = ""

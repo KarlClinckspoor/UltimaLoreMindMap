@@ -5,6 +5,22 @@
 This is a repo that gets the written contents of Ultima games, processes them, and adds wikilinks to the files
 so they can be loaded into a program like [Obsidian](https://obsidian.md).
 
+## Lore map (website)
+
+An interactive map of the lore: topics (characters, places, concepts such as the virtues)
+are nodes that repel each other, and topics mentioned in the same passage attract. Click a
+node to read every passage that mentions it in the side bar, grouped by source (dialogue,
+in-game text, manual, cluebook, guide, interview, design doc), each with a link back to
+where the text came from.
+
+```
+python src/lore_build.py --serve   # build and open http://localhost:8000
+```
+
+Needs Python 3.11+, no extra packages. `dist/index.html` is a self-contained copy to host
+anywhere. Sources live in `lore/sources.toml`, topics in `lore/entities/*.toml`.
+See [docs/ROADMAP.md](docs/ROADMAP.md) for what's covered and the plan for the rest.
+
 ## Contributing
 
 Areas to contribute:

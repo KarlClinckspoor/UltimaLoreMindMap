@@ -1,0 +1,136 @@
+# Lore map roadmap
+
+## Where things stand (draft, Nov 2026)
+
+```
+lore/sources.toml       every text source: game, kind, canon, parser, url, origin
+lore/entities/*.toml    the nodes (core.toml = cross-game, u8.toml = Pagan)
+lore/fetch.toml         web pages to download, with provenance sidecars
+src/lore_parsers.py     one parser per transcript format
+src/lore_build.py       passages -> tagging -> site/data/lore.json + dist/index.html + build/
+src/fetch_sources.py    polite downloader; refuses fan sections unless marked canon = "fan"
+site/index.html         the map (d3-force on canvas, side bar with passages)
+```
+
+`python src/lore_build.py --serve` rebuilds and serves on localhost:8000.
+`dist/index.html` is a single file with the data inlined, so you can host it anywhere.
+
+What's in it: 4,058 passages from 18 sources, of which 2,830 mention at least one of
+234 topics. Coverage by game:
+
+| Game | Dialogue | In-game text | Out of game | Gaps |
+|---|---|---|---|---|
+| U1–U3 | transcripts (1986 remake) | mixed in | — | original-release text, manuals |
+| U4 | chatty NPCs | — | — | shopkeepers, Lord British, Hawkwind, Shrines, Codex, gypsy; manuals |
+| U5 | full | signs | — | books, manuals |
+| U6 | 106 of 202 NPCs | books, signs | — | half the NPCs, manuals |
+| U7 | Notable Ultima transcript | books | — | signs/plaques, cluebook, manual |
+| Serpent Isle | **none** | books | — | all dialogue |
+| U8 | per-NPC string dumps (no structure) | 60 books | manual, cluebook, Prima guide, Lost Vale docs | dialogue structure; origin of the dumps and scans |
+| U9, UW1, UW2, SE, MD | **none** | **none** | — | everything |
+
+## Rules for adding anything
+
+1. **Every source has a URL or a written origin.** Add `url` (and `origin`) in
+   `lore/sources.toml`. Passages show it as "source ↗"; sources without one show
+   "source location not recorded" in orange, so gaps stay visible.
+2. **Downloads go through `src/fetch_sources.py`.** It writes `<file>.source.json` with the
+   URL, retrieval time and a sha256 of what came back.
+3. **Canon is explicit.** `primary` (in the game) · `official` (Origin, outside the game:
+   manuals, cluebooks) · `secondary` (third party: Prima, *The Avatar Adventures*) ·
+   `developer` (interviews, design docs, cut content) · `fan` (chronologies, essays, fan
+   fiction). Fan material is hidden by default in the map, and the fetcher refuses known
+   fan sections (Notable Ultima's history/rhetorical/trivia/FAQ/personal/collectibles
+   notebooks, Codex news posts) unless the entry says `canon = "fan"`.
+4. **Don't edit transcripts to fix tagging.** Use `strip` (in sources.toml) for OCR junk
+   and `lore/overrides.toml` for tag fixes:
+   ```toml
+   [[override]]
+   source = "u8-books"
+   contains = "Kalen preached"
+   add = ["kalen"]
+   remove = ["earth-element"]
+   ```
+
+## Phase 0: housekeeping (first)
+
+- [ ] Write down where these came from: `Original/U8/dialogue/*` (Notable Ultima never posted
+      a U8 transcript), `chronicles.txt`, `cluebook.txt`, `prima.txt`, `lostvale.txt`.
+- [ ] Run `python src/fetch_sources.py --only nu-` on your machine (this cloud workspace
+      can't reach notableultima.com) and diff `raw/notableultima/` against `Original/`. Then
+      every Literal Ultima file has byte-level provenance.
+- [ ] Classify the 50-odd `type = "name"` entries in `lore/entities/u8.toml` (they show grey).
+- [ ] Go through `build/candidates.tsv`: frequent capitalised words that no entity covers yet,
+      with per-game counts. Top real hits today: Stencil (hero of the Prima guide's story sections),
+      Sprellic, Owen, Owings, Hierophant, Chaos. Most of the rest is noise.
+- [ ] Add `lore/entities/u4.toml` … `u7.toml`. Quick start: make every dialogue speaker a
+      `character` (the parsers already know who speaks), then curate.
+
+## Phase 1: complete the in-game text, game by game
+
+Two routes, in order of preference:
+**(a) extract from your own game files**, which is complete and lets you record exactly what
+was extracted from which file; **(b) fan transcripts**, which are faster but often incomplete.
+
+| Game | Best route | Fallback / extra |
+|---|---|---|
+| U1, U2 | Your decompilations: pull strings from the original release (Notable Ultima's U1 is from the 1986 remake) | Notable Ultima transcripts (have) |
+| U3 | Notable Ultima (have) | Data files listed on the Codex research page |
+| U4 | Data files cover what the transcript lacks (`*.ULT`, `LOOK2.DAT`, shopkeepers, gypsy, signs, end-game text). See Codex "Research tips and resources" | Codex U4 transcript |
+| U5 | Notable Ultima (have) + books | Codex U5 transcript |
+| U6 | Codex U6 transcript, complete, done with the Nuvie team → `fetch.toml: codex-u6-transcript` | your U6 port / U6Edit for books & signs |
+| U7 / Forge of Virtue | Exult `ucxt -a -bg -fs > u7.uc` from your game copy: every conversation with its conditions | Notable Ultima transcript (have); Codex U7 books + signs/plaques pages |
+| Serpent Isle | `ucxt -a -si -fs` (Codex says the SI transcript is too long for a wiki page) | — |
+| U8 | Re-extract from `static/eusecode.flx`. Your U8 port or ScummVM's U8 engine knows the usecode, and `ucxt -u8` exists (experimental). Gives NPC + keyword structure so dialogue stops being bare string dumps | current dumps |
+| U8 Lost Vale | Codex post (Feb 2025) on a recovered Lost Vale usecode snapshot → `design`/`developer` | `lostvale.txt` (have) |
+| U9 | Codex U9 transcript (Forgotten World team) + U9 books page | Parables of Virtue (from the U9 website, kept in Prima's guide) as `official` |
+| UW1, UW2 | `STRINGS.PAK` + `CNV.ARK` from your copy. You have the Underworld editor; also UWXtract, SiENcE's `ultima_underworld_tools` | Codex "Ultima Underworld strings" page |
+| Savage Empire, Martian Dreams | Nuvie / your U6 tooling (same engine) | Codex transcripts and MD books page |
+
+For each new format: add a parser to `src/lore_parsers.py` (they're 10–30 lines each),
+an entry to `sources.toml`, run the build, check `build/report.md`.
+
+Parser notes:
+- **ucxt output**: split by function; `say("...")` / `message("...")` are the lines, and
+  `case "keyword"` is the topic. Map function numbers to NPC names via Exult's NPC list.
+- **U9 transcript**: speakers and trigger names are inline; make the Avatar's own lines a
+  separate speaker so they don't swamp co-occurrence.
+- **UW strings**: block = NPC conversation; keep block number in the passage id.
+
+## Phase 2: outside the game
+
+| Kind | Where | Notes |
+|---|---|---|
+| Manuals (cloth-map lore books, e.g. U4 *History of Britannia* / *Book of Mystic Wisdom*, U7 *Book of Fellowship*, MD *Time Travel*, U9 *Journal*) | replacementdocs, MOCAGH (mocagh.org PDFs), Pix's Origin Adventures scans, Codex manual pages | OCR (ocrmypdf/tesseract) → `prose` parser + `strip` patterns. canon `official`. Store the scan URL. |
+| Cluebooks (Origin) | same sites; Pix has reviewed most of them | canon `official`. The in-universe framing (Remvatos in U8, Tyball in UW2) is lore in itself. |
+| Strategy guides (Prima etc.) | your copies | canon `secondary` |
+| Interviews | Codex "Richard Garriott interviews" index; ultimacodex.com/archive/ftp/text/intrview/ (old interview texts, incl. Looking Glass on UW2); Codex interviews with Brian Martin, Bill Randolph | new parser that splits by Q/A; speaker = interviewee; canon `developer` |
+| Design docs | Codex gallery / Origin Museum (U7, MD design docs; U9 plot drafts by Ed del Castillo and Bob White) | mostly images → OCR; canon `developer` |
+
+Copyright note: the repo is public. Game transcripts have been public for decades, but
+full OCR of a commercial book (Prima, *The Avatar Adventures*) is a bigger step.
+Consider keeping those texts in a private submodule or local-only folder (the build
+already skips missing files with a warning) and publishing only the map built from them.
+
+## Phase 3: better tagging
+
+- **Scoped entities.** `games = [...]` already stops "Earth" (element, U8) from matching
+  the planet elsewhere. Use the same for homonyms across games.
+- **Speaker auto-tag.** Dialogue passages are tagged with their speaker even when the name
+  isn't in the text. Keep NPC names consistent with entity names/aliases.
+- **Typed relations (optional).** `lore/relations.toml` (`lithos --titan-of--> earth-element`,
+  `mordea --rules--> tenebrae`) drawn as a second edge style, separate from co-occurrence.
+- **One registry for both outputs.** Point the existing Obsidian wikilink script at
+  `lore/entities/*.toml` instead of `wordlists/u8/manual_additions.txt`.
+- **Noise control.** The co-occurrence window is the passage, so passage size matters.
+  U8 dialogue is chunked to 8 lines; once real structure exists (Phase 1), use one
+  passage per keyword answer.
+
+## Phase 4: the site
+
+- [ ] Full-text search over passages, not just topic names.
+- [ ] A "between A and B" view (pick two topics → shared passages), already in the
+      side bar via the "Linked with" chips, could also be a URL.
+- [ ] Group or colour by game; timeline strip ordered by game.
+- [ ] Split data per game and lazy-load passages once the corpus passes ~10 MB.
+- [ ] GitHub Pages: a workflow that runs `python src/lore_build.py` and publishes `dist/`.

@@ -1,0 +1,745 @@
+# Ultima VIII: Pagan. Seeded from wordlists/u8/manual_additions.txt (typos folded
+# into aliases, dev names and spell syllables dropped). Entries typed "name" still
+# need classifying. Format: see core.toml.
+
+# ---------------------------------------------------------------- the world
+[pagan]
+name = "Pagan"
+type = "place"
+games = ["u8", "meta"]
+
+[pagans]
+name = "Pagans"
+type = "group"
+games = ["u8"]
+
+[tenebrae]
+name = "Tenebrae"
+type = "place"
+
+[plateau]
+name = "Plateau"
+type = "place"
+games = ["u8"]
+
+[cemetery]
+name = "Cemetery"
+type = "place"
+games = ["u8"]
+
+[catacombs]
+name = "Catacombs"
+type = "place"
+aliases = ["Lower Catacombs"]
+games = ["u8"]
+
+[argentrock]
+name = "Argentrock Isle"
+type = "place"
+aliases = ["Argentrock"]
+
+[enclave]
+name = "Sorcerer's Enclave"
+type = "place"
+aliases = ["Sorcerers Enclave", "Enclave"]
+games = ["u8"]
+
+[windy-point]
+name = "Windy Point"
+type = "place"
+
+[pit-of-death]
+name = "Pit of Death"
+type = "place"
+
+[carthax-lake]
+name = "Carthax Lake"
+type = "place"
+aliases = ["Carthax"]
+
+[morgaelin]
+name = "Morgaelin"
+type = "place"
+
+[hall-mountain-king]
+name = "Hall of the Mountain King"
+type = "place"
+
+[vengeance-bay]
+name = "Vengeance Bay"
+type = "place"
+
+[temple-flowing-waters]
+name = "Temple of Flowing Waters"
+type = "place"
+
+[netherworld]
+name = "Netherworld"
+type = "place"
+
+[lost-vale]
+name = "Lost Vale"
+type = "place"
+
+[pentagram]
+name = "Pentagram"
+type = "place"
+aliases = ["pentagram"]
+games = ["u8"]
+
+# ---------------------------------------------------------------- Titans & gods
+[titans]
+name = "Titans"
+type = "deity"
+aliases = ["Titan", "Elemental Titans", "Elementals"]
+games = ["u8", "meta"]
+
+[lithos]
+name = "Lithos"
+type = "deity"
+aliases = ["Mountain King", "Elemental of Earth", "Titan of Earth"]
+
+[hydros]
+name = "Hydros"
+type = "deity"
+aliases = ["Elemental of Water", "Titan of Water"]
+
+[stratos]
+name = "Stratos"
+type = "deity"
+aliases = ["Elemental of Air", "Titan of Air"]
+
+[pyros]
+name = "Pyros"
+type = "deity"
+aliases = ["Lord of Flame", "Elemental of Fire", "Titan of Fire"]
+
+[mystic-voice]
+name = "Mystic Voice"
+type = "character"
+
+[zealan-deities]
+name = "Ancient Ones"
+type = "deity"
+games = ["u8"]
+
+[amoras]
+name = "Amoras"
+type = "deity"
+
+[odion]
+name = "Odion"
+type = "deity"
+
+[apathas]
+name = "Apathas"
+type = "deity"
+
+[remvatos]
+name = "Remvatos"
+type = "deity"
+aliases = ["The Observer"]
+
+[khumash-gor]
+name = "Khumash-Gor"
+type = "character"
+aliases = ["Khumash Gor", "Khumash"]
+
+# ---------------------------------------------------------------- elements (u8 only)
+[earth-element]
+name = "Earth (element)"
+type = "concept"
+aliases = ["Earth"]
+games = ["u8"]
+
+[water-element]
+name = "Water (element)"
+type = "concept"
+aliases = ["Water", "Seas"]
+games = ["u8"]
+
+[air-element]
+name = "Air (element)"
+type = "concept"
+aliases = ["Air", "Wind"]
+games = ["u8"]
+
+[fire-element]
+name = "Fire (element)"
+type = "concept"
+aliases = ["Flame", "Fire"]
+games = ["u8"]
+
+# ---------------------------------------------------------------- schools of magic
+[necromancy]
+name = "Necromancy"
+type = "concept"
+aliases = ["Necromancer", "Necromancers", "Necromantic", "Necromatic"]
+games = ["u8"]
+
+[tempestry]
+name = "Tempestry"
+type = "concept"
+aliases = ["Tempest", "Tempests", "Tempestual"]
+games = ["u8"]
+
+[theurgy]
+name = "Theurgy"
+type = "concept"
+aliases = ["Theurgist", "Theurgists"]
+games = ["u8"]
+
+[sorcery]
+name = "Sorcery"
+type = "concept"
+aliases = ["Sorcerer", "Sorcerers", "Master Sorcerer"]
+games = ["u8"]
+
+[thaumaturgy]
+name = "Thaumaturgy"
+type = "concept"
+aliases = ["Thaumaturge", "Thaumaturges"]
+games = ["u8"]
+
+[reagents]
+name = "Reagents"
+type = "concept"
+games = ["u8"]
+
+[truename]
+name = "Truename"
+type = "concept"
+
+[zealans]
+name = "Zealans"
+type = "group"
+aliases = ["Zealan"]
+
+[acolytes]
+name = "Acolytes"
+type = "group"
+aliases = ["Acolyte", "First Acolyte", "Acoytes"]
+games = ["u8"]
+
+# ---------------------------------------------------------------- history
+[first-epoch]
+name = "First Epoch"
+type = "event"
+
+[second-epoch]
+name = "Second Epoch"
+type = "event"
+
+[third-epoch]
+name = "Third Epoch"
+type = "event"
+
+[fourth-epoch]
+name = "Fourth Epoch"
+type = "event"
+
+[ceremony-of-bonding]
+name = "Ceremony of Bonding"
+type = "event"
+
+[ritual-of-summoning]
+name = "Ritual of Summoning"
+type = "event"
+
+[times-of-day]
+name = "Times of day"
+type = "concept"
+aliases = ["Bloodwatch", "Firstebb", "Daytide", "Threemoons", "Lastebb"]
+games = ["u8"]
+
+[ring-names]
+name = "Aphelion / Mesostel / Perivolcan"
+type = "concept"
+aliases = ["Aphelion", "Mesostel", "Perivolcan"]
+
+# ---------------------------------------------------------------- items
+[blackrock]
+name = "Blackrock"
+type = "item"
+aliases = ["blackrock"]
+
+[obsidian]
+name = "Obsidian"
+type = "item"
+aliases = ["obsidian", "Osidian"]
+games = ["u8"]
+
+[slayer]
+name = "Slayer"
+type = "item"
+games = ["u8"]
+
+[tongue-of-flame]
+name = "Tongue of Flame"
+type = "item"
+
+[heart-of-earth]
+name = "Heart of Earth"
+type = "item"
+
+[breath-of-wind]
+name = "Breath of Wind"
+type = "item"
+
+[tear-of-the-seas]
+name = "Tear of the Seas"
+type = "item"
+
+[skull-of-quakes]
+name = "Skull of Quakes"
+type = "item"
+
+[blackmoor]
+name = "Blackmoor"
+type = "item"
+
+[blackwine]
+name = "Blackwine"
+type = "item"
+
+# ---------------------------------------------------------------- creatures
+[kith]
+name = "Kith"
+type = "creature"
+games = ["u8"]
+
+[torax]
+name = "Torax"
+type = "creature"
+aliases = ["Toraxen", "Toraxes", "torax", "toraxen"]
+
+[troll]
+name = "Troll"
+type = "creature"
+aliases = ["Trolls"]
+games = ["u8"]
+
+[changeling]
+name = "Changeling"
+type = "creature"
+games = ["u8"]
+
+[seeker]
+name = "Seeker"
+type = "creature"
+games = ["u8"]
+
+[aerial-servant]
+name = "Aerial Servant"
+type = "creature"
+
+[daemon]
+name = "Daemon"
+type = "creature"
+aliases = ["Daemons"]
+games = ["u8"]
+
+[ghost]
+name = "Ghost"
+type = "creature"
+games = ["u8"]
+
+[ghoul]
+name = "Ghoul"
+type = "creature"
+aliases = ["Ghouls"]
+games = ["u8"]
+
+[lurker]
+name = "Lurker"
+type = "creature"
+
+[skeleton-warrior]
+name = "Skeleton Warrior"
+type = "creature"
+
+[golem]
+name = "Golem"
+type = "creature"
+aliases = ["Golems"]
+games = ["u8"]
+
+# ---------------------------------------------------------------- characters (speaking NPCs)
+[mordea]
+name = "Mordea"
+type = "character"
+aliases = ["Lady Mordea"]
+
+[beren]
+name = "Beren"
+type = "character"
+
+[aramina]
+name = "Aramina"
+type = "character"
+
+[bentic]
+name = "Bentic"
+type = "character"
+aliases = ["Bentac", "Ventac"]
+
+[mythran]
+name = "Mythran"
+type = "character"
+
+[malchir]
+name = "Malchir"
+type = "character"
+
+[vividos]
+name = "Vividos"
+type = "character"
+
+[stellos]
+name = "Stellos"
+type = "character"
+
+[salkind]
+name = "Salkind"
+type = "character"
+
+[devon]
+name = "Devon"
+type = "character"
+
+[darion]
+name = "Darion"
+type = "character"
+
+[cyrrus]
+name = "Cyrrus"
+type = "character"
+
+[gwillim]
+name = "Gwillim"
+type = "character"
+aliases = ["Gwilliam"]
+
+[jenna]
+name = "Jenna"
+type = "character"
+
+[kilandra]
+name = "Kilandra"
+type = "character"
+
+[mentar]
+name = "Mentar"
+type = "character"
+
+[orlok]
+name = "Orlok"
+type = "character"
+
+[rhian]
+name = "Rhian"
+type = "character"
+
+[shaana]
+name = "Shaana"
+type = "character"
+
+[tallon]
+name = "Tallon"
+type = "character"
+
+[tarna]
+name = "Tarna"
+type = "character"
+
+[torwin]
+name = "Torwin"
+type = "character"
+
+[vardion]
+name = "Vardion"
+type = "character"
+
+[xavier]
+name = "Xavier"
+type = "character"
+
+[bane]
+name = "Bane"
+type = "character"
+games = ["u8"]
+
+[cardas]
+name = "Cardas"
+type = "character"
+
+[corinth]
+name = "Corinth"
+type = "character"
+
+[daemos]
+name = "Daemos"
+type = "character"
+
+[emrichol]
+name = "Emrichol"
+type = "character"
+
+[gorgrond]
+name = "Gorgrond"
+type = "character"
+
+[korick]
+name = "Korick"
+type = "character"
+
+[kothius]
+name = "Kothius"
+type = "character"
+
+# ---------------------------------------------------------------- characters (mentioned)
+[lothian]
+name = "Lothian"
+type = "character"
+
+[moriens]
+name = "Moriens"
+type = "character"
+
+[kalen]
+name = "Kalen"
+type = "character"
+
+[toran]
+name = "Toran"
+type = "character"
+
+[elsmil]
+name = "Elsmil"
+type = "character"
+
+[galious]
+name = "Galious"
+type = "character"
+
+[corodin]
+name = "Corodin"
+type = "character"
+
+[yevaud]
+name = "Yevaud"
+type = "character"
+
+[knarl]
+name = "Knarl"
+type = "character"
+
+[lleu]
+name = "Lleu"
+type = "character"
+
+[celidia]
+name = "Celidia"
+type = "character"
+
+[keldan]
+name = "Keldan"
+type = "character"
+
+[treal]
+name = "Treal"
+type = "character"
+
+[kean]
+name = "Kean"
+type = "character"
+aliases = ["Lord Kean"]
+
+[veras]
+name = "Veras"
+type = "character"
+
+[brogdan]
+name = "Brogdan"
+type = "character"
+
+# ---------------------------------------------------------------- unclassified (from the wordlist)
+[alain]
+name = "Alain"
+type = "name"
+
+[arianna]
+name = "Arianna"
+type = "name"
+
+[armin]
+name = "Armin"
+type = "name"
+
+[aren]
+name = "Aren"
+type = "name"
+
+[bentos]
+name = "Bentos"
+type = "name"
+
+[brandem]
+name = "Brandem"
+type = "name"
+
+[bulgie]
+name = "Bulgie"
+type = "name"
+
+[cekar]
+name = "Cekar"
+type = "name"
+
+[dibeyer]
+name = "Dibeyer"
+type = "name"
+
+[doloras]
+name = "Doloras"
+type = "name"
+
+[dungbreath]
+name = "Dungbreath"
+type = "name"
+
+[elaina]
+name = "Elaina"
+type = "name"
+
+[elise]
+name = "Elise"
+type = "name"
+
+[felicitar]
+name = "Felicitar"
+type = "name"
+
+[forencia]
+name = "Forencia"
+type = "name"
+
+[freut]
+name = "Freut"
+type = "name"
+
+[graner]
+name = "Graner"
+type = "name"
+
+[jaynela]
+name = "Jaynela"
+type = "name"
+
+[jely]
+name = "Jely"
+type = "name"
+
+[karpese]
+name = "Karpese"
+type = "name"
+
+[kram]
+name = "Kram"
+type = "name"
+
+[maedron]
+name = "Maedron"
+type = "name"
+
+[mandril]
+name = "Mandril"
+type = "name"
+
+[mordra]
+name = "Mordra"
+type = "name"
+
+[morduin]
+name = "Morduin"
+type = "name"
+
+[nadayr]
+name = "Nadayr"
+type = "name"
+
+[nehdra]
+name = "Nehdra"
+type = "name"
+
+[nobbit]
+name = "Nobbit"
+type = "name"
+
+[nolandru]
+name = "Nolandru"
+type = "name"
+
+[pedert]
+name = "Pedert"
+type = "name"
+
+[pellgun]
+name = "Pellgun"
+type = "name"
+
+[prevan]
+name = "Prevan"
+type = "name"
+
+[sabriane]
+name = "Sabriane"
+type = "name"
+
+[sladek]
+name = "Sladek"
+type = "name"
+
+[strem]
+name = "Strem"
+type = "name"
+
+[sysaphus]
+name = "Sysaphus"
+type = "name"
+
+[timyra]
+name = "Timyra"
+type = "name"
+
+[toliver]
+name = "Toliver"
+type = "name"
+
+[tordaem]
+name = "Tordaem"
+type = "name"
+
+[trecian]
+name = "Trecian"
+type = "name"
+
+[trixter]
+name = "Trixter"
+type = "name"
+
+[varkus]
+name = "Varkus"
+type = "name"
+
+[vintros]
+name = "Vintros"
+type = "name"
+
+[vittek]
+name = "Vittek"
+type = "name"
+
+[yradan]
+name = "Yradan"
+type = "name"

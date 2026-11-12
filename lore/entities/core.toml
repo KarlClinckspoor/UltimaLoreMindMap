@@ -1,0 +1,343 @@
+# Cross-game entities. Each table is one node in the map.
+#
+#   name     display name (also matched in text)
+#   type     character | place | deity | concept | group | creature | item | event | name
+#            ("name" = known proper noun not yet classified; shows grey in the map)
+#   aliases  other spellings / titles that should count as the same node
+#   games    restrict matching to these games (omit = all games)
+#   ci       case-insensitive matching (default false; use only for distinctive words)
+#   exclude  regexes; a match whose surrounding sentence hits one of these is ignored
+#
+# Keep ids lowercase-with-dashes; they are permanent (used in overrides and URLs).
+
+# ---------------------------------------------------------------- the Avatar & rulers
+[avatar]
+name = "Avatar"
+type = "character"
+aliases = ["the Avatar", "Stranger from Another World"]
+
+[lord-british]
+name = "Lord British"
+type = "character"
+aliases = ["British", "Cantabrigian"]
+
+[guardian]
+name = "Guardian"
+type = "deity"
+aliases = ["the Guardian"]
+
+[blackthorn]
+name = "Blackthorn"
+type = "character"
+aliases = ["Lord Blackthorn"]
+
+[mondain]
+name = "Mondain"
+type = "character"
+
+[minax]
+name = "Minax"
+type = "character"
+
+[exodus]
+name = "Exodus"
+type = "character"
+exclude = ["(?i)book of exodus"]
+
+[time-lord]
+name = "Time Lord"
+type = "character"
+
+# ---------------------------------------------------------------- companions
+[iolo]
+name = "Iolo"
+type = "character"
+
+[shamino]
+name = "Shamino"
+type = "character"
+
+[dupre]
+name = "Dupre"
+type = "character"
+
+[geoffrey]
+name = "Geoffrey"
+type = "character"
+
+[jaana]
+name = "Jaana"
+type = "character"
+
+[julia]
+name = "Julia"
+type = "character"
+
+[katrina]
+name = "Katrina"
+type = "character"
+
+[mariah]
+name = "Mariah"
+type = "character"
+
+[sentri]
+name = "Sentri"
+type = "character"
+
+[gwenno]
+name = "Gwenno"
+type = "character"
+
+[spark]
+name = "Spark"
+type = "character"
+games = ["u7", "u7p2"]
+
+[tseramed]
+name = "Tseramed"
+type = "character"
+
+[batlin]
+name = "Batlin"
+type = "character"
+
+[hawkwind]
+name = "Hawkwind"
+type = "character"
+
+[nystul]
+name = "Nystul"
+type = "character"
+
+[chuckles]
+name = "Chuckles"
+type = "character"
+
+[erethian]
+name = "Erethian"
+type = "character"
+
+[arcadion]
+name = "Arcadion"
+type = "character"
+
+[dracothraxus]
+name = "Dracothraxus"
+type = "creature"
+
+# ---------------------------------------------------------------- virtues & principles
+[honesty]
+name = "Honesty"
+type = "concept"
+ci = true
+games = ["u4", "u5", "u6", "u7", "u7p2", "u9", "uw1", "uw2", "meta"]
+
+[compassion]
+name = "Compassion"
+type = "concept"
+ci = true
+games = ["u4", "u5", "u6", "u7", "u7p2", "u9", "uw1", "uw2", "meta"]
+
+[valor]
+name = "Valor"
+type = "concept"
+ci = true
+games = ["u4", "u5", "u6", "u7", "u7p2", "u9", "uw1", "uw2", "meta"]
+
+[justice]
+name = "Justice"
+type = "concept"
+ci = true
+games = ["u4", "u5", "u6", "u7", "u7p2", "u9", "uw1", "uw2", "meta"]
+
+[sacrifice]
+name = "Sacrifice"
+type = "concept"
+ci = true
+games = ["u4", "u5", "u6", "u7", "u7p2", "u9", "uw1", "uw2", "meta"]
+
+[honor]
+name = "Honor"
+type = "concept"
+aliases = ["Honour"]
+ci = true
+games = ["u4", "u5", "u6", "u7", "u7p2", "u9", "uw1", "uw2", "meta"]
+
+[spirituality]
+name = "Spirituality"
+type = "concept"
+ci = true
+games = ["u4", "u5", "u6", "u7", "u7p2", "u9", "uw1", "uw2", "meta"]
+
+[humility]
+name = "Humility"
+type = "concept"
+ci = true
+games = ["u4", "u5", "u6", "u7", "u7p2", "u9", "uw1", "uw2", "meta"]
+
+[truth]
+name = "Truth"
+type = "concept"
+games = ["u4", "u5", "u6", "u7", "u7p2", "u9", "uw1", "uw2", "meta"]
+
+[love]
+name = "Love"
+type = "concept"
+games = ["u4", "u5", "u6", "u7", "u7p2", "u9", "uw1", "uw2", "meta"]
+
+[courage]
+name = "Courage"
+type = "concept"
+games = ["u4", "u5", "u6", "u7", "u7p2", "u9", "uw1", "uw2", "meta"]
+
+[virtues]
+name = "Eight Virtues"
+type = "concept"
+aliases = ["Virtues", "Virtue"]
+
+[codex]
+name = "Codex of Ultimate Wisdom"
+type = "item"
+aliases = ["Codex"]
+
+[stygian-abyss]
+name = "Stygian Abyss"
+type = "place"
+aliases = ["Great Stygian Abyss", "the Abyss"]
+
+[ankh]
+name = "Ankh"
+type = "item"
+
+[moongates]
+name = "Moongates"
+type = "concept"
+aliases = ["Moongate", "moongate", "moongates"]
+
+[shrines]
+name = "Shrines"
+type = "place"
+aliases = ["Shrine", "shrine"]
+
+[gem-of-immortality]
+name = "Gem of Immortality"
+type = "item"
+aliases = ["evil gem"]
+
+# ---------------------------------------------------------------- groups
+[fellowship]
+name = "Fellowship"
+type = "group"
+aliases = ["The Fellowship"]
+games = ["u7", "u7p2", "u8", "u9", "meta"]
+
+[triad]
+name = "Triad of Inner Strength"
+type = "concept"
+aliases = ["Triad"]
+
+[shadowlords]
+name = "Shadowlords"
+type = "group"
+aliases = ["Shadowlord"]
+
+[gargoyles]
+name = "Gargoyles"
+type = "group"
+aliases = ["Gargoyle", "gargoyle", "gargoyles", "Gargish"]
+
+[black-gate]
+name = "Black Gate"
+type = "item"
+
+# ---------------------------------------------------------------- places
+[sosaria]
+name = "Sosaria"
+type = "place"
+
+[britannia]
+name = "Britannia"
+type = "place"
+aliases = ["Britannian", "Britannians"]
+
+[britain]
+name = "Britain"
+type = "place"
+games = ["u3", "u4", "u5", "u6", "u7", "u7p2", "u9", "uw1", "uw2"]
+
+[castle-british]
+name = "Castle British"
+type = "place"
+
+[trinsic]
+name = "Trinsic"
+type = "place"
+
+[minoc]
+name = "Minoc"
+type = "place"
+
+[yew]
+name = "Yew"
+type = "place"
+
+[moonglow]
+name = "Moonglow"
+type = "place"
+
+[skara-brae]
+name = "Skara Brae"
+type = "place"
+
+[jhelom]
+name = "Jhelom"
+type = "place"
+
+[vesper]
+name = "Vesper"
+type = "place"
+
+[magincia]
+name = "Magincia"
+type = "place"
+
+[buccaneers-den]
+name = "Buccaneer's Den"
+type = "place"
+aliases = ["Buccaneers Den"]
+
+[cove]
+name = "Cove"
+type = "place"
+games = ["u4", "u5", "u6", "u7", "u9"]
+
+[paws]
+name = "Paws"
+type = "place"
+games = ["u4", "u5", "u6", "u7", "u9"]
+
+[serpents-hold]
+name = "Serpent's Hold"
+type = "place"
+
+[empath-abbey]
+name = "Empath Abbey"
+type = "place"
+
+[lycaeum]
+name = "Lycaeum"
+type = "place"
+
+[isle-of-fire]
+name = "Isle of Fire"
+type = "place"
+
+[serpent-isle]
+name = "Serpent Isle"
+type = "place"
+
+[underworld]
+name = "Underworld"
+type = "place"
+games = ["u5", "u6", "uw1", "uw2"]

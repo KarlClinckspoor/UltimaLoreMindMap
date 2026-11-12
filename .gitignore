@@ -1,3 +1,7 @@
 .obsidian/
 .venv/
 .idea/
+build/
+dist/
+site/data/
+__pycache__/

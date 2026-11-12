@@ -1,0 +1,177 @@
+# Web pages to download with src/fetch_sources.py. Every download gets a
+# <out>.source.json sidecar with the URL and retrieval date.
+#
+#   id     unique
+#   url    the page as a reader would open it (this is what gets credited)
+#   kind   html | mediawiki (fetched with ?action=raw) | zip | text
+#   out    where to write the text (under raw/, which stays out of Original/)
+#   canon  primary | official | secondary | developer | fan
+#   note   anything a future reader should know (completeness, known issues)
+#
+# Pages marked "verify" were inferred from Codex cross-links; check they exist.
+# Notable Ultima's other notebooks (history, rhetorical, trivia, FAQ, personal,
+# collectibles) are fan-written and are refused by the fetcher unless canon = "fan".
+
+# ------------------------------------------------- Notable Ultima: The Literal Ultima
+# Already in Original/ (same text); re-fetching gives byte-level provenance.
+[[fetch]]
+id = "nu-u1"
+url = "http://www.notableultima.com/literal/Transcript_U1.html"
+out = "raw/notableultima/Transcript_U1.txt"
+canon = "primary"
+note = "From the 1986 remake, not the 1981 original (per Ultima Codex)."
+
+[[fetch]]
+id = "nu-u2"
+url = "http://www.notableultima.com/literal/Transcript_U2.html"
+out = "raw/notableultima/Transcript_U2.txt"
+canon = "primary"
+
+[[fetch]]
+id = "nu-u3"
+url = "http://www.notableultima.com/literal/Transcript_U3.html"
+out = "raw/notableultima/Transcript_U3.txt"
+canon = "primary"
+
+[[fetch]]
+id = "nu-u4"
+url = "http://www.notableultima.com/literal/Transcript_U4.html"
+out = "raw/notableultima/Transcript_U4.txt"
+canon = "primary"
+note = "Chatty NPCs only; no shopkeepers, Lord British, Hawkwind or Shrines."
+
+[[fetch]]
+id = "nu-u5"
+url = "http://www.notableultima.com/literal/Transcript_U5.html"
+out = "raw/notableultima/Transcript_U5.txt"
+canon = "primary"
+
+[[fetch]]
+id = "nu-u6"
+url = "http://www.notableultima.com/literal/Transcript_U6.zip"
+kind = "zip"
+out = "raw/notableultima/Transcript_U6.txt"
+canon = "primary"
+note = "About half the NPCs. Superseded by the Ultima Codex U6 transcript below."
+
+[[fetch]]
+id = "nu-u7"
+url = "http://www.notableultima.com/literal/Transcript_U7.zip"
+kind = "zip"
+out = "raw/notableultima/Transcript_U7.txt"
+canon = "primary"
+
+[[fetch]]
+id = "nu-signs-u5"
+url = "http://www.notableultima.com/literal/Signs_U5.html"
+out = "raw/notableultima/Signs_U5.txt"
+canon = "primary"
+
+[[fetch]]
+id = "nu-signs-u6"
+url = "http://www.notableultima.com/literal/Signs_U6.html"
+out = "raw/notableultima/Signs_U6.txt"
+canon = "primary"
+
+[[fetch]]
+id = "nu-books-u6"
+url = "http://www.notableultima.com/literal/Books_U6.html"
+out = "raw/notableultima/Books_U6.txt"
+canon = "primary"
+
+[[fetch]]
+id = "nu-books-u7"
+url = "http://www.notableultima.com/literal/Books_U7.html"
+out = "raw/notableultima/Books_U7.txt"
+canon = "primary"
+
+[[fetch]]
+id = "nu-books-si"
+url = "http://www.notableultima.com/literal/Books_SI.html"
+out = "raw/notableultima/Books_SI.txt"
+canon = "primary"
+
+[[fetch]]
+id = "nu-books-u8"
+url = "http://www.notableultima.com/literal/Books_U8.html"
+out = "raw/notableultima/Books_U8.txt"
+canon = "primary"
+note = "69 texts; the page groups some scrolls together."
+
+# ------------------------------------------------- Ultima Codex wiki (MediaWiki, fetched raw)
+[[fetch]]
+id = "codex-u6-transcript"
+url = "https://wiki.ultimacodex.com/wiki/Ultima_VI_transcript"
+kind = "mediawiki"
+out = "raw/codex/Ultima_VI_transcript.txt"
+canon = "primary"
+note = "Complete (all 202 NPCs), produced with the Nuvie team."
+
+[[fetch]]
+id = "codex-u9-transcript"
+url = "https://wiki.ultimacodex.com/wiki/Ultima_IX_transcript"
+kind = "mediawiki"
+out = "raw/codex/Ultima_IX_transcript.txt"
+canon = "primary"
+note = "Produced by the Forgotten World team; includes variables/triggers."
+
+[[fetch]]
+id = "codex-u9-books"
+url = "https://wiki.ultimacodex.com/wiki/Ultima_IX_books"
+kind = "mediawiki"
+out = "raw/codex/Ultima_IX_books.txt"
+canon = "primary"
+
+[[fetch]]
+id = "codex-u7-books"
+url = "https://wiki.ultimacodex.com/wiki/Ultima_VII_Books"
+kind = "mediawiki"
+out = "raw/codex/Ultima_VII_Books.txt"
+canon = "primary"
+
+[[fetch]]
+id = "codex-md-books"
+url = "https://wiki.ultimacodex.com/wiki/Martian_Dreams_books"
+kind = "mediawiki"
+out = "raw/codex/Martian_Dreams_books.txt"
+canon = "primary"
+
+[[fetch]]
+id = "codex-md-transcript"
+url = "https://wiki.ultimacodex.com/wiki/Martian_Dreams_transcript"
+kind = "mediawiki"
+out = "raw/codex/Martian_Dreams_transcript.txt"
+canon = "primary"
+note = "verify page name"
+
+[[fetch]]
+id = "codex-se-transcript"
+url = "https://wiki.ultimacodex.com/wiki/Savage_Empire_transcript"
+kind = "mediawiki"
+out = "raw/codex/Savage_Empire_transcript.txt"
+canon = "primary"
+note = "verify page name"
+
+[[fetch]]
+id = "codex-uw1-strings"
+url = "https://wiki.ultimacodex.com/wiki/Ultima_Underworld_strings"
+kind = "mediawiki"
+out = "raw/codex/Ultima_Underworld_strings.txt"
+canon = "primary"
+note = "Every string in STRINGS.PAK, conversations included; better to extract from your own copy (see ROADMAP)."
+
+[[fetch]]
+id = "codex-codex-wisdom"
+url = "https://wiki.ultimacodex.com/wiki/The_wisdom_of_the_Codex"
+kind = "mediawiki"
+out = "raw/codex/The_wisdom_of_the_Codex.txt"
+canon = "primary"
+note = "verify page name"
+
+[[fetch]]
+id = "codex-garriott-interviews"
+url = "https://wiki.ultimacodex.com/wiki/Richard_Garriott_interviews"
+kind = "mediawiki"
+out = "raw/codex/Richard_Garriott_interviews.txt"
+canon = "developer"
+note = "An index of interviews, not the interviews themselves; use it to pick sources."

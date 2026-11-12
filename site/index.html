@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ultima Lore Map</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<style>
+  :root {
+    color-scheme: dark;
+    --surface: #1a1a19;
+    --panel: #21211f;
+    --panel-2: #2a2a27;
+    --line: #3a3a36;
+    --text: #f0efec;
+    --text-2: #c3c2b7;
+    --muted: #8f8e86;
+    --accent: #d9b45a;
+    --mark: rgba(217, 180, 90, 0.22);
+    /* node types: validated dark categorical order + neutral for unclassified */
+    --t-character: #3987e5;
+    --t-place: #d95926;
+    --t-deity: #199e70;
+    --t-concept: #c98500;
+    --t-group: #d55181;
+    --t-creature: #008300;
+    --t-item: #9085e9;
+    --t-event: #e66767;
+    --t-name: #77766f;
+    --side-w: 440px;
+    --serif: "Source Serif 4", Georgia, serif;
+    --display: "Cormorant Garamond", Georgia, serif;
+    --ui: Inter, system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--surface); color: var(--text); font: 14px/1.45 var(--ui); }
+  button { font: inherit; color: inherit; }
+  a { color: var(--accent); }
+
+  #app { display: grid; grid-template-rows: auto 1fr; height: 100vh; height: 100dvh; }
+  header { display: flex; align-items: center; gap: 12px; padding: 8px 14px; border-bottom: 1px solid var(--line); background: var(--panel); flex-wrap: wrap; }
+  header h1 { font: 600 22px/1 var(--display); letter-spacing: .02em; margin: 0 6px 0 0; white-space: nowrap; }
+  header h1 span { color: var(--accent); }
+  .search { position: relative; flex: 1 1 220px; max-width: 360px; }
+  .search input { width: 100%; padding: 7px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--text); font: inherit; }
+  .search input:focus { outline: none; border-color: var(--accent); }
+  .results { position: absolute; z-index: 20; top: calc(100% + 4px); left: 0; right: 0; background: var(--panel-2); border: 1px solid var(--line); border-radius: 8px; max-height: 50vh; overflow: auto; display: none; }
+  .results div { padding: 6px 10px; cursor: pointer; display: flex; gap: 8px; align-items: center; }
+  .results div:hover, .results div.on { background: var(--line); }
+  .results small { color: var(--muted); margin-left: auto; }
+  .hbtn { background: transparent; border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; cursor: pointer; color: var(--text-2); }
+  .hbtn:hover, .hbtn.on { border-color: var(--text-2); color: var(--text); }
+  #stats { color: var(--muted); font-size: 12px; margin-left: auto; white-space: nowrap; }
+
+  #filters { display: none; grid-column: 1 / -1; padding: 10px 14px; border-bottom: 1px solid var(--line); background: var(--panel); gap: 10px 22px; flex-wrap: wrap; }
+  #filters.open { display: flex; }
+  .fgroup { display: flex; flex-direction: column; gap: 6px; }
+  .fgroup > label { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+  .chips { display: flex; flex-wrap: wrap; gap: 5px; }
+  .chip { border: 1px solid var(--line); background: transparent; border-radius: 999px; padding: 3px 10px; font-size: 12px; cursor: pointer; color: var(--muted); display: inline-flex; align-items: center; gap: 6px; }
+  .chip.on { color: var(--text); border-color: var(--text-2); background: var(--panel-2); }
+  .chip:disabled { opacity: .35; cursor: default; }
+  .dot { width: 9px; height: 9px; border-radius: 50%; flex: none; display: inline-block; }
+  .range { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--text-2); }
+  .range input { width: 120px; accent-color: var(--accent); }
+
+  main { position: relative; display: grid; grid-template-columns: 1fr var(--side-w); min-height: 0; }
+  main.noside { grid-template-columns: 1fr 0; }
+  #graph { position: relative; min-width: 0; min-height: 0; overflow: hidden; }
+  canvas { display: block; width: 100%; height: 100%; cursor: grab; touch-action: none; }
+  canvas.hover { cursor: pointer; }
+  #legend { position: absolute; left: 12px; bottom: 12px; display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 12px; color: var(--text-2); max-width: 70%; pointer-events: none; background: rgba(26,26,25,.75); padding: 6px 10px; border-radius: 8px; }
+  #legend span { display: inline-flex; align-items: center; gap: 5px; }
+  #tip { position: absolute; pointer-events: none; background: var(--panel-2); border: 1px solid var(--line); border-radius: 6px; padding: 4px 8px; font-size: 12px; display: none; white-space: nowrap; }
+  #hint { position: absolute; top: 12px; left: 12px; color: var(--muted); font-size: 12px; pointer-events: none; }
+
+  aside { border-left: 1px solid var(--line); background: var(--panel); overflow: auto; min-width: 0; overscroll-behavior: contain; }
+  main.noside aside { display: none; }
+  .side-head { position: sticky; top: 0; background: var(--panel); padding: 14px 16px 10px; border-bottom: 1px solid var(--line); z-index: 2; }
+  .side-head h2 { font: 600 28px/1.05 var(--display); margin: 0 30px 4px 0; }
+  .close { position: absolute; top: 10px; right: 10px; border: 0; background: transparent; font-size: 22px; color: var(--muted); cursor: pointer; line-height: 1; padding: 4px 8px; }
+  .meta { color: var(--text-2); font-size: 12px; display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; }
+  .aliases { color: var(--muted); font-size: 12px; margin-top: 4px; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 10px; }
+  .tab { border: 1px solid var(--line); background: transparent; border-radius: 6px; padding: 3px 8px; font-size: 12px; cursor: pointer; color: var(--text-2); }
+  .tab.on { background: var(--text); color: var(--surface); border-color: var(--text); }
+  .tab b { font-weight: 600; }
+  .section { padding: 12px 16px; border-bottom: 1px solid var(--line); }
+  .section h3 { margin: 0 0 8px; font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 600; display: flex; justify-content: space-between; }
+  .nb { display: flex; flex-wrap: wrap; gap: 5px; }
+  .nb .chip { color: var(--text-2); }
+  .nb .chip small { color: var(--muted); }
+  .nb .chip .go { margin-left: 2px; color: var(--muted); padding: 0 2px; }
+  .nb .chip .go:hover { color: var(--accent); }
+  .pair { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--text-2); margin-bottom: 10px; }
+  .group-title { font: 600 18px/1.2 var(--display); margin: 18px 0 8px; color: var(--text); display: flex; gap: 8px; align-items: baseline; }
+  .group-title small { font: 12px var(--ui); color: var(--muted); }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; margin-bottom: 8px; }
+  .card .src { font-size: 11.5px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 2px 8px; margin-bottom: 6px; }
+  .card .src b { color: var(--text-2); font-weight: 600; }
+  .card .src a { margin-left: auto; text-decoration: none; }
+  .card .src .nourl { margin-left: auto; color: #b07b5a; }
+  .card .txt { position: relative; font: 14.5px/1.55 var(--serif); white-space: pre-wrap; color: var(--text); overflow-wrap: anywhere; }
+  .card .txt.clamp { max-height: 12.5em; overflow: hidden; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); }
+  .card .txt.clamp.mid { -webkit-mask-image: linear-gradient(transparent, #000 18%, #000 70%, transparent); mask-image: linear-gradient(transparent, #000 18%, #000 70%, transparent); }
+  .card .more { border: 0; background: transparent; color: var(--accent); cursor: pointer; padding: 4px 0 0; font-size: 12px; }
+  .card .pid { font: 10.5px ui-monospace, monospace; color: var(--muted); margin-top: 6px; opacity: .8; }
+  mark { background: var(--mark); color: inherit; border-bottom: 1px solid var(--accent); padding: 0 1px; }
+  .ent { border-bottom: 1px dotted var(--muted); cursor: pointer; }
+  .ent:hover { color: var(--accent); border-color: var(--accent); }
+  .showmore { width: 100%; padding: 8px; border: 1px dashed var(--line); border-radius: 8px; background: transparent; color: var(--text-2); cursor: pointer; margin-bottom: 8px; }
+  .empty { color: var(--muted); padding: 30px 16px; font-style: italic; }
+
+  dialog { background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 12px; max-width: min(900px, 94vw); max-height: 86vh; padding: 0; }
+  dialog::backdrop { background: rgba(0,0,0,.55); }
+  dialog .dhead { position: sticky; top: 0; background: var(--panel); padding: 14px 18px; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; }
+  dialog .dhead h2 { font: 600 24px var(--display); margin: 0; }
+  dialog .dbody { padding: 12px 18px 18px; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+  @media (max-width: 820px) {
+    main, main.noside { grid-template-columns: 1fr; grid-template-rows: 1fr; }
+    aside { position: absolute; left: 0; right: 0; bottom: 0; height: 58%; border-left: 0; border-top: 1px solid var(--line); border-radius: 14px 14px 0 0; box-shadow: 0 -8px 30px rgba(0,0,0,.5); }
+    #stats { display: none; }
+    #legend { max-width: 92%; }
+    header h1 { font-size: 19px; flex-basis: 100%; }
+    header { gap: 8px; }
+    .search { flex: 1 1 120px; }
+    .hbtn { padding: 6px 9px; }
+    #hint { display: none; }
+  }
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>Ultima <span>Lore</span> Map</h1>
+    <div class="search">
+      <input id="q" type="search" placeholder="Find a character, place, concept…" autocomplete="off">
+      <div class="results" id="results"></div>
+    </div>
+    <button class="hbtn" id="fbtn" aria-expanded="false">Filters</button>
+    <button class="hbtn" id="abtn">Sources</button>
+    <span id="stats"></span>
+    <div id="filters">
+      <div class="fgroup"><label>Games</label><div class="chips" id="f-games"></div></div>
+      <div class="fgroup"><label>Source</label><div class="chips" id="f-stypes"></div></div>
+      <div class="fgroup"><label>Canon</label><div class="chips" id="f-canon"></div></div>
+      <div class="fgroup"><label>Topic types</label><div class="chips" id="f-types"></div></div>
+      <div class="fgroup"><label>Thresholds</label>
+        <div class="range">min. mentions <input id="f-min" type="range" min="1" max="30" value="3"><b id="f-min-v">3</b></div>
+        <div class="range">min. shared passages <input id="f-link" type="range" min="1" max="20" value="2"><b id="f-link-v">2</b></div>
+      </div>
+    </div>
+  </header>
+  <main class="noside" id="main">
+    <div id="graph">
+      <canvas id="cv"></canvas>
+      <div id="hint">Drag to pan · scroll or pinch to zoom · click a topic to read its passages</div>
+      <div id="legend"></div>
+      <div id="tip"></div>
+    </div>
+    <aside id="side"></aside>
+  </main>
+</div>
+<dialog id="about">
+  <div class="dhead"><h2>Sources</h2><button class="close" id="aclose" aria-label="Close">×</button></div>
+  <div class="dbody" id="about-body"></div>
+</dialog>
+
+<script type="module">
+// Data is inlined by src/lore_build.py into dist/index.html; in development it is fetched.
+const EMBEDDED = /*LORE_DATA*/null;
+const D = EMBEDDED || await (await fetch("data/lore.json")).json();
+
+const STYPE_LABEL = { dialogue: "Dialogue", text: "In-game text", manual: "Manual", cluebook: "Cluebook", guide: "Strategy guide", interview: "Interview", design: "Design doc" };
+const CANON_LABEL = { primary: "In game", official: "Official", secondary: "Third party", developer: "Developer", fan: "Fan-written" };
+const TYPE_LABEL = { character: "Character", place: "Place", deity: "Deity / power", concept: "Concept", group: "Group", creature: "Creature", item: "Item", event: "Event / era", name: "Unclassified" };
+const css = getComputedStyle(document.documentElement);
+const TYPE_COLOR = Object.fromEntries(D.types.map(t => [t, css.getPropertyValue(`--t-${t}`).trim()]));
+
+// ------------------------------------------------------------------ indexes
+const ents = D.entities;
+const entById = new Map(ents.map((e, i) => [e.id, i]));
+const srcs = D.sources;
+const passages = D.passages;
+const byEnt = ents.map(() => []);
+passages.forEach((p, pi) => p.e.forEach(ei => byEnt[ei].push(pi)));
+const gameOrder = g => D.games[g]?.order ?? 99;
+
+// ------------------------------------------------------------------ state
+const present = { games: new Set(srcs.map(s => s.game)), stypes: new Set(srcs.map(s => s.type)), canon: new Set(srcs.map(s => s.canon)), types: new Set(ents.map(e => e.type)) };
+const F = {
+  games: new Set(present.games),
+  stypes: new Set(present.stypes),
+  canon: new Set([...present.canon].filter(c => c !== "fan")),
+  types: new Set(present.types),
+  min: 3, link: 2,
+};
+let selected = null, hovered = null, pairWith = null, sideTab = "all";
+let visibleP = new Uint8Array(passages.length);
+
+// ------------------------------------------------------------------ filters UI
+function chipRow(el, keys, labels, set, colorFn) {
+  el.innerHTML = "";
+  for (const k of keys) {
+    const b = document.createElement("button");
+    b.className = "chip" + (set.has(k) ? " on" : "");
+    b.innerHTML = (colorFn ? `<span class="dot" style="background:${colorFn(k)}"></span>` : "") + esc(labels(k));
+    b.onclick = () => { set.has(k) ? set.delete(k) : set.add(k); b.classList.toggle("on"); rebuild(); };
+    el.appendChild(b);
+  }
+}
+chipRow(document.getElementById("f-games"), [...present.games].sort((a, b) => gameOrder(a) - gameOrder(b)), g => D.games[g]?.name ?? g, F.games);
+chipRow(document.getElementById("f-stypes"), D.sourceTypes.filter(t => present.stypes.has(t)), t => STYPE_LABEL[t], F.stypes);
+chipRow(document.getElementById("f-canon"), Object.keys(CANON_LABEL).filter(c => present.canon.has(c)), c => CANON_LABEL[c], F.canon);
+chipRow(document.getElementById("f-types"), D.types.filter(t => present.types.has(t)), t => TYPE_LABEL[t], F.types, t => TYPE_COLOR[t]);
+for (const [id, key] of [["f-min", "min"], ["f-link", "link"]]) {
+  const inp = document.getElementById(id), out = document.getElementById(id + "-v");
+  inp.oninput = () => { F[key] = +inp.value; out.textContent = inp.value; rebuildSoon(); };
+}
+const fbtn = document.getElementById("fbtn");
+fbtn.onclick = () => { const o = document.getElementById("filters").classList.toggle("open"); fbtn.classList.toggle("on", o); fbtn.setAttribute("aria-expanded", o); setTimeout(resize, 0); };
+document.getElementById("legend").innerHTML = D.types.filter(t => present.types.has(t)).map(t => `<span><i class="dot" style="background:${TYPE_COLOR[t]}"></i>${TYPE_LABEL[t]}</span>`).join("");
+
+// ------------------------------------------------------------------ graph model
+const canvas = document.getElementById("cv"), ctx = canvas.getContext("2d");
+let W = 0, H = 0, dpr = 1, transform = d3.zoomIdentity;
+let nodes = [], links = [], nodeById = new Map(), adj = new Map();
+const pos = new Map(); // keep positions across rebuilds
+
+const sim = d3.forceSimulation()
+  .force("charge", d3.forceManyBody().strength(d => -60 - 14 * Math.sqrt(d.n)).distanceMax(700).theta(0.9))
+  .force("link", d3.forceLink().id(d => d.id))
+  .force("collide", d3.forceCollide().radius(d => d.r + 3))
+  .force("x", d3.forceX(0).strength(0.035))
+  .force("y", d3.forceY(0).strength(0.035))
+  .alphaDecay(0.03)
+  .on("tick", draw);
+
+function rebuild() {
+  for (let i = 0; i < passages.length; i++) {
+    const s = srcs[passages[i].s];
+    visibleP[i] = F.games.has(s.game) && F.stypes.has(s.type) && F.canon.has(s.canon) ? 1 : 0;
+  }
+  const count = new Map();
+  passages.forEach((p, i) => { if (visibleP[i]) p.e.forEach(e => count.set(e, (count.get(e) || 0) + 1)); });
+  const keep = new Set();
+  for (const [ei, c] of count) if (c >= F.min && F.types.has(ents[ei].type)) keep.add(ei);
+  if (selected != null && count.get(selected)) keep.add(selected);
+
+  const lm = new Map();
+  passages.forEach((p, i) => {
+    if (!visibleP[i]) return;
+    const es = p.e.filter(e => keep.has(e));
+    for (let a = 0; a < es.length; a++) for (let b = a + 1; b < es.length; b++) {
+      const [x, y] = es[a] < es[b] ? [es[a], es[b]] : [es[b], es[a]];
+      const k = x * 100000 + y;
+      lm.set(k, (lm.get(k) || 0) + 1);
+    }
+  });
+  nodes = [...keep].map(ei => {
+    const e = ents[ei], n = count.get(ei), old = pos.get(e.id);
+    return { id: e.id, ei, name: e.name, type: e.type, n, r: 3 + Math.sqrt(n) * 1.25, x: old?.x ?? (Math.random() - .5) * 400, y: old?.y ?? (Math.random() - .5) * 400, vx: old?.vx, vy: old?.vy };
+  });
+  nodeById = new Map(nodes.map(n => [n.ei, n]));
+  links = [];
+  for (const [k, c] of lm) if (c >= F.link) links.push({ source: nodeById.get(Math.floor(k / 100000)), target: nodeById.get(k % 100000), c });
+  adj = new Map(nodes.map(n => [n.ei, new Map()]));
+  for (const l of links) { adj.get(l.source.ei).set(l.target.ei, l.c); adj.get(l.target.ei).set(l.source.ei, l.c); }
+  const maxC = d3.max(links, l => l.c) || 1;
+  const deg = ei => Math.max(1, adj.get(ei).size);
+  sim.nodes(nodes);
+  sim.force("link").links(links)
+    .distance(l => 30 + l.source.r + l.target.r + 70 / Math.sqrt(l.c))
+    .strength(l => Math.min(1, 0.15 + 0.85 * Math.sqrt(l.c / maxC)) / Math.sqrt(Math.min(deg(l.source.ei), deg(l.target.ei))));
+  sim.alpha(pos.size ? 0.5 : 1).restart();
+  const vp = visibleP.reduce((a, b) => a + b, 0);
+  document.getElementById("stats").textContent = `${nodes.length} topics · ${links.length} links · ${vp.toLocaleString()} passages`;
+  if (selected != null) renderSide();
+}
+let rbt; function rebuildSoon() { clearTimeout(rbt); rbt = setTimeout(rebuild, 120); }
+
+// ------------------------------------------------------------------ drawing
+function resize() {
+  const r = canvas.parentElement.getBoundingClientRect();
+  dpr = window.devicePixelRatio || 1; W = r.width; H = r.height;
+  canvas.width = W * dpr; canvas.height = H * dpr;
+  draw();
+}
+new ResizeObserver(resize).observe(canvas.parentElement);
+
+function focusSet() {
+  const f = selected ?? hovered;
+  if (f == null || !adj.has(f)) return null;
+  return new Set([f, ...adj.get(f).keys()]);
+}
+function draw() {
+  for (const n of nodes) pos.set(n.id, n);
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.clearRect(0, 0, W, H);
+  ctx.translate(W / 2 + transform.x, H / 2 + transform.y);
+  ctx.scale(transform.k, transform.k);
+  const fs = focusSet(), k = transform.k;
+  const maxC = d3.max(links, l => l.c) || 1;
+  // links
+  ctx.lineCap = "round";
+  for (const l of links) {
+    const on = fs && (l.source.ei === (selected ?? hovered) || l.target.ei === (selected ?? hovered));
+    const a = fs ? (on ? 0.85 : 0.04) : 0.10 + 0.35 * Math.sqrt(l.c / maxC);
+    ctx.strokeStyle = on ? `rgba(217,180,90,${a})` : `rgba(195,194,183,${a})`;
+    ctx.lineWidth = (on ? 1.2 : 0.6) + 2.2 * Math.sqrt(l.c / maxC) / Math.sqrt(k);
+    ctx.beginPath(); ctx.moveTo(l.source.x, l.source.y); ctx.lineTo(l.target.x, l.target.y); ctx.stroke();
+  }
+  // nodes
+  for (const n of nodes) {
+    const dim = fs && !fs.has(n.ei);
+    ctx.globalAlpha = dim ? 0.18 : 1;
+    ctx.beginPath(); ctx.arc(n.x, n.y, n.r, 0, 2 * Math.PI);
+    ctx.fillStyle = TYPE_COLOR[n.type]; ctx.fill();
+    ctx.lineWidth = 2 / k; ctx.strokeStyle = "#1a1a19"; ctx.stroke();
+    if (n.ei === selected) { ctx.lineWidth = 2.5 / k; ctx.strokeStyle = "#f0efec"; ctx.beginPath(); ctx.arc(n.x, n.y, n.r + 3 / k, 0, 2 * Math.PI); ctx.stroke(); }
+  }
+  ctx.globalAlpha = 1;
+  // labels: greedy, biggest first, skip collisions (in screen space)
+  const placed = [];
+  const order = [...nodes].sort((a, b) => (fs ? (fs.has(b.ei) - fs.has(a.ei)) : 0) || b.n - a.n);
+  ctx.textBaseline = "middle"; ctx.textAlign = "center";
+  for (const n of order) {
+    const forced = n.ei === selected || n.ei === hovered;
+    const inFocus = fs?.has(n.ei);
+    if (!forced && !inFocus && n.r * k < 7) continue;
+    if (fs && !inFocus) continue;
+    const size = Math.max(10.5, Math.min(15, 9 + n.r * 0.35)) / k;
+    ctx.font = `${forced ? 600 : 500} ${size}px Inter, sans-serif`;
+    const w = ctx.measureText(n.name).width, h = size * 1.2;
+    const x = n.x, y = n.y + n.r + h * 0.7;
+    const box = [x - w / 2, y - h / 2, x + w / 2, y + h / 2];
+    if (!forced && placed.some(b => box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1])) continue;
+    placed.push(box);
+    ctx.lineWidth = 3 / k; ctx.strokeStyle = "rgba(26,26,25,.9)"; ctx.strokeText(n.name, x, y);
+    ctx.fillStyle = forced ? "#f0efec" : "#c3c2b7"; ctx.fillText(n.name, x, y);
+  }
+}
+
+// ------------------------------------------------------------------ interaction
+function toWorld(px, py) { return [(px - W / 2 - transform.x) / transform.k, (py - H / 2 - transform.y) / transform.k]; }
+function hit(px, py) {
+  const [x, y] = toWorld(px, py);
+  let best = null, bd = Infinity;
+  for (const n of nodes) {
+    const d = Math.hypot(n.x - x, n.y - y);
+    if (d < n.r + 6 / transform.k && d < bd) { bd = d; best = n; }
+  }
+  return best;
+}
+const zoom = d3.zoom().scaleExtent([0.15, 6]).on("zoom", e => { transform = e.transform; draw(); });
+d3.select(canvas)
+  .call(d3.drag()
+    .container(canvas)
+    // subject keeps the pointer in screen px; drag events then report screen px too
+    .subject(e => { const n = hit(e.x, e.y); return n ? { x: e.x, y: e.y, node: n } : null; })
+    .on("start", e => { if (!e.active) sim.alphaTarget(0.25).restart(); const n = e.subject.node; n.fx = n.x; n.fy = n.y; })
+    .on("drag", e => { const [x, y] = toWorld(e.x, e.y); const n = e.subject.node; n.fx = x; n.fy = y; })
+    .on("end", e => { if (!e.active) sim.alphaTarget(0); const n = e.subject.node; n.fx = null; n.fy = null; }))
+  .call(zoom)
+  .on("dblclick.zoom", null);
+
+const tip = document.getElementById("tip");
+canvas.addEventListener("pointermove", e => {
+  if (e.pointerType === "touch") return;
+  const n = hit(e.offsetX, e.offsetY);
+  const id = n ? n.ei : null;
+  canvas.classList.toggle("hover", !!n);
+  if (n) {
+    tip.style.display = "block";
+    tip.textContent = `${n.name} · ${TYPE_LABEL[n.type]} · ${n.n} passages`;
+    tip.style.left = Math.min(e.offsetX + 14, W - tip.offsetWidth - 6) + "px"; tip.style.top = (e.offsetY + 14) + "px";
+  } else tip.style.display = "none";
+  if (id !== hovered) { hovered = id; if (selected == null) draw(); }
+});
+canvas.addEventListener("pointerleave", () => { hovered = null; tip.style.display = "none"; draw(); });
+canvas.addEventListener("click", e => {
+  const n = hit(e.offsetX, e.offsetY);
+  if (n) select(n.ei); else if (selected != null) select(null);
+});
+
+function select(ei, { center = false } = {}) {
+  selected = ei; pairWith = null; sideTab = "all";
+  const main = document.getElementById("main");
+  if (ei == null) {
+    main.classList.add("noside");
+    history.replaceState(null, "", location.pathname + location.search);
+  } else {
+    main.classList.remove("noside");
+    history.replaceState(null, "", "#" + ents[ei].id);
+    if (!nodeById.has(ei)) rebuild();
+    renderSide();
+    document.getElementById("side").scrollTop = 0;
+    if (center) centerOn(ei);
+  }
+  setTimeout(resize, 0);
+  draw();
+}
+function centerOn(ei) {
+  const n = nodeById.get(ei); if (!n) return;
+  const k = Math.max(transform.k, 1.1);
+  const narrow = innerWidth <= 820;
+  d3.select(canvas).transition().duration(600).call(zoom.transform, d3.zoomIdentity.translate(-n.x * k, -n.y * k - (narrow ? H * 0.25 : 0)).scale(k));
+}
+
+// ------------------------------------------------------------------ side bar
+const side = document.getElementById("side");
+const SHOW_N = 30;
+const shown = {};
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+
+const aliasCache = new Map();
+function aliasesOf(ei) {
+  if (!aliasCache.has(ei)) {
+    const e = ents[ei];
+    aliasCache.set(ei, [e.name.split(" (")[0], ...e.aliases].map(a => ({ a, ci: e.ci })));
+  }
+  return aliasCache.get(ei);
+}
+function highlight(text, eis) {
+  const table = new Map(), alts = [];
+  for (const ei of eis) for (const { a, ci } of aliasesOf(ei)) {
+    const key = ci ? a.toLowerCase() : a;
+    if (!table.has(key)) { table.set(key, ei); alts.push(a); }
+  }
+  if (!alts.length) return esc(text);
+  alts.sort((x, y) => y.length - x.length);
+  const rx = new RegExp(`(?<![\\w-])(${alts.map(a => a.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})(?![\\w-])`, "gi");
+  let out = "", last = 0;
+  for (const m of text.matchAll(rx)) {
+    const ei = table.get(m[0]) ?? table.get(m[0].toLowerCase());
+    if (ei == null) continue; // case mismatch on a case-sensitive alias
+    out += esc(text.slice(last, m.index));
+    out += ei === selected ? `<mark>${esc(m[0])}</mark>` : `<span class="ent" data-ei="${ei}">${esc(m[0])}</span>`;
+    last = m.index + m[0].length;
+  }
+  return out + esc(text.slice(last));
+}
+
+function renderSide() {
+  const ei = selected, e = ents[ei];
+  let ps = byEnt[ei].filter(pi => visibleP[pi]);
+  const totalVisible = ps.length;
+  if (pairWith != null) ps = ps.filter(pi => passages[pi].e.includes(pairWith));
+  const byType = d3.group(ps, pi => srcs[passages[pi].s].type);
+  const nb = [...(adj.get(ei) || new Map())].sort((a, b) => b[1] - a[1]);
+  const games = [...new Set(byEnt[ei].map(pi => srcs[passages[pi].s].game))].sort((a, b) => gameOrder(a) - gameOrder(b));
+
+  let h = `<div class="side-head"><button class="close" data-act="close" aria-label="Close">×</button>
+    <h2>${esc(e.name)}</h2>
+    <div class="meta"><span><i class="dot" style="background:${TYPE_COLOR[e.type]}"></i> ${TYPE_LABEL[e.type]}</span>
+      <span>${totalVisible} passages</span><span>${games.map(g => esc(D.games[g]?.name ?? g)).join(", ")}</span></div>
+    ${e.aliases.length ? `<div class="aliases">Also: ${e.aliases.map(esc).join(" · ")}</div>` : ""}
+    <div class="tabs"><button class="tab ${sideTab === "all" ? "on" : ""}" data-tab="all">All <b>${ps.length}</b></button>
+      ${D.sourceTypes.filter(t => byType.has(t)).map(t => `<button class="tab ${sideTab === t ? "on" : ""}" data-tab="${t}">${STYPE_LABEL[t]} <b>${byType.get(t).length}</b></button>`).join("")}
+    </div></div>`;
+  if (nb.length) {
+    h += `<div class="section"><h3><span>Linked with</span><span>shared passages</span></h3><div class="nb">` +
+      nb.slice(0, 24).map(([o, c]) => `<span class="chip ${o === pairWith ? "on" : ""}" data-pair="${o}" title="Show passages mentioning both"><i class="dot" style="background:${TYPE_COLOR[ents[o].type]}"></i>${esc(ents[o].name)} <small>${c}</small><span class="go" data-go="${o}" title="Open ${esc(ents[o].name)}">↗</span></span>`).join("") +
+      `</div></div>`;
+  }
+  h += `<div class="section">`;
+  if (pairWith != null) h += `<div class="pair">Showing passages that also mention <b>${esc(ents[pairWith].name)}</b> <button class="chip on" data-pair="${pairWith}">clear ×</button></div>`;
+  const types = sideTab === "all" ? D.sourceTypes.filter(t => byType.has(t)) : [sideTab];
+  if (!ps.length) h += `<div class="empty">No passages under the current filters.</div>`;
+  for (const t of types) {
+    const list = (byType.get(t) || []).slice().sort((a, b) => {
+      const sa = srcs[passages[a].s], sb = srcs[passages[b].s];
+      return gameOrder(sa.game) - gameOrder(sb.game) || passages[a].w.localeCompare(passages[b].w) || a - b;
+    });
+    if (!list.length) continue;
+    const key = `${ei}|${pairWith}|${t}`, n = shown[key] || SHOW_N;
+    h += `<div class="group-title">${STYPE_LABEL[t]} <small>${list.length}</small></div>`;
+    for (const pi of list.slice(0, n)) h += card(pi);
+    if (list.length > n) h += `<button class="showmore" data-more="${key}">Show ${Math.min(SHOW_N, list.length - n)} more of ${list.length - n}</button>`;
+  }
+  h += `</div>`;
+  side.innerHTML = h;
+  side.querySelectorAll(".txt").forEach(el => {
+    if (el.scrollHeight > el.clientHeight + 4) {
+      el.insertAdjacentHTML("afterend", `<button class="more">Show all</button>`);
+      // long passage: scroll the clamped window so the first mention is visible
+      const m = el.querySelector("mark");
+      if (m && m.offsetTop > el.clientHeight * 0.55) { el.scrollTop = m.offsetTop - el.clientHeight * 0.3; el.classList.add("mid"); }
+    } else el.classList.remove("clamp");
+  });
+}
+function card(pi) {
+  const p = passages[pi], s = srcs[p.s];
+  const parts = [`<b>${esc(D.games[s.game]?.name ?? s.game)}</b>`, esc(p.w)];
+  if (p.pl && p.pl !== p.w) parts.push(esc(p.pl));
+  if (p.tp) parts.push(`topic: ${esc(p.tp)}`);
+  if (s.canon !== "primary") parts.push(`<i>${CANON_LABEL[s.canon]}</i>`);
+  const link = s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener" title="${esc(s.origin || "")}">source ↗</a>` : `<span class="nourl" title="${esc(s.origin || "")}">source location not recorded</span>`;
+  return `<div class="card"><div class="src">${parts.join(" · ")}${link}</div>
+    <div class="txt clamp">${highlight(p.t, p.e)}</div>
+    <div class="pid">${esc(p.id)}</div></div>`;
+}
+side.addEventListener("click", e => {
+  const t = e.target.closest("[data-act],[data-tab],[data-pair],[data-go],[data-more],.ent,.more");
+  if (!t) return;
+  if (t.dataset.act === "close") return select(null);
+  if (t.dataset.go != null) { e.stopPropagation(); return select(+t.dataset.go, { center: true }); }
+  if (t.dataset.tab) { sideTab = t.dataset.tab; return renderSide(); }
+  if (t.dataset.pair != null) { const o = +t.dataset.pair; pairWith = pairWith === o ? null : o; return renderSide(); }
+  if (t.dataset.more) { shown[t.dataset.more] = (shown[t.dataset.more] || SHOW_N) + SHOW_N; return renderSide(); }
+  if (t.classList.contains("ent")) return select(+t.dataset.ei, { center: true });
+  if (t.classList.contains("more")) { t.previousElementSibling.classList.remove("clamp", "mid"); t.remove(); }
+});
+
+// ------------------------------------------------------------------ search
+const q = document.getElementById("q"), res = document.getElementById("results");
+let hits = [], hi = 0;
+q.addEventListener("input", () => {
+  const s = q.value.trim().toLowerCase();
+  if (!s) { res.style.display = "none"; return; }
+  hits = ents.map((e, i) => {
+    const names = [e.name, ...e.aliases].map(x => x.toLowerCase());
+    const sc = names.some(x => x === s) ? 3 : names.some(x => x.startsWith(s)) ? 2 : names.some(x => x.includes(s)) ? 1 : 0;
+    return [i, sc];
+  }).filter(x => x[1]).sort((a, b) => b[1] - a[1] || ents[b[0]].n - ents[a[0]].n).slice(0, 12).map(x => x[0]);
+  hi = 0; paintHits();
+});
+function paintHits() {
+  res.innerHTML = hits.map((i, j) => `<div class="${j === hi ? "on" : ""}" data-i="${i}"><i class="dot" style="background:${TYPE_COLOR[ents[i].type]}"></i>${esc(ents[i].name)}<small>${ents[i].n}</small></div>`).join("") || `<div><small>No match</small></div>`;
+  res.style.display = "block";
+}
+q.addEventListener("keydown", e => {
+  if (e.key === "ArrowDown") { hi = Math.min(hi + 1, hits.length - 1); paintHits(); e.preventDefault(); }
+  if (e.key === "ArrowUp") { hi = Math.max(hi - 1, 0); paintHits(); e.preventDefault(); }
+  if (e.key === "Enter" && hits.length) pick(hits[hi]);
+  if (e.key === "Escape") { res.style.display = "none"; q.blur(); }
+});
+res.addEventListener("mousedown", e => { const d = e.target.closest("[data-i]"); if (d) pick(+d.dataset.i); });
+q.addEventListener("blur", () => setTimeout(() => res.style.display = "none", 150));
+function pick(i) { res.style.display = "none"; q.value = ""; q.blur(); select(i, { center: true }); }
+
+// ------------------------------------------------------------------ sources dialog
+const about = document.getElementById("about");
+document.getElementById("abtn").onclick = () => {
+  const cnt = new Map();
+  passages.forEach(p => cnt.set(p.s, (cnt.get(p.s) || 0) + 1));
+  document.getElementById("about-body").innerHTML = `<p style="color:var(--text-2)">Every passage links back to the source it was taken from. Fan-written material is marked and hidden by default (Filters → Canon).</p>
+    <table><thead><tr><th>Game</th><th>Source</th><th>Kind</th><th>Canon</th><th class="num">Passages</th><th>Origin</th></tr></thead><tbody>` +
+    srcs.map((s, i) => `<tr><td>${esc(D.games[s.game]?.name ?? s.game)}</td><td>${esc(s.title || s.id)}</td><td>${STYPE_LABEL[s.type]}</td><td>${CANON_LABEL[s.canon]}</td><td class="num">${cnt.get(i) || 0}</td><td>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.origin || s.url)}</a>` : `<span style="color:#b07b5a">${esc(s.origin || "not recorded")}</span>`}</td></tr>`).join("") +
+    `</tbody></table>`;
+  about.showModal();
+};
+document.getElementById("aclose").onclick = () => about.close();
+about.addEventListener("click", e => { if (e.target === about) about.close(); });
+
+// ------------------------------------------------------------------ boot
+rebuild();
+resize();
+d3.select(canvas).call(zoom.transform, d3.zoomIdentity.scale(innerWidth <= 820 ? 0.45 : 0.6));
+function fromHash() {
+  const id = decodeURIComponent(location.hash.slice(1));
+  if (id && entById.has(id)) { select(entById.get(id)); setTimeout(() => centerOn(entById.get(id)), 900); }
+}
+addEventListener("hashchange", fromHash);
+fromHash();
+</script>
+</body>
+</html>
