@@ -18,5 +18,3 @@ Original/**/*.htm
 Original/**/*.html
 Original/**/*_files/
 
-# local python env
-.python-version

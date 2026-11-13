@@ -1,0 +1,22 @@
+[project]
+name = "ultimaloremindmap"
+version = "0.1.0"
+description = "Interactive lore map and Obsidian wikilinks for the Ultima games"
+readme = "README.md"
+requires-python = ">=3.13"
+# The lore map build (src/lore_build.py) and the other lore tools use only the standard library.
+dependencies = []
+
+[dependency-groups]
+# Obsidian wikilink scripts: src/wordlist_creation.py, tagging.py, text_manipulation.py, u8_wikilinks.py
+# (also needs: uv run python -c "import nltk; nltk.download('popular')")
+wikilinks = [
+    "nltk>=3.10.4",
+    "regex>=2026.11.9",
+]
+dev = [
+    "black>=25.1.0",
+]
+
+[tool.black]
+line-length = 100

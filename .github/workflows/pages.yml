@@ -1,7 +1,8 @@
 # Builds the lore map and publishes dist/ to GitHub Pages.
 # One-time setup: repo Settings > Pages > Build and deployment > Source = "GitHub Actions".
 #
-# The build only uses the Python standard library. Local-only texts (the Prima guide and the
+# uv installs the Python version from .python-version and the locked deps (none for the build,
+# which uses only the standard library). Local-only texts (the Prima guide and the
 # U8 cluebook, see .gitignore) are absent here, so the published map is built without them.
 name: Publish lore map
 
@@ -24,11 +25,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.13"
+      - uses: astral-sh/setup-uv@v6
       - name: Build
-        run: python src/lore_build.py
+        run: uv run --frozen python src/lore_build.py
       - name: Check the build produced the page
         run: test -s dist/index.html
       - uses: actions/configure-pages@v5

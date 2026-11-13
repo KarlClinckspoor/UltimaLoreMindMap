@@ -5,6 +5,8 @@
 #            ("name" = known proper noun not yet classified; shows grey in the map)
 #   aliases  other spellings / titles that should count as the same node
 #   games    restrict matching to these games (omit = all games)
+#   speaker_aliases  names that only identify this entity as a dialogue SPEAKER (not matched in
+#            text), for games listed in speaker_games (default: all of `games`)
 #   ci       case-insensitive matching (default false; use only for distinctive words)
 #   exclude  regexes; a match whose surrounding sentence hits one of these is ignored
 #
@@ -343,3 +345,17 @@ type = "place"
 name = "Underworld"
 type = "place"
 games = ["u5", "u6", "uw1", "uw2"]
+
+# ---------------------------------------------------------------- developers in the games
+# Real people who appear as in-game characters. One node, however many guises.
+[warren-spector]
+name = "Warren Spector"
+type = "character"
+# Dr. Johann Spector (Savage Empire, Martian Dreams; Zipactriotl is his mad persona), Lord
+# Spektor the treasurer (Serpent Isle), the crypt of Spector (U6 sign: "Reference to project
+# director Warren Spector"). Not U7, where "Spector" is Caroline Spector, co-author of
+# The Avatar Adventures, a different person. Bare "Johann" is not an alias (U6 has Yodeling Johann).
+aliases = ["Spector", "Spektor", "Lord Spektor", "Johann Spector", "Dr. Spector", "Dr. Johann Spector", "Zipactriotl"]
+games = ["se", "md", "u6", "u7p2"]
+speaker_aliases = ["Johann"]
+speaker_games = ["se", "md"]

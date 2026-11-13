@@ -127,6 +127,9 @@ class Tagger:
                     continue
                 for alias in [e["name"], *e["aliases"]]:
                     self.speaker_index.setdefault((g, alias.lower()), e["id"])
+                if g in e.get("speaker_games", games):
+                    for alias in e.get("speaker_aliases", []):
+                        self.speaker_index.setdefault((g, alias.lower()), e["id"])
 
     @staticmethod
     def _compile(table: dict, flags: int):

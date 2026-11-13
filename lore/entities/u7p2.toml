@@ -230,11 +230,6 @@ name = "Petra"
 type = "character"
 games = ["u7p2"]
 
-[spektor]
-name = "Spektor"
-type = "character"
-games = ["u7p2"]
-
 [scots]
 name = "Scots"
 type = "character"

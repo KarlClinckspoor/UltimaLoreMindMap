@@ -14,10 +14,10 @@ in-game text, manual, cluebook, guide, interview, design doc), each with a link 
 where the text came from.
 
 ```
-python src/lore_build.py --serve   # build and open http://localhost:8000
+uv run python src/lore_build.py --serve   # build and open http://localhost:8000
 ```
 
-Needs Python 3.11+, no extra packages. `dist/index.html` is a self-contained copy to host
+Uses [uv](https://docs.astral.sh/uv/) (it fetches Python 3.13 itself); the build needs no extra packages. `dist/index.html` is a self-contained copy to host
 anywhere. Sources live in `lore/sources.toml`, topics in `lore/entities/*.toml`.
 See [docs/ROADMAP.md](docs/ROADMAP.md) for what's covered and the plan for the rest.
 
@@ -52,7 +52,9 @@ Areas to contribute:
 * Revising and improving the Python tools.
   * Formatter is `black`, line length is 100 characters.
   * Avoid inserting dependencies when possible.
-  * `nltk` with the `popular` corpus is used. `pip` install it, then `python -c "import nltk; nltk.download('popular')"`
+  * The Obsidian wikilink scripts use `nltk` (with the `popular` corpus) and `regex`:
+    `uv sync --group wikilinks`, then `uv run python -c "import nltk; nltk.download('popular')"`.
+  * Dev tools: `uv sync --group dev`, then `uv run black src`.
 
 ## Possible inclusions
 

@@ -110,13 +110,6 @@ name = "Dokray"
 type = "character"
 games = ["se"]
 
-# merged: SE has three NPC records for him -- Zipactriotl (his mad persona: 'my former role as Zipactriotl, self-serving shaman of the Nahuatla'), Spector and Johann (sane again). MD's Spector introduces himself with the same line ('I am Dr. Johann Spector, of course', 'just call me Johann'), same portrait text; judged the same person
-[johann-spector]
-name = "Johann Spector"
-type = "character"
-aliases = ["Johann", "Spector", "Zipactriotl", "Dr. Spector", "Dr. Johann Spector"]
-games = ["se", "md"]
-
 [kunawo]
 name = "Kunawo"
 type = "character"

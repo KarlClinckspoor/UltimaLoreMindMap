@@ -66,7 +66,7 @@ name = "Anya"
 type = "character"
 games = ["u6"]
 
-# merged: U6 'old Horance', the mad rhyming mage of Skara Brae = U7 Horance the Liche of Skara Brae
+# merged: U6 'old Horance', the mad rhyming mage of Skara Brae = U7 Horance the Liche of Skara Brae (same person, confirmed by the repo owner)
 [horance]
 name = "Horance"
 type = "character"
@@ -314,11 +314,11 @@ name = "Tiberius"
 type = "character"
 games = ["u6"]
 
-# merged: U7 'Your old friend Nicodemus'. U9 also has a Nicodemus (not linked: unchecked)
+# merged: U6, U7 'Your old friend Nicodemus' and U9 (same mage, confirmed by the repo owner)
 [nicodemus]
 name = "Nicodemus"
 type = "character"
-games = ["u6", "u7"]
+games = ["u6", "u7", "u9"]
 
 [fyodor]
 name = "Fyodor"
