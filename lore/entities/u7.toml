@@ -29,20 +29,17 @@ name = "Owings"
 type = "character"
 games = ["u7"]
 
-[quenton-u7]
-name = "Quenton"
+[lasher]
+name = "Lasher"
 type = "character"
+aliases = ["Lasher (Alias The Unicorn)", "Lasher the Unicorn"]
 games = ["u7"]
 
-[lasher-alias-the-unicorn]
-name = "Lasher (Alias The Unicorn)"
-type = "character"
-games = ["u7"]
-
+# merged: UW2 is set in Castle British a year after U7 with U7's cast
 [feridwyn]
 name = "Feridwyn"
 type = "character"
-games = ["u7"]
+games = ["u7", "uw2"]
 
 [sprellic]
 name = "Sprellic"
@@ -67,7 +64,6 @@ games = ["u7"]
 [lord-britishs-evil-twin]
 name = "Lord British's Evil Twin"
 type = "character"
-aliases = ["British's Evil Twin"]
 games = ["u7"]
 
 [morfin]
@@ -75,18 +71,15 @@ name = "Morfin"
 type = "character"
 games = ["u7"]
 
+# alias: the dialogue mostly spells him Malloy
 [molloy]
 name = "Molloy"
 type = "character"
+aliases = ["Malloy"]
 games = ["u7"]
 
 [danag]
 name = "Danag"
-type = "character"
-games = ["u7"]
-
-[gorn-u7]
-name = "Gorn"
 type = "character"
 games = ["u7"]
 
@@ -110,20 +103,11 @@ name = "Robin"
 type = "character"
 games = ["u7"]
 
-[penumbra-u7]
-name = "Penumbra"
-type = "character"
-games = ["u7"]
-
+# merged: UW2 is set in Castle British a year after U7 with U7's cast (UW2 Patterson: 'tell Judith I am sorry'; Mayor Patterson)
 [patterson]
 name = "Patterson"
 type = "character"
-games = ["u7"]
-
-[nicodemus-u7]
-name = "Nicodemus"
-type = "character"
-games = ["u7"]
+games = ["u7", "uw2"]
 
 [mandy]
 name = "Mandy"
@@ -160,9 +144,10 @@ name = "Willy"
 type = "character"
 games = ["u7"]
 
-[martingo-alias-the-sultan-of-spektran]
-name = "Martingo (Alias The Sultan Of Spektran)"
+[martingo]
+name = "Martingo"
 type = "character"
+aliases = ["Martingo (Alias The Sultan Of Spektran)", "Sultan of Spektran"]
 games = ["u7"]
 
 [rankin]
@@ -200,26 +185,17 @@ name = "Weston"
 type = "character"
 games = ["u7"]
 
-[horance-u7]
-name = "Horance"
-type = "character"
-games = ["u7"]
-
-[draxinusom-u7]
-name = "Draxinusom"
-type = "character"
-games = ["u7"]
-
 [sir-denton]
 name = "Sir Denton"
 type = "character"
 aliases = ["Denton"]
 games = ["u7"]
 
+# merged: UW2 is set in Castle British a year after U7 with U7's cast
 [nelson]
 name = "Nelson"
 type = "character"
-games = ["u7"]
+games = ["u7", "uw2"]
 
 [burnside]
 name = "Burnside"
@@ -292,11 +268,12 @@ name = "Phearcy"
 type = "character"
 games = ["u7"]
 
+# merged: UW2 is set in Castle British a year after U7 with U7's cast
 [lady-tory]
 name = "Lady Tory"
 type = "character"
 aliases = ["Tory"]
-games = ["u7"]
+games = ["u7", "uw2"]
 
 [cynthia]
 name = "Cynthia"
@@ -429,9 +406,10 @@ name = "Glenno"
 type = "character"
 games = ["u7"]
 
-[shandu-shanda-and-shando-the-three-headed-hydra]
-name = "Shandu, Shanda And Shando, The Three-Headed Hydra"
+[shandu-shanda-and-shando]
+name = "Shandu, Shanda and Shando"
 type = "character"
+aliases = ["Shandu, Shanda And Shando, The Three-Headed Hydra", "Three-Headed Hydra"]
 games = ["u7"]
 
 [sir-richter]
@@ -505,9 +483,11 @@ name = "Auston"
 type = "character"
 games = ["u7"]
 
-[murray-alias-papa]
-name = "Murray (Alias Papa)"
+# U7 Papa of the Bee Cave; not the U6 cyclops Papa
+[murray]
+name = "Murray"
 type = "character"
+aliases = ["Murray (Alias Papa)"]
 games = ["u7"]
 
 [forbrak]
@@ -540,18 +520,14 @@ name = "Anton"
 type = "character"
 games = ["u7"]
 
+# merged: UW2 is set in Castle British a year after U7 with U7's cast
 [syria]
 name = "Syria"
 type = "character"
-games = ["u7"]
+games = ["u7", "uw2"]
 
 [gordon]
 name = "Gordon"
-type = "character"
-games = ["u7"]
-
-[sherry-u7]
-name = "Sherry"
 type = "character"
 games = ["u7"]
 
@@ -570,10 +546,11 @@ name = "Ferryman"
 type = "character"
 games = ["u7"]
 
+# merged: UW2 is set in Castle British a year after U7 with U7's cast
 [miranda]
 name = "Miranda"
 type = "character"
-games = ["u7"]
+games = ["u7", "uw2"]
 
 [gargan]
 name = "Gargan"
@@ -600,18 +577,15 @@ name = "Brownie"
 type = "character"
 games = ["u7"]
 
+# alias: the dialogue spells him Effrem
 [effram]
 name = "Effram"
 type = "character"
+aliases = ["Effrem"]
 games = ["u7"]
 
 [de-maria]
 name = "De Maria"
-type = "character"
-games = ["u7"]
-
-[rudyom-u7]
-name = "Rudyom"
 type = "character"
 games = ["u7"]
 
@@ -656,11 +630,6 @@ type = "character"
 aliases = ["Heather"]
 games = ["u7"]
 
-[smith-u7]
-name = "Smith"
-type = "character"
-games = ["u7"]
-
 [clint]
 name = "Clint"
 type = "character"
@@ -701,10 +670,11 @@ name = "Addom"
 type = "character"
 games = ["u7"]
 
+# merged: UW2 is set in Castle British a year after U7 with U7's cast
 [charles]
 name = "Charles"
 type = "character"
-games = ["u7"]
+games = ["u7", "uw2"]
 
 [grod]
 name = "Grod"
@@ -717,8 +687,9 @@ type = "character"
 games = ["u7"]
 
 [frank-the-fox]
-name = "Frank The Fox"
+name = "Frank the Fox"
 type = "character"
+aliases = ["Frank The Fox"]
 games = ["u7"]
 
 [wayne]
@@ -888,10 +859,11 @@ name = "Thad"
 type = "character"
 games = ["u7"]
 
+# merged: UW2 is set in Castle British a year after U7 with U7's cast
 [nell]
 name = "Nell"
 type = "character"
-games = ["u7"]
+games = ["u7", "uw2"]
 
 [apollonia]
 name = "Apollonia"
@@ -1030,9 +1002,11 @@ name = "Wislem"
 type = "character"
 games = ["u7"]
 
-[myrtle-alias-mama]
-name = "Myrtle (Alias Mama)"
+# U7 Mama; not the U6 cyclops Mama
+[myrtle]
+name = "Myrtle"
 type = "character"
+aliases = ["Myrtle (Alias Mama)"]
 games = ["u7"]
 
 [chad]
@@ -1045,14 +1019,18 @@ name = "Sasha"
 type = "character"
 games = ["u7"]
 
+# type: the talking shrine on the Isle of the Avatar (U7)
 [shrine-of-love]
-name = "Shrine Of Love"
-type = "character"
+name = "Shrine of Love"
+type = "place"
+aliases = ["Shrine Of Love"]
 games = ["u7"]
 
+# type: the talking shrine on the Isle of the Avatar (U7)
 [shrine-of-truth]
-name = "Shrine Of Truth"
-type = "character"
+name = "Shrine of Truth"
+type = "place"
+aliases = ["Shrine Of Truth"]
 games = ["u7"]
 
 [sir-jeff]
@@ -1061,9 +1039,11 @@ type = "character"
 aliases = ["Jeff"]
 games = ["u7"]
 
+# type: the talking shrine on the Isle of the Avatar (U7)
 [shrine-of-courage]
-name = "Shrine Of Courage"
-type = "character"
+name = "Shrine of Courage"
+type = "place"
+aliases = ["Shrine Of Courage"]
 games = ["u7"]
 
 [rayburt]
@@ -1136,10 +1116,11 @@ name = "Kristy"
 type = "character"
 games = ["u7"]
 
-[emps-various]
-name = "Emps, Various"
-type = "character"
-aliases = ["Emps"]
+# type: the ape-like Emp race of the Silverleaf woods, not one person
+[emps]
+name = "Emps"
+type = "creature"
+aliases = ["Emps, Various", "Emp"]
 games = ["u7"]
 
 [silamo]
@@ -1162,19 +1143,11 @@ name = "Markus"
 type = "character"
 games = ["u7"]
 
+# type: the Dark Core, Exodus's remains (a talking object)
 [dark-core-of-exodus]
-name = "Dark Core Of Exodus"
-type = "character"
-games = ["u7"]
-
-[trinsic-guard]
-name = "Trinsic Guard"
-type = "character"
-games = ["u7"]
-
-[palace-guard]
-name = "Palace Guard"
-type = "character"
+name = "Dark Core of Exodus"
+type = "item"
+aliases = ["Dark Core Of Exodus"]
 games = ["u7"]
 
 [meryl]
@@ -1184,5 +1157,49 @@ games = ["u7"]
 
 [dustin]
 name = "Dustin"
+type = "character"
+games = ["u7"]
+
+# added: real NPC skipped by seed_entities.py (ordinary word)
+[battles]
+name = "Battles"
+type = "character"
+games = ["u7"]
+
+# added: real NPC skipped by seed_entities.py (ordinary word)
+[amber]
+name = "Amber"
+type = "character"
+games = ["u7"]
+
+# added: real NPC skipped by seed_entities.py (ordinary word)
+[smithy]
+name = "Smithy"
+type = "character"
+games = ["u7"]
+
+# added: real NPC skipped by seed_entities.py (ordinary word)
+[lucky]
+name = "Lucky"
+type = "character"
+games = ["u7"]
+
+# added: real NPC skipped by seed_entities.py (ordinary word); head cook, wife of Bennie
+[boots]
+name = "Boots"
+type = "character"
+games = ["u7"]
+exclude = ["@Clothing\\? Boots\\?@"]
+
+# added: the golem speaking as '(Bollux's Brother)'
+[adjhar]
+name = "Adjhar"
+type = "character"
+aliases = ["(Bollux's Brother)"]
+games = ["u7"]
+
+# added: the golem who gives his heart for Adjhar (named in text, no speaker record)
+[bollux]
+name = "Bollux"
 type = "character"
 games = ["u7"]

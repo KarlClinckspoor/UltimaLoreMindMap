@@ -16,6 +16,7 @@ games = ["u8"]
 [tenebrae]
 name = "Tenebrae"
 type = "place"
+games = ["u8"]
 
 [plateau]
 name = "Plateau"
@@ -37,6 +38,7 @@ games = ["u8"]
 name = "Argentrock Isle"
 type = "place"
 aliases = ["Argentrock"]
+games = ["u8"]
 
 [enclave]
 name = "Sorcerer's Enclave"
@@ -47,39 +49,48 @@ games = ["u8"]
 [windy-point]
 name = "Windy Point"
 type = "place"
+games = ["u8"]
 
 [pit-of-death]
 name = "Pit of Death"
 type = "place"
+games = ["u8"]
 
 [carthax-lake]
 name = "Carthax Lake"
 type = "place"
 aliases = ["Carthax"]
+games = ["u8"]
 
 [morgaelin]
 name = "Morgaelin"
 type = "place"
+games = ["u8"]
 
 [hall-mountain-king]
 name = "Hall of the Mountain King"
 type = "place"
+games = ["u8"]
 
 [vengeance-bay]
 name = "Vengeance Bay"
 type = "place"
+games = ["u8"]
 
 [temple-flowing-waters]
 name = "Temple of Flowing Waters"
 type = "place"
+games = ["u8"]
 
 [netherworld]
 name = "Netherworld"
 type = "place"
+games = ["u8"]
 
 [lost-vale]
 name = "Lost Vale"
 type = "place"
+games = ["u8"]
 
 [pentagram]
 name = "Pentagram"
@@ -98,25 +109,30 @@ games = ["u8", "meta"]
 name = "Lithos"
 type = "deity"
 aliases = ["Mountain King", "Elemental of Earth", "Titan of Earth"]
+games = ["u8"]
 
 [hydros]
 name = "Hydros"
 type = "deity"
 aliases = ["Elemental of Water", "Titan of Water"]
+games = ["u8"]
 
 [stratos]
 name = "Stratos"
 type = "deity"
 aliases = ["Elemental of Air", "Titan of Air"]
+games = ["u8"]
 
 [pyros]
 name = "Pyros"
 type = "deity"
 aliases = ["Lord of Flame", "Elemental of Fire", "Titan of Fire"]
+games = ["u8"]
 
 [mystic-voice]
 name = "Mystic Voice"
 type = "character"
+games = ["u8"]
 
 [zealan-deities]
 name = "Ancient Ones"
@@ -126,19 +142,23 @@ games = ["u8"]
 [amoras]
 name = "Amoras"
 type = "deity"
+games = ["u8"]
 
 [odion]
 name = "Odion"
 type = "deity"
+games = ["u8"]
 
 [apathas]
 name = "Apathas"
 type = "deity"
+games = ["u8"]
 
 [remvatos]
 name = "Remvatos"
 type = "deity"
 aliases = ["The Observer"]
+games = ["u8"]
 
 [khumash-gor]
 name = "Khumash-Gor"
@@ -146,6 +166,8 @@ type = "character"
 aliases = ["Khumash Gor", "Khumash"]
 
 # ---------------------------------------------------------------- elements (u8 only)
+games = ["u8"]
+
 [earth-element]
 name = "Earth (element)"
 type = "concept"
@@ -209,11 +231,13 @@ games = ["u8"]
 [truename]
 name = "Truename"
 type = "concept"
+games = ["u8"]
 
 [zealans]
 name = "Zealans"
 type = "group"
 aliases = ["Zealan"]
+games = ["u8"]
 
 [acolytes]
 name = "Acolytes"
@@ -225,26 +249,32 @@ games = ["u8"]
 [first-epoch]
 name = "First Epoch"
 type = "event"
+games = ["u8"]
 
 [second-epoch]
 name = "Second Epoch"
 type = "event"
+games = ["u8"]
 
 [third-epoch]
 name = "Third Epoch"
 type = "event"
+games = ["u8"]
 
 [fourth-epoch]
 name = "Fourth Epoch"
 type = "event"
+games = ["u8"]
 
 [ceremony-of-bonding]
 name = "Ceremony of Bonding"
 type = "event"
+games = ["u8"]
 
 [ritual-of-summoning]
 name = "Ritual of Summoning"
 type = "event"
+games = ["u8"]
 
 [times-of-day]
 name = "Times of day"
@@ -258,10 +288,13 @@ type = "concept"
 aliases = ["Aphelion", "Mesostel", "Perivolcan"]
 
 # ---------------------------------------------------------------- items
+games = ["u8"]
+
 [blackrock]
 name = "Blackrock"
 type = "item"
 aliases = ["blackrock"]
+games = ["u8"]
 
 [obsidian]
 name = "Obsidian"
@@ -277,32 +310,40 @@ games = ["u8"]
 [tongue-of-flame]
 name = "Tongue of Flame"
 type = "item"
+games = ["u8"]
 
 [heart-of-earth]
 name = "Heart of Earth"
 type = "item"
+games = ["u8"]
 
 [breath-of-wind]
 name = "Breath of Wind"
 type = "item"
+games = ["u8"]
 
 [tear-of-the-seas]
 name = "Tear of the Seas"
 type = "item"
+games = ["u8"]
 
 [skull-of-quakes]
 name = "Skull of Quakes"
 type = "item"
+games = ["u8"]
 
 [blackmoor]
 name = "Blackmoor"
 type = "item"
+games = ["u8"]
 
 [blackwine]
 name = "Blackwine"
 type = "item"
 
 # ---------------------------------------------------------------- creatures
+games = ["u8"]
+
 [kith]
 name = "Kith"
 type = "creature"
@@ -312,6 +353,7 @@ games = ["u8"]
 name = "Torax"
 type = "creature"
 aliases = ["Toraxen", "Toraxes", "torax", "toraxen"]
+games = ["u8"]
 
 [troll]
 name = "Troll"
@@ -332,6 +374,7 @@ games = ["u8"]
 [aerial-servant]
 name = "Aerial Servant"
 type = "creature"
+games = ["u8"]
 
 [daemon]
 name = "Daemon"
@@ -353,10 +396,12 @@ games = ["u8"]
 [lurker]
 name = "Lurker"
 type = "creature"
+games = ["u8"]
 
 [skeleton-warrior]
 name = "Skeleton Warrior"
 type = "creature"
+games = ["u8"]
 
 [golem]
 name = "Golem"
@@ -369,100 +414,124 @@ games = ["u8"]
 name = "Mordea"
 type = "character"
 aliases = ["Lady Mordea"]
+games = ["u8"]
 
 [beren]
 name = "Beren"
 type = "character"
+games = ["u8"]
 
 [aramina]
 name = "Aramina"
 type = "character"
+games = ["u8"]
 
 [bentic]
 name = "Bentic"
 type = "character"
 aliases = ["Bentac", "Ventac"]
+games = ["u8"]
 
 [mythran]
 name = "Mythran"
 type = "character"
+games = ["u8"]
 
 [malchir]
 name = "Malchir"
 type = "character"
+games = ["u8"]
 
 [vividos]
 name = "Vividos"
 type = "character"
+games = ["u8"]
 
 [stellos]
 name = "Stellos"
 type = "character"
+games = ["u8"]
 
 [salkind]
 name = "Salkind"
 type = "character"
+games = ["u8"]
 
 [devon]
 name = "Devon"
 type = "character"
+games = ["u8"]
 
 [darion]
 name = "Darion"
 type = "character"
+games = ["u8"]
 
 [cyrrus]
 name = "Cyrrus"
 type = "character"
+games = ["u8"]
 
 [gwillim]
 name = "Gwillim"
 type = "character"
 aliases = ["Gwilliam"]
+games = ["u8"]
 
 [jenna]
 name = "Jenna"
 type = "character"
+games = ["u8"]
 
 [kilandra]
 name = "Kilandra"
 type = "character"
+games = ["u8"]
 
 [mentar]
 name = "Mentar"
 type = "character"
+games = ["u8"]
 
 [orlok]
 name = "Orlok"
 type = "character"
+games = ["u8"]
 
 [rhian]
 name = "Rhian"
 type = "character"
+games = ["u8"]
 
 [shaana]
 name = "Shaana"
 type = "character"
+games = ["u8"]
 
 [tallon]
 name = "Tallon"
 type = "character"
+games = ["u8"]
 
 [tarna]
 name = "Tarna"
 type = "character"
+games = ["u8"]
 
 [torwin]
 name = "Torwin"
 type = "character"
+games = ["u8"]
 
 [vardion]
 name = "Vardion"
 type = "character"
+games = ["u8"]
 
 [xavier]
 name = "Xavier"
 type = "character"
+games = ["u8"]
 
 [bane]
 name = "Bane"
@@ -472,274 +541,345 @@ games = ["u8"]
 [cardas]
 name = "Cardas"
 type = "character"
+games = ["u8"]
 
 [corinth]
 name = "Corinth"
 type = "character"
+games = ["u8"]
 
 [daemos]
 name = "Daemos"
 type = "character"
+games = ["u8"]
 
 [emrichol]
 name = "Emrichol"
 type = "character"
+games = ["u8"]
 
 [gorgrond]
 name = "Gorgrond"
 type = "character"
+games = ["u8"]
 
 [korick]
 name = "Korick"
 type = "character"
+games = ["u8"]
 
 [kothius]
 name = "Kothius"
 type = "character"
 
 # ---------------------------------------------------------------- characters (mentioned)
+games = ["u8"]
+
 [lothian]
 name = "Lothian"
 type = "character"
+games = ["u8"]
 
 [moriens]
 name = "Moriens"
 type = "character"
+games = ["u8"]
 
 [kalen]
 name = "Kalen"
 type = "character"
+games = ["u8"]
 
 [toran]
 name = "Toran"
 type = "character"
+games = ["u8"]
 
 [elsmil]
 name = "Elsmil"
 type = "character"
+games = ["u8"]
 
 [galious]
 name = "Galious"
 type = "character"
+games = ["u8"]
 
 [corodin]
 name = "Corodin"
 type = "character"
+games = ["u8"]
 
 [yevaud]
 name = "Yevaud"
 type = "character"
+games = ["u8"]
 
 [knarl]
 name = "Knarl"
 type = "character"
+games = ["u8"]
 
 [lleu]
 name = "Lleu"
 type = "character"
+games = ["u8"]
 
 [celidia]
 name = "Celidia"
 type = "character"
+games = ["u8"]
 
 [keldan]
 name = "Keldan"
 type = "character"
+games = ["u8"]
 
 [treal]
 name = "Treal"
 type = "character"
+games = ["u8"]
 
 [kean]
 name = "Kean"
 type = "character"
 aliases = ["Lord Kean"]
+games = ["u8"]
 
 [veras]
 name = "Veras"
 type = "character"
+games = ["u8"]
 
 [brogdan]
 name = "Brogdan"
 type = "character"
 
 # ---------------------------------------------------------------- unclassified (from the wordlist)
+games = ["u8"]
+
 [alain]
 name = "Alain"
 type = "name"
+games = ["u8"]
 
 [arianna]
 name = "Arianna"
 type = "name"
+games = ["u8"]
 
 [armin]
 name = "Armin"
 type = "name"
+games = ["u8"]
 
 [aren]
 name = "Aren"
 type = "name"
+games = ["u8"]
 
 [bentos]
 name = "Bentos"
 type = "name"
+games = ["u8"]
 
 [brandem]
 name = "Brandem"
 type = "name"
+games = ["u8"]
 
 [bulgie]
 name = "Bulgie"
 type = "name"
+games = ["u8"]
 
 [cekar]
 name = "Cekar"
 type = "name"
+games = ["u8"]
 
 [dibeyer]
 name = "Dibeyer"
 type = "name"
+games = ["u8"]
 
 [doloras]
 name = "Doloras"
 type = "name"
+games = ["u8"]
 
 [dungbreath]
 name = "Dungbreath"
 type = "name"
+games = ["u8"]
 
 [elaina]
 name = "Elaina"
 type = "name"
+games = ["u8"]
 
 [elise]
 name = "Elise"
 type = "name"
+games = ["u8"]
 
 [felicitar]
 name = "Felicitar"
 type = "name"
+games = ["u8"]
 
 [forencia]
 name = "Forencia"
 type = "name"
+games = ["u8"]
 
 [freut]
 name = "Freut"
 type = "name"
+games = ["u8"]
 
 [graner]
 name = "Graner"
 type = "name"
+games = ["u8"]
 
 [jaynela]
 name = "Jaynela"
 type = "name"
+games = ["u8"]
 
 [jely]
 name = "Jely"
 type = "name"
+games = ["u8"]
 
 [karpese]
 name = "Karpese"
 type = "name"
+games = ["u8"]
 
 [kram]
 name = "Kram"
 type = "name"
+games = ["u8"]
 
 [maedron]
 name = "Maedron"
 type = "name"
+games = ["u8"]
 
 [mandril]
 name = "Mandril"
 type = "name"
+games = ["u8"]
 
 [mordra]
 name = "Mordra"
 type = "name"
+games = ["u8"]
 
 [morduin]
 name = "Morduin"
 type = "name"
+games = ["u8"]
 
 [nadayr]
 name = "Nadayr"
 type = "name"
+games = ["u8"]
 
 [nehdra]
 name = "Nehdra"
 type = "name"
+games = ["u8"]
 
 [nobbit]
 name = "Nobbit"
 type = "name"
+games = ["u8"]
 
 [nolandru]
 name = "Nolandru"
 type = "name"
+games = ["u8"]
 
 [pedert]
 name = "Pedert"
 type = "name"
+games = ["u8"]
 
 [pellgun]
 name = "Pellgun"
 type = "name"
+games = ["u8"]
 
 [prevan]
 name = "Prevan"
 type = "name"
+games = ["u8"]
 
 [sabriane]
 name = "Sabriane"
 type = "name"
+games = ["u8"]
 
 [sladek]
 name = "Sladek"
 type = "name"
+games = ["u8"]
 
 [strem]
 name = "Strem"
 type = "name"
+games = ["u8"]
 
 [sysaphus]
 name = "Sysaphus"
 type = "name"
+games = ["u8"]
 
 [timyra]
 name = "Timyra"
 type = "name"
+games = ["u8"]
 
 [toliver]
 name = "Toliver"
 type = "name"
+games = ["u8"]
 
 [tordaem]
 name = "Tordaem"
 type = "name"
+games = ["u8"]
 
 [trecian]
 name = "Trecian"
 type = "name"
+games = ["u8"]
 
 [trixter]
 name = "Trixter"
 type = "name"
+games = ["u8"]
 
 [varkus]
 name = "Varkus"
 type = "name"
+games = ["u8"]
 
 [vintros]
 name = "Vintros"
 type = "name"
+games = ["u8"]
 
 [vittek]
 name = "Vittek"
 type = "name"
+games = ["u8"]
 
 [yradan]
 name = "Yradan"
 type = "name"
+games = ["u8"]
+

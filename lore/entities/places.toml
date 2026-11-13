@@ -1,0 +1,133 @@
+# Places beyond the core towns (core.toml has Britain ... Lycaeum, Britannia, Serpent Isle).
+# Chosen from the Codex transcripts' section headings and kept only when the name is used in
+# the corpus. Scoped (`games`) where the name is also an ordinary word or means another thing
+# elsewhere. Format: see core.toml.
+
+# ---------------------------------------------------------------- Britannia
+[new-magincia]
+name = "New Magincia"
+type = "place"
+# separate from Magincia (core.toml) on purpose
+
+[terfin]
+name = "Terfin"
+type = "place"
+
+[valoria]
+name = "Valoria"
+type = "place"
+
+[ambrosia]
+name = "Ambrosia"
+type = "place"
+
+[isle-of-the-avatar]
+name = "Isle of the Avatar"
+type = "place"
+
+[spiritwood]
+name = "Spiritwood"
+type = "place"
+
+[deep-forest]
+name = "Deep Forest"
+type = "place"
+
+[stonegate]
+name = "Stonegate"
+type = "place"
+games = ["u6"]
+
+[dagger-isle]
+name = "Dagger Isle"
+type = "place"
+games = ["u6"]
+
+# The dungeons of Britannia
+[despise]
+name = "Despise"
+type = "place"
+
+[destard]
+name = "Destard"
+type = "place"
+
+[hythloth]
+name = "Hythloth"
+type = "place"
+
+[covetous]
+name = "Covetous"
+type = "place"
+games = ["u4", "u5", "u6", "u7", "u9"]
+
+# ---------------------------------------------------------------- Serpent Isle
+[moonshade]
+name = "Moonshade"
+type = "place"
+
+[fawn]
+name = "Fawn"
+type = "place"
+games = ["u7", "u7p2"]
+
+[monitor]
+name = "Monitor"
+type = "place"
+games = ["u7p2"]
+
+[sleeping-bull]
+name = "Sleeping Bull"
+type = "place"
+games = ["u7p2"]
+
+[silverpate]
+name = "Silverpate"
+type = "place"
+games = ["u7p2"]
+
+# ---------------------------------------------------------------- Savage Empire
+[eodon]
+name = "Eodon"
+type = "place"
+aliases = ["Valley of Eodon"]
+
+[kotl]
+name = "Kotl"
+type = "place"
+games = ["se"]
+
+[tichticatl]
+name = "Tichticatl"
+type = "place"
+games = ["se"]
+
+# ---------------------------------------------------------------- Martian Dreams
+[mars]
+name = "Mars"
+type = "place"
+games = ["md"]
+
+[xorinia]
+name = "Xorinia"
+type = "place"
+
+[elysium]
+name = "Elysium"
+type = "place"
+games = ["md"]
+
+[hellas]
+name = "Hellas"
+type = "place"
+games = ["md"]
+
+[olympus]
+name = "Olympus"
+type = "place"
+games = ["md"]
+
+[argyre]
+name = "Argyre"
+type = "place"
+games = ["md"]

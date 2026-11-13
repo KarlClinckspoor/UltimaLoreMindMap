@@ -19,10 +19,11 @@ name = "Homer"
 type = "character"
 games = ["u6"]
 
+# alias: bare 'Cat' dropped, it matched 'the Cat's Lair' (his tavern)
 [dr-cat]
-name = "Dr  Cat"
+name = "Dr. Cat"
 type = "character"
-aliases = ["Cat"]
+aliases = ["Dr  Cat", "Dr Cat"]
 games = ["u6"]
 
 [arturos]
@@ -58,7 +59,6 @@ games = ["u6"]
 [captain-john]
 name = "Captain John"
 type = "character"
-aliases = ["John"]
 games = ["u6"]
 
 [anya]
@@ -66,10 +66,12 @@ name = "Anya"
 type = "character"
 games = ["u6"]
 
+# merged: U6 'old Horance', the mad rhyming mage of Skara Brae = U7 Horance the Liche of Skara Brae
 [horance]
 name = "Horance"
 type = "character"
-games = ["u6"]
+aliases = ["the Liche", "The Liche", "Horance the Liche"]
+games = ["u6", "u7"]
 
 [dezana]
 name = "Dezana"
@@ -116,10 +118,11 @@ name = "Terri"
 type = "character"
 games = ["u6"]
 
+# merged: U7 'asleep for 200 years, looks just as she did upon your last visit'
 [penumbra]
 name = "Penumbra"
 type = "character"
-games = ["u6"]
+games = ["u6", "u7"]
 
 [trenton]
 name = "Trenton"
@@ -246,16 +249,6 @@ name = "Sasha"
 type = "character"
 games = ["u6"]
 
-[foodmaker]
-name = "Foodmaker"
-type = "character"
-games = ["u6"]
-
-[sutek-u6]
-name = "Sutek"
-type = "character"
-games = ["u6"]
-
 [xiao]
 name = "Xiao"
 type = "character"
@@ -321,15 +314,11 @@ name = "Tiberius"
 type = "character"
 games = ["u6"]
 
-[loubet]
-name = "Loubet"
-type = "character"
-games = ["u6"]
-
+# merged: U7 'Your old friend Nicodemus'. U9 also has a Nicodemus (not linked: unchecked)
 [nicodemus]
 name = "Nicodemus"
 type = "character"
-games = ["u6"]
+games = ["u6", "u7"]
 
 [fyodor]
 name = "Fyodor"
@@ -341,20 +330,16 @@ name = "Charlotte"
 type = "character"
 games = ["u6"]
 
-[sinvraal-u6]
-name = "Sin'Vraal"
-type = "character"
-games = ["u6"]
-
 [tara]
 name = "Tara"
 type = "character"
 games = ["u6"]
 
+# merged: king of the gargoyles, U6/U7 ('to be your old acquaintance'); UW2 'Lord Draxinusom of the gargoyles'
 [draxinusom]
 name = "Draxinusom"
 type = "character"
-games = ["u6"]
+games = ["u6", "u7", "uw2"]
 
 [ben]
 name = "Ben"
@@ -398,11 +383,6 @@ games = ["u6"]
 
 [michael]
 name = "Michael"
-type = "character"
-games = ["u6"]
-
-[smith-u6]
-name = "Smith"
 type = "character"
 games = ["u6"]
 
@@ -507,10 +487,11 @@ name = "Shubin"
 type = "character"
 games = ["u6"]
 
+# merged: Sherry the mouse, U6/U7 ('dost thou not remember Sherry')
 [sherry]
 name = "Sherry"
 type = "character"
-games = ["u6"]
+games = ["u6", "u7"]
 
 [antonio]
 name = "Antonio"
@@ -537,15 +518,11 @@ name = "Morchella"
 type = "character"
 games = ["u6"]
 
+# merged: U7 'older and more senile than when you last saw him'; SI mentions Rudyom's Wand
 [rudyom]
 name = "Rudyom"
 type = "character"
-games = ["u6"]
-
-[kenneth]
-name = "Kenneth"
-type = "character"
-games = ["u6"]
+games = ["u6", "u7", "u7p2"]
 
 [tholden]
 name = "Tholden"
@@ -643,11 +620,6 @@ name = "Mortude"
 type = "character"
 games = ["u6"]
 
-[gorn-u6]
-name = "Gorn"
-type = "character"
-games = ["u6"]
-
 [lynn]
 name = "Lynn"
 type = "character"
@@ -678,10 +650,11 @@ name = "Hendle"
 type = "character"
 games = ["u6"]
 
+# merged: the ghost of the Skara Brae fisherman Quenton, father of Marney, in U6 and U7
 [quenton]
 name = "Quenton"
 type = "character"
-games = ["u6"]
+games = ["u6", "u7"]
 
 [nan]
 name = "Nan"
@@ -718,11 +691,6 @@ name = "Trebor"
 type = "character"
 games = ["u6"]
 
-[tessa]
-name = "Tessa"
-type = "character"
-games = ["u6"]
-
 [merideth]
 name = "Merideth"
 type = "character"
@@ -740,11 +708,6 @@ games = ["u6"]
 
 [sinjen]
 name = "Sinjen"
-type = "character"
-games = ["u6"]
-
-[simon]
-name = "Simon"
 type = "character"
 games = ["u6"]
 
@@ -811,4 +774,36 @@ games = ["u6"]
 [gilron]
 name = "Gilron"
 type = "character"
+games = ["u6"]
+
+# added: real NPC skipped by seed_entities.py (ordinary word)
+[mandrake]
+name = "Mandrake"
+type = "character"
+games = ["u6"]
+
+# added: real NPC skipped by seed_entities.py (ordinary word); ex-captain of the Black Thechu
+[phoenix]
+name = "Phoenix"
+type = "character"
+games = ["u6"]
+
+# added: real NPC skipped by seed_entities.py (ordinary word); brewer of Frasier's Folly
+[rob-frasier]
+name = "Rob Frasier"
+type = "character"
+aliases = ["Rob"]
+games = ["u6"]
+
+# added: real NPC skipped by seed_entities.py (ordinary word)
+[peer]
+name = "Peer"
+type = "character"
+games = ["u6"]
+
+# added: real NPC skipped by seed_entities.py (lower-case name)
+[de-hugh]
+name = "Baron de Hugh"
+type = "character"
+aliases = ["de Hugh"]
 games = ["u6"]

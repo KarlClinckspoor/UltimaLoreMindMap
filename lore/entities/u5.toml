@@ -49,10 +49,11 @@ name = "Jeremy"
 type = "character"
 games = ["u5"]
 
+# merged: the barbarian Gorn who worships Brom; U7: 'whom you have met on one of your previous journeys'
 [gorn]
 name = "Gorn"
 type = "character"
-games = ["u5"]
+games = ["u5", "u6", "u7"]
 
 [wartow]
 name = "Wartow"
@@ -71,11 +72,6 @@ games = ["u5"]
 
 [camile]
 name = "Camile"
-type = "character"
-games = ["u5"]
-
-[smith-u5]
-name = "Smith"
 type = "character"
 games = ["u5"]
 
@@ -150,12 +146,6 @@ name = "Kristi"
 type = "character"
 games = ["u5"]
 
-[lord-kenneth]
-name = "Lord Kenneth"
-type = "character"
-aliases = ["Kenneth"]
-games = ["u5"]
-
 [froed]
 name = "Froed"
 type = "character"
@@ -166,10 +156,11 @@ name = "Anthony"
 type = "character"
 games = ["u5"]
 
+# merged: U5 Joshua: 'Sutek ... lives on a remote isle in the south'; U6 'Sutek lives on an island, far to the south'; U7 Iolo: 'Sutek's old island, which was renamed Terfin'
 [sutek]
 name = "Sutek"
 type = "character"
-games = ["u5"]
+games = ["u5", "u6", "u7"]
 
 [lord-shalineth]
 name = "Lord Shalineth"
@@ -212,12 +203,6 @@ name = "Toede"
 type = "character"
 games = ["u5"]
 
-[lady-tessa-u5]
-name = "Lady Tessa"
-type = "character"
-aliases = ["Tessa"]
-games = ["u5"]
-
 [ava]
 name = "Ava"
 type = "character"
@@ -231,7 +216,6 @@ games = ["u5"]
 [lord-michael]
 name = "Lord Michael"
 type = "character"
-aliases = ["Michael"]
 games = ["u5"]
 
 [scally]
@@ -247,7 +231,6 @@ games = ["u5"]
 [sir-sean]
 name = "Sir Sean"
 type = "character"
-aliases = ["Sean"]
 games = ["u5"]
 
 [fenelon]
@@ -260,9 +243,10 @@ name = "Charlotte"
 type = "character"
 games = ["u5"]
 
-[johne-captain-johne]
-name = "Johne, Captain Johne."
+[captain-johne]
+name = "Captain Johne"
 type = "character"
+aliases = ["Johne, Captain Johne.", "Johne"]
 games = ["u5"]
 
 [cory]
@@ -345,20 +329,15 @@ name = "Foulwell"
 type = "character"
 games = ["u5"]
 
+# merged: the winged 'daemon' (gargoyle) Sin'Vraal, U5 and U6
 [sinvraal]
 name = "Sin'Vraal"
 type = "character"
-games = ["u5"]
+games = ["u5", "u6"]
 
 [windmire]
 name = "Windmire"
 type = "character"
-games = ["u5"]
-
-[monsieur-loubet]
-name = "Monsieur Loubet"
-type = "character"
-aliases = ["Monsieur"]
 games = ["u5"]
 
 [lady-janell]
@@ -378,9 +357,9 @@ type = "character"
 games = ["u5"]
 
 [lady-hayden]
-name = "Lady Hayden."
+name = "Lady Hayden"
 type = "character"
-aliases = ["Hayden"]
+aliases = ["Lady Hayden.", "Hayden"]
 games = ["u5"]
 
 [leona]
@@ -404,10 +383,10 @@ type = "character"
 aliases = ["Adam the Torch"]
 games = ["u5"]
 
+# alias: 'Squire' dropped (a title, not a name)
 [squire-jimmy]
 name = "Squire Jimmy"
 type = "character"
-aliases = ["Squire"]
 games = ["u5"]
 
 [lord-malone]
@@ -420,12 +399,6 @@ games = ["u5"]
 name = "Lord Dalgrin"
 type = "character"
 aliases = ["Dalgrin"]
-games = ["u5"]
-
-[sir-simon-u5]
-name = "Sir Simon"
-type = "character"
-aliases = ["Simon"]
 games = ["u5"]
 
 [rollo]
@@ -561,12 +534,139 @@ name = "Aleyn"
 type = "character"
 games = ["u5"]
 
-[sindar-pause-i-think]
-name = "Sindar...//{pause} ...I think."
+[sindar]
+name = "Sindar"
 type = "character"
+aliases = ["Sindar...//{pause} ...I think."]
 games = ["u5"]
 
 [jacqueline]
 name = "Jacqueline"
+type = "character"
+games = ["u5"]
+
+# merged: U5 Lord Kenneth the Court Composer (U5 Tim: 'Court Composer Sir Kenneth') = U6 Sir Kenneth who teaches composition
+[kenneth]
+name = "Kenneth"
+type = "character"
+aliases = ["Lord Kenneth", "Sir Kenneth"]
+games = ["u5", "u6"]
+
+# merged: the French fencing master Loubet, U5 and U6
+[loubet]
+name = "Loubet"
+type = "character"
+aliases = ["Monsieur Loubet", "Monsieur"]
+games = ["u5", "u6"]
+
+# games: the Shadowlord of U5 (Hatred/Falsehood/Cowardice) who reappears in MD's Dream World
+[astaroth]
+name = "Astaroth"
+type = "character"
+games = ["u5", "md"]
+
+# games: the Shadowlord of U5 (Hatred/Falsehood/Cowardice) who reappears in MD's Dream World
+[faulinei]
+name = "Faulinei"
+type = "character"
+games = ["u5", "md"]
+
+# games: the Shadowlord of U5 (Hatred/Falsehood/Cowardice) who reappears in MD's Dream World
+[nosfentor]
+name = "Nosfentor"
+type = "character"
+games = ["u5", "md"]
+
+# added: real NPC skipped by seed_entities.py (speaker string has script markup)
+[malik]
+name = "Malik"
+type = "character"
+aliases = ["Malik//{set flag 111}{ask name}"]
+games = ["u5"]
+
+# added: real NPC skipped by seed_entities.py (speaker string has script markup)
+[eb]
+name = "Eb"
+type = "character"
+aliases = ["Eb//{set flag 111}{ask name}"]
+games = ["u5"]
+
+# added: real NPC skipped by seed_entities.py (speaker string has script markup)
+[treanna]
+name = "Treanna"
+type = "character"
+aliases = ["Treanna//{set flag 1}{ask name}"]
+games = ["u5"]
+
+# added: real NPC skipped by seed_entities.py (speaker string has script markup)
+[joshua-u5]
+name = "Joshua"
+type = "character"
+aliases = ["Joshua//{set flag 111}{ask name}//"]
+games = ["u5"]
+
+# added: real NPC skipped by seed_entities.py (speaker string has script markup)
+[trian]
+name = "Trian"
+type = "character"
+aliases = ["Trian//{set flag 111}{ask name}"]
+games = ["u5"]
+
+# added: real NPC skipped by seed_entities.py (speaker string has script markup)
+[woolfe]
+name = "Woolfe"
+type = "character"
+aliases = ["Woolfe//{set flag 111}{ask name}"]
+games = ["u5"]
+
+# added: real NPC skipped by seed_entities.py (speaker string has script markup)
+[lord-stuart-the-hungry]
+name = "Lord Stuart the Hungry"
+type = "character"
+aliases = ["Lord Stuart the Hungry//{set flag 111}{keywait} {ask name}"]
+games = ["u5"]
+
+# added: real NPC skipped by seed_entities.py (speaker string has script markup)
+[gruman]
+name = "Gruman"
+type = "character"
+aliases = ["Gruman//{set flag 111}{ask name}"]
+games = ["u5"]
+
+# added: real NPC skipped by seed_entities.py (speaker string has script markup)
+[tetsuo]
+name = "Tetsuo"
+type = "character"
+aliases = ["Tetsuo//{set flag 111}{pause} {ask name}//"]
+games = ["u5"]
+
+# added: real NPC skipped by seed_entities.py (speaker string has script markup)
+[yasuda]
+name = "Yasuda"
+type = "character"
+aliases = ["Yasuda//{set flag 111}{ask name}"]
+games = ["u5"]
+
+# added: real NPC skipped by seed_entities.py (ordinary word)
+[vigil]
+name = "Vigil"
+type = "character"
+games = ["u5"]
+
+# added: real NPC skipped by seed_entities.py (ordinary word)
+[goeth]
+name = "Goeth"
+type = "character"
+games = ["u5"]
+
+# added: real NPC skipped by seed_entities.py (ordinary word)
+[flint]
+name = "Flint"
+type = "character"
+games = ["u5"]
+
+# added: real NPC skipped by seed_entities.py (ordinary word)
+[kraw]
+name = "Kraw"
 type = "character"
 games = ["u5"]

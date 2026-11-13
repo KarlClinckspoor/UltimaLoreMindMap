@@ -4,16 +4,6 @@
 # add aliases, and add the places and concepts the dialogue talks about.
 # Format: see core.toml.
 
-[my-name-is-lord-british-sovereign-of-all-britannia]
-name = "My name is Lord British, Sovereign of all Britannia!"
-type = "character"
-games = ["u4"]
-
-[hawkwind-the-seer]
-name = "Hawkwind the Seer"
-type = "character"
-games = ["u4"]
-
 [talfourd]
 name = "Talfourd"
 type = "character"
@@ -236,12 +226,6 @@ name = "Jingles"
 type = "character"
 games = ["u4"]
 
-[sir-simon]
-name = "Sir Simon"
-type = "character"
-aliases = ["Simon"]
-games = ["u4"]
-
 [shyra]
 name = "Shyra"
 type = "character"
@@ -446,12 +430,6 @@ name = "Calabrini"
 type = "character"
 games = ["u4"]
 
-[lady-tessa]
-name = "Lady Tessa"
-type = "character"
-aliases = ["Tessa"]
-games = ["u4"]
-
 [kline]
 name = "Kline"
 type = "character"
@@ -532,9 +510,10 @@ name = "Ragnar"
 type = "character"
 games = ["u4"]
 
+# type: a talking ankh (LOOK: An ankh); name kept as spoken, with the full stop
 [life]
 name = "Life."
-type = "character"
+type = "item"
 games = ["u4"]
 
 [splot]
@@ -633,8 +612,9 @@ type = "character"
 games = ["u4"]
 
 [rabindranath-tagore]
-name = "Rabindranath tagore"
+name = "Rabindranath Tagore"
 type = "character"
+aliases = ["Rabindranath tagore"]
 games = ["u4"]
 
 [humlock]
@@ -647,9 +627,10 @@ name = "Robert Frasier"
 type = "character"
 games = ["u4"]
 
-[nigel-at-thy-service]
-name = "Nigel, at thy service."
+[nigel]
+name = "Nigel"
 type = "character"
+aliases = ["Nigel, at thy service."]
 games = ["u4"]
 
 [sailor-sam]
@@ -952,7 +933,23 @@ name = "Pix"
 type = "character"
 games = ["u4"]
 
-[smith]
+# merged: the talking horse Smith (U4 white stallion, U5 'strangely familiar horse', U6 'my horse Smith', U7; MD: 'Smith the Horse ... I've helped you before')
+[smith-the-horse]
 name = "Smith"
 type = "character"
-games = ["u4"]
+aliases = ["Smith the Horse"]
+games = ["u4", "u5", "u6", "u7", "md"]
+
+# merged: U6 Tessa: 'I'm Tessa. We met during thy last quest' and Bordermarch 'sank into the sea, along with our keep! ... Simon and I' = U5 Sir Simon & Lady Tessa's keep. U4 keepers 'Sir Simon and Lady Tessa' (Zircon: mystic arms 'I gave unto Sir Simon and Lady Tessa') judged the same couple
+[simon]
+name = "Simon"
+type = "character"
+aliases = ["Sir Simon"]
+games = ["u4", "u5", "u6"]
+
+# merged: see simon
+[tessa]
+name = "Tessa"
+type = "character"
+aliases = ["Lady Tessa"]
+games = ["u4", "u5", "u6"]

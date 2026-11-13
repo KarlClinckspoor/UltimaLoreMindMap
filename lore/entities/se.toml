@@ -24,11 +24,6 @@ name = "Chafblum"
 type = "character"
 games = ["se"]
 
-[spector]
-name = "Spector"
-type = "character"
-games = ["se"]
-
 [balakai]
 name = "Balakai"
 type = "character"
@@ -36,11 +31,6 @@ games = ["se"]
 
 [wamap]
 name = "Wamap"
-type = "character"
-games = ["se"]
-
-[zipactriotl]
-name = "Zipactriotl"
 type = "character"
 games = ["se"]
 
@@ -54,6 +44,7 @@ name = "Intanya"
 type = "character"
 games = ["se"]
 
+# type: tribe of the Valley of Eodon (the speaker is a generic tribesman)
 [urali]
 name = "Urali"
 type = "group"
@@ -119,10 +110,12 @@ name = "Dokray"
 type = "character"
 games = ["se"]
 
-[johann-se]
-name = "Johann"
+# merged: SE has three NPC records for him -- Zipactriotl (his mad persona: 'my former role as Zipactriotl, self-serving shaman of the Nahuatla'), Spector and Johann (sane again). MD's Spector introduces himself with the same line ('I am Dr. Johann Spector, of course', 'just call me Johann'), same portrait text; judged the same person
+[johann-spector]
+name = "Johann Spector"
 type = "character"
-games = ["se"]
+aliases = ["Johann", "Spector", "Zipactriotl", "Dr. Spector", "Dr. Johann Spector"]
+games = ["se", "md"]
 
 [kunawo]
 name = "Kunawo"
@@ -139,6 +132,7 @@ name = "Jumu"
 type = "character"
 games = ["se"]
 
+# type: tribe of the Valley of Eodon (the speaker is a generic tribesman)
 [kurak]
 name = "Kurak"
 type = "group"
@@ -149,6 +143,7 @@ name = "Nawl"
 type = "character"
 games = ["se"]
 
+# type: tribe of the Valley of Eodon (the speaker is a generic tribesman)
 [nahuatla]
 name = "Nahuatla"
 type = "group"
@@ -184,6 +179,7 @@ name = "Paxaptamac"
 type = "character"
 games = ["se"]
 
+# type: tribe of the Valley of Eodon (the speaker is a generic tribesman)
 [yolaru]
 name = "Yolaru"
 type = "group"
@@ -209,11 +205,13 @@ name = "Kipotli"
 type = "character"
 games = ["se"]
 
+# type: tribe of the Valley of Eodon (the speaker is a generic tribesman)
 [barrab]
 name = "Barrab"
 type = "group"
 games = ["se"]
 
+# type: tribe of the Valley of Eodon (the speaker is a generic tribesman)
 [barako]
 name = "Barako"
 type = "group"
@@ -229,6 +227,7 @@ name = "Cleese"
 type = "character"
 games = ["se"]
 
+# type: tribe of the Valley of Eodon (the speaker is a generic tribesman)
 [disquiqui]
 name = "Disquiqui"
 type = "group"
@@ -284,6 +283,7 @@ name = "Lerei"
 type = "character"
 games = ["se"]
 
+# type: tribe of the Valley of Eodon (the speaker is a generic tribesman)
 [jukari]
 name = "Jukari"
 type = "group"
@@ -294,21 +294,19 @@ name = "Mosagann"
 type = "character"
 games = ["se"]
 
+# type: tribe of the Valley of Eodon (the speaker is a generic tribesman)
 [pindiro]
 name = "Pindiro"
 type = "group"
 games = ["se"]
 
+# type: tribe of the Valley of Eodon (the speaker is a generic tribesman)
 [sakkhra]
 name = "Sakkhra"
 type = "group"
 games = ["se"]
 
-[uraguard]
-name = "Uraguard"
-type = "character"
-games = ["se"]
-
+# type: tribe of the Valley of Eodon (the speaker is a generic tribesman)
 [haakur]
 name = "Haakur"
 type = "group"
@@ -329,7 +327,7 @@ name = "Darden"
 type = "character"
 games = ["se"]
 
-[naguard]
-name = "Naguard"
-type = "character"
+[myrmidex]
+name = "Myrmidex"
+type = "creature"
 games = ["se"]

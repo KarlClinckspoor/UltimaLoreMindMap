@@ -119,10 +119,14 @@ class Tagger:
         self.excludes = {
             e["id"]: [re.compile(x) for x in e.get("exclude", [])] for e in ents.values()
         }
+        # speaker name -> entity, per game, so a same-named NPC in another game cannot claim it
         self.speaker_index = {}
         for e in ents.values():
-            for alias in [e["name"], *e["aliases"]]:
-                self.speaker_index.setdefault(alias.lower(), e["id"])
+            for g in games:
+                if "games" in e and g not in e["games"]:
+                    continue
+                for alias in [e["name"], *e["aliases"]]:
+                    self.speaker_index.setdefault((g, alias.lower()), e["id"])
 
     @staticmethod
     def _compile(table: dict, flags: int):
@@ -145,8 +149,8 @@ class Tagger:
                     continue
                 found[eid] = found.get(eid, 0) + 1
         if p.get("speaker"):
-            sid = self.speaker_index.get(p["speaker"].lower())
-            if sid and ("games" not in self.ents[sid] or p["game"] in self.ents[sid]["games"]):
+            sid = self.speaker_index.get((p["game"], p["speaker"].lower()))
+            if sid:
                 found.setdefault(sid, 1)
         return sorted(found, key=lambda k: -found[k])
 

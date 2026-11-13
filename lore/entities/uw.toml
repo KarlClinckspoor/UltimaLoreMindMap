@@ -282,10 +282,11 @@ name = "Bronus"
 type = "character"
 games = ["uw1"]
 
+# merged: UW2 Rawstag is asked 'since the destruction of the colony in the Abyss' (UW1)
 [rawstag]
 name = "Rawstag"
 type = "character"
-games = ["uw1"]
+games = ["uw1", "uw2"]
 
 [folina]
 name = "Folina"
@@ -382,18 +383,8 @@ name = "Lobar"
 type = "character"
 games = ["uw2"]
 
-[charles-uw2]
-name = "Charles"
-type = "character"
-games = ["uw2"]
-
 [fissif]
 name = "Fissif"
-type = "character"
-games = ["uw2"]
-
-[nelson-uw2]
-name = "Nelson"
 type = "character"
 games = ["uw2"]
 
@@ -407,28 +398,13 @@ name = "Elster"
 type = "character"
 games = ["uw2"]
 
-[miranda-uw2]
-name = "Miranda"
-type = "character"
-games = ["uw2"]
-
 [felix]
 name = "Felix"
 type = "character"
 games = ["uw2"]
 
-[syria-uw2]
-name = "Syria"
-type = "character"
-games = ["uw2"]
-
 [borne]
 name = "Borne"
-type = "character"
-games = ["uw2"]
-
-[patterson-uw2]
-name = "Patterson"
 type = "character"
 games = ["uw2"]
 
@@ -439,17 +415,6 @@ games = ["uw2"]
 
 [krilner]
 name = "Krilner"
-type = "character"
-games = ["uw2"]
-
-[lady-tory-uw2]
-name = "Lady Tory"
-type = "character"
-aliases = ["Tory"]
-games = ["uw2"]
-
-[nell-uw2]
-name = "Nell"
 type = "character"
 games = ["uw2"]
 
@@ -471,11 +436,6 @@ games = ["uw2"]
 
 [helena]
 name = "Helena"
-type = "character"
-games = ["uw2"]
-
-[feridwyn-uw2]
-name = "Feridwyn"
 type = "character"
 games = ["uw2"]
 
@@ -623,11 +583,6 @@ name = "Prinx"
 type = "character"
 games = ["uw2"]
 
-[rawstag-uw2]
-name = "Rawstag"
-type = "character"
-games = ["uw2"]
-
 [jerry-the-rat]
 name = "Jerry the Rat"
 type = "character"
@@ -642,3 +597,9 @@ games = ["uw2"]
 name = "Marcus"
 type = "character"
 games = ["uw2"]
+
+# added: real NPC skipped by seed_entities.py (ordinary word)
+[ree]
+name = "Ree"
+type = "character"
+games = ["uw1"]

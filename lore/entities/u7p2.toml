@@ -39,9 +39,11 @@ name = "Alyssand"
 type = "character"
 games = ["u7p2"]
 
+# merged: 'D Ensorcio' is Ensorcio in the Dream World
 [ensorcio]
 name = "Ensorcio"
 type = "character"
+aliases = ["D Ensorcio"]
 games = ["u7p2"]
 
 [bucia]
@@ -64,9 +66,11 @@ name = "Caladin"
 type = "character"
 games = ["u7p2"]
 
+# merged: 'D Stefano' is Stefano in the Dream World
 [stefano]
 name = "Stefano"
 type = "character"
+aliases = ["D Stefano"]
 games = ["u7p2"]
 
 [karnax]
@@ -179,9 +183,11 @@ name = "Lucilla"
 type = "character"
 games = ["u7p2"]
 
+# merged: 'D Byrin' is Byrin in the Dream World
 [byrin]
 name = "Byrin"
 type = "character"
+aliases = ["D Byrin"]
 games = ["u7p2"]
 
 [kylista]
@@ -206,11 +212,6 @@ games = ["u7p2"]
 
 [ducio]
 name = "Ducio"
-type = "character"
-games = ["u7p2"]
-
-[d-byrin]
-name = "D Byrin"
 type = "character"
 games = ["u7p2"]
 
@@ -264,9 +265,11 @@ name = "Andrio"
 type = "character"
 games = ["u7p2"]
 
+# merged: 'G Simon' is Simon revealed as a goblin
 [simon-u7p2]
 name = "Simon"
 type = "character"
+aliases = ["G Simon"]
 games = ["u7p2"]
 
 [wilfred]
@@ -364,18 +367,15 @@ name = "Braccus"
 type = "character"
 games = ["u7p2"]
 
+# merged: 'D Cantra' is Cantra in the Dream World
 [cantra]
 name = "Cantra"
 type = "character"
+aliases = ["D Cantra"]
 games = ["u7p2"]
 
 [freli]
 name = "Freli"
-type = "character"
-games = ["u7p2"]
-
-[eth-automaton]
-name = "Eth Automaton"
 type = "character"
 games = ["u7p2"]
 
@@ -391,11 +391,6 @@ games = ["u7p2"]
 
 [yenani]
 name = "Yenani"
-type = "character"
-games = ["u7p2"]
-
-[metal-man]
-name = "Metal Man"
 type = "character"
 games = ["u7p2"]
 
@@ -439,23 +434,8 @@ name = "Shmed"
 type = "character"
 games = ["u7p2"]
 
-[g-simon]
-name = "G Simon"
-type = "character"
-games = ["u7p2"]
-
 [standarr]
 name = "Standarr"
-type = "character"
-games = ["u7p2"]
-
-[butler]
-name = "Butler"
-type = "character"
-games = ["u7p2"]
-
-[auto-messenger]
-name = "Auto Messenger"
 type = "character"
 games = ["u7p2"]
 
@@ -474,11 +454,6 @@ name = "Kapyundi"
 type = "character"
 games = ["u7p2"]
 
-[d-ensorcio]
-name = "D Ensorcio"
-type = "character"
-games = ["u7p2"]
-
 [mwaerno]
 name = "Mwaerno"
 type = "character"
@@ -489,18 +464,8 @@ name = "Bwundiai"
 type = "character"
 games = ["u7p2"]
 
-[d-cantra]
-name = "D Cantra"
-type = "character"
-games = ["u7p2"]
-
 [gilwoyai]
 name = "Gilwoyai"
-type = "character"
-games = ["u7p2"]
-
-[d-stefano]
-name = "D Stefano"
 type = "character"
 games = ["u7p2"]
 
@@ -521,12 +486,6 @@ games = ["u7p2"]
 
 [lord-of-discipline]
 name = "Lord Of Discipline"
-type = "character"
-aliases = ["Of Discipline"]
-games = ["u7p2"]
-
-[acid-automaton]
-name = "Acid Automaton"
 type = "character"
 games = ["u7p2"]
 

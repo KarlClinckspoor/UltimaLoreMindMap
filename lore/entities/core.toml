@@ -19,7 +19,7 @@ aliases = ["the Avatar", "Stranger from Another World"]
 [lord-british]
 name = "Lord British"
 type = "character"
-aliases = ["British", "Cantabrigian"]
+aliases = ["British", "Cantabrigian", "My name is Lord British, Sovereign of all Britannia!"]
 
 [guardian]
 name = "Guardian"
@@ -105,6 +105,7 @@ type = "character"
 [hawkwind]
 name = "Hawkwind"
 type = "character"
+aliases = ["Hawkwind the Seer"]
 
 [nystul]
 name = "Nystul"
@@ -269,6 +270,7 @@ games = ["u3", "u4", "u5", "u6", "u7", "u7p2", "u9", "uw1", "uw2"]
 [castle-british]
 name = "Castle British"
 type = "place"
+aliases = ["Castle Britannia"]
 
 [trinsic]
 name = "Trinsic"

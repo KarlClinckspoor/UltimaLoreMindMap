@@ -39,11 +39,6 @@ name = "Chsheket"
 type = "character"
 games = ["md"]
 
-[spector-md]
-name = "Spector"
-type = "character"
-games = ["md"]
-
 [prektesh]
 name = "Prektesh"
 type = "character"
@@ -93,7 +88,7 @@ games = ["md"]
 [nellie-bly]
 name = "Nellie Bly"
 type = "character"
-aliases = ["Nellie"]
+aliases = ["Nellie", "Miss Bly"]
 games = ["md"]
 
 [carver]
@@ -140,6 +135,7 @@ games = ["md"]
 [clemens]
 name = "Clemens"
 type = "character"
+aliases = ["Mark Twain", "Twain"]
 games = ["md"]
 
 [goldman]
@@ -177,11 +173,6 @@ name = "Yellin"
 type = "character"
 games = ["md"]
 
-[faulinei]
-name = "Faulinei"
-type = "character"
-games = ["md"]
-
 [bikchiz]
 name = "Bikchiz"
 type = "character"
@@ -189,11 +180,6 @@ games = ["md"]
 
 [cheshef]
 name = "Cheshef"
-type = "character"
-games = ["md"]
-
-[astaroth]
-name = "Astaroth"
 type = "character"
 games = ["md"]
 
@@ -207,18 +193,8 @@ name = "Legrande"
 type = "character"
 games = ["md"]
 
-[smith-md]
-name = "Smith"
-type = "character"
-games = ["md"]
-
 [plashef]
 name = "Plashef"
-type = "character"
-games = ["md"]
-
-[nosfentor]
-name = "Nosfentor"
 type = "character"
 games = ["md"]
 
@@ -329,5 +305,31 @@ games = ["md"]
 
 [shikach]
 name = "Shikach"
+type = "character"
+games = ["md"]
+
+# added: real NPC skipped by seed_entities.py (ordinary word); all capitalised 'Blood' in MD refer to him
+[dr-blood]
+name = "Dr. Blood"
+type = "character"
+aliases = ["Blood", "Doc Blood", "Dr Blood", "C.L. Blood"]
+games = ["md"]
+
+# added: real NPC skipped by seed_entities.py (ordinary word)
+[wells]
+name = "Wells"
+type = "character"
+aliases = ["H. G. Wells"]
+games = ["md"]
+
+# added: real NPC skipped by seed_entities.py (ordinary word)
+[miles]
+name = "Miles"
+type = "character"
+games = ["md"]
+
+# added: real NPC skipped by seed_entities.py (ordinary word); golden mechanical man like Coker and Stoker
+[cutter]
+name = "Cutter"
 type = "character"
 games = ["md"]
