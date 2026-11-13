@@ -47,7 +47,7 @@ def npc_names(exult: Path, game: str) -> dict[int, str]:
 
 
 def unescape(s: str) -> str:
-    s = s.replace("~~", " ").replace("*", " ")  # ~~ = pause, * = wait for a key
+    s = s.replace("~", " ").replace("*", " ")  # ~ = pause, * = wait for a key
     return re.sub(r"\\(.)", lambda m: {"n": " ", "t": " "}.get(m.group(1), m.group(1)), s)
 
 

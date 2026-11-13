@@ -404,7 +404,7 @@ places
 "Interested in seeing the sights, eh? Well, I can tell thee about the islands, or the mountains."
 
 islands
-"I hope thou art not planning to visit the isle of the Mad Mage, Erstam? He was once, perhaps, a powerful wizard -- one of the founders. But now, I wonder about a man who feels the need to run from civilization." ~"Now, if thou dost mean to visit Monk Isle, than I shall not discourage thee. Residing within the dense forest, the monks devote their entire lives to the pursuit of knowledge."
+"I hope thou art not planning to visit the isle of the Mad Mage, Erstam? He was once, perhaps, a powerful wizard -- one of the founders. But now, I wonder about a man who feels the need to run from civilization." "Now, if thou dost mean to visit Monk Isle, than I shall not discourage thee. Residing within the dense forest, the monks devote their entire lives to the pursuit of knowledge."
 
 mountains
 "Ah, yes, the Mountains of Freedom. They occupy the entire shoreline of the northern part of the island. Be wary, for there are plenty of native monstrosities that call the mountainous caverns their home."
@@ -1268,8 +1268,8 @@ name
 
 Daemon Sword
 "Thy daemon sword needs to have its sorcerous energies realigned. I could repair it if I had my flux analyzer."
-"Excellent! Now we can repair thy sword."~ "Place it here and activate it. When the machine is working, use it on the sword."
-"Thou didst? But then where is it?"~ "Thou wouldst have me think that thou didst find it!"
+"Excellent! Now we can repair thy sword." "Place it here and activate it. When the machine is working, use it on the sword."
+"Thou didst? But then where is it?" "Thou wouldst have me think that thou didst find it!"
 "Unfortunately, it was stolen from me years ago."
 
 spells
@@ -3036,7 +3036,7 @@ teleportation
 
 ### Argus
 
-"Greetings, fellow Pikeman!" ~"Come in outta them strange storms and rest a bit..." "This be the Inn of the Sleeping Bull." "And I be Argus, the innkeeper."
+"Greetings, fellow Pikeman!" "Come in outta them strange storms and rest a bit..." "This be the Inn of the Sleeping Bull." "And I be Argus, the innkeeper."
 "Greetings, stranger." "Come in outta them strange storms and rest a bit..." "This be the Inn of the Sleeping Bull." "And I be Argus, the innkeeper."
 "Welcome back, [...]."
 
@@ -3152,7 +3152,7 @@ apologize
 "I accept thine apology..." "Thou art wise, for I had no wish to do thee harm. But I shall not stand by while my name is abused. Forgive me, but I must withdraw until I am more sure of my temper."
 
 don't apologize
-"So be it then!" ~"Prepare thyself to be thrashed!"
+"So be it then!" "Prepare thyself to be thrashed!"
 
 food
 "Mother doth do all the cooking here... and she is very good."
@@ -3205,7 +3205,7 @@ die
 "By die, I do not mean that thou must cease living. I mean that thy perceived life here must end..." "Thy death here returns thee to thy body. So long as Siranush prevails and thy body lives, thou canst return to the world of waking men." "But if Siranush should fall, or thy body die... Thou shalt remain trapped here for all time."
 
 song
-"I know many songs..." ~"Dost thou wish to hear one I have already sung?" ~"Or dost thou wish to hear a new song?"
+"I know many songs..." "Dost thou wish to hear one I have already sung?" "Or dost thou wish to hear a new song?"
 "I'm sorry... Thou hast heard all of my songs."
 
 tales
@@ -3215,9 +3215,9 @@ tales
 
 northern savages
 "Once thou dost leave the warm lands of Man, thou dost come into the realm of the northern savages. These creatures have faces that strongly resemble that of a normal man, but they are covered head to foot in a shaggy fur pelt."
-"Some say that these creatures are some lost tribe of Man that hath adapted to the cold." ~"Still others claim that the savages are a mage-created race that guards some great, mystical secret."
-"None can say if they are intelligent." ~"They build no structures and speak no recognizable language."
-"There is also a song about the northern savages." ~"Wouldst thou care to hear it?"
+"Some say that these creatures are some lost tribe of Man that hath adapted to the cold." "Still others claim that the savages are a mage-created race that guards some great, mystical secret."
+"None can say if they are intelligent." "They build no structures and speak no recognizable language."
+"There is also a song about the northern savages." "Wouldst thou care to hear it?"
 "All right, then..."
 "Perhaps some other time, then."
 
@@ -3234,10 +3234,10 @@ lost king
 "Few in truth have ventured within that castle, lord. They fear the wrath of she who dwells there..." "And none have ever returned from the other castle. But the name that is given for the lost king is... Lord Shamino."
 "It can't be!"
 "There must be some mistake!"
-"There is a song about the lady." ~"Wouldst thou care to hear it?"
+"There is a song about the lady." "Wouldst thou care to hear it?"
 "It is a sad ballad indeed..."
 "Another time, then."
-"There is a song about the other castle, as well." ~"Wouldst thou care to hear it?"
+"There is a song about the other castle, as well." "Wouldst thou care to hear it?"
 "Prepare thyselves..."
 "Another time, then."
 
@@ -3247,37 +3247,37 @@ tunes
 "I sense that thou dost like adventure. For thee I would sing of strange beings and strange places. Of course, although I sing to entertain others, I hope for some small token of appreciation... if possible. Singing is thirsty business."
 
 dreams
-"I believe that thou hast already heard that one." ~"Wouldst thou like to hear it again?"
+"I believe that thou hast already heard that one." "Wouldst thou like to hear it again?"
 "My pleasure..."
 "Perhaps I could find another song for thee..."
 "I hope thou dost enjoy it..."
 
 tragedy
-"I seem to remember singing this for thee before..." ~"Wouldst thou like to hear it again?"
+"I seem to remember singing this for thee before..." "Wouldst thou like to hear it again?"
 "One more time then..."
 "Perhaps I could find another song for thee..."
 "Relax and be at ease..."
 
 ballad
-"I am sure that thou hast already..." ~"Wouldst thou like to hear it again?"
+"I am sure that thou hast already..." "Wouldst thou like to hear it again?"
 "As thou wishest..."
 "Perhaps I could find another song for thee..."
 "I believe I remember it..."
 
 lore
-"I fear that thou dost already know this one..." ~"Wouldst thou like to hear it again?"
+"I fear that thou dost already know this one..." "Wouldst thou like to hear it again?"
 "Thou canst sing along if thou wishest..."
 "Perhaps I could find another song for thee..."
 "I think this be the right key..."
 
 strange beings
-"I have done this one for thee before..." "~Wouldst thou like to hear it again?"
+"I have done this one for thee before..." " Wouldst thou like to hear it again?"
 "Very well..."
 "Perhaps I could find another song for thee..."
 "Thou wilt like the tempo on this one..."
 
 strange places
-"Thou knowest this one..." "~Wouldst thou like to hear it again?"
+"Thou knowest this one..." " Wouldst thou like to hear it again?"
 "I am cheered that thou dost like it..."
 "Perhaps I could find another song for thee..."
 "Listen carefully..."
@@ -3285,47 +3285,47 @@ strange places
 ### Hawk
 
 "Could ye unlock this door and let me go?"
-"I had hoped ta see ye again, [...]." ~"Mine health is failin' me, an' I wanted ta be sure the Arabella went ta someone I can trust to care for her." "I have no living kin no more..." ~"So I want ye ta take her."
-"Thou art a brave [...]." ~"An' thou wert willin' ta spend a bit o' thy time listening ta an old man's tales." "Thou... art..." ~"Worthy..."
-"How pleasant to make thine acquaintance, [...]." ~"I be Hawk, captain of the good ship Arabella."
+"I had hoped ta see ye again, [...]." "Mine health is failin' me, an' I wanted ta be sure the Arabella went ta someone I can trust to care for her." "I have no living kin no more..." "So I want ye ta take her."
+"Thou art a brave [...]." "An' thou wert willin' ta spend a bit o' thy time listening ta an old man's tales." "Thou... art..." "Worthy..."
+"How pleasant to make thine acquaintance, [...]." "I be Hawk, captain of the good ship Arabella."
 "A pleasure ta see ye again, [...]!"
 "I could use a stiff drink, [...]."
 "Thou canst talk ta me at the pub!"
 "So what can I do for ye, [...]?"
-"I thank ye for releasing me from that cell!" ~"I never expected ta end up in jail over not wantin' ta sail in these blasted storms!" "If there's anything that I can do for ye, thou shouldst tell me." ~"Cap'n Hawk is a man of his word!"
+"I thank ye for releasing me from that cell!" "I never expected ta end up in jail over not wantin' ta sail in these blasted storms!" "If there's anything that I can do for ye, thou shouldst tell me." "Cap'n Hawk is a man of his word!"
 
 jail
-"Now if that ain't gratitude for ye!" ~"Here I refused ta risk the Arabella and them passengers ta the terrible fierce weather." "And one of them goes and calls the Pikemen on me!"
+"Now if that ain't gratitude for ye!" "Here I refused ta risk the Arabella and them passengers ta the terrible fierce weather." "And one of them goes and calls the Pikemen on me!"
 
 Arabella
-"The Arabella is my ship, [...]." ~"She's named after me dear, departed wife..." ~"And dearer ta me than a good, stiff drink!"
+"The Arabella is my ship, [...]." "She's named after me dear, departed wife..." "And dearer ta me than a good, stiff drink!"
 
 passengers
-"I had three passengers for the trip over to Moonshade." ~"There's a fellow named Kane, a scurvy merchant named Flindo, and a pretty lass named Selina."
+"I had three passengers for the trip over to Moonshade." "There's a fellow named Kane, a scurvy merchant named Flindo, and a pretty lass named Selina."
 
 Kane
-"Seems I heard tell he was a sheepherder or something." ~"Kane wants ta go talk ta some of those fancy wizards over in Moonshade..." "See if they kin help him find what happened ta his older brother who disappeared a few months ago." ~"Ye can't miss him... He always has a bird with him."
+"Seems I heard tell he was a sheepherder or something." "Kane wants ta go talk ta some of those fancy wizards over in Moonshade..." "See if they kin help him find what happened ta his older brother who disappeared a few months ago." "Ye can't miss him... He always has a bird with him."
 
 bird
-"Bird must have been a sailor, [...]!" ~"Never seen anything like it! The bird has a real fondness for a stout drink." "It doth talk purty well, too."
+"Bird must have been a sailor, [...]!" "Never seen anything like it! The bird has a real fondness for a stout drink." "It doth talk purty well, too."
 
 Flindo
-"That worm!" ~"He'd spit in yer last cup of grog he would, if he thought he could make money off it!"
-"Thou art a fine one to talk, thou bilge-water rat!" ~"Thou wouldst hold an honest merchant hostage to thy drinking sprees!"
-"Why, thou overgrown dung beetle!" ~"I told ye when I landed that those seas were no safe place ta be with these forsaken storms!" "And thou shouldst suck salt spray for days on end, ye 'honest' merchant!" ~"Then thou'd know the difference between a drunk and a man with a thirst!"
-"Thou art the braggart that said he could sail through the fires of hell and back!" ~"And the only thirst thou hast is for more money, thou thief!"
-"Thief, is it!? When I turned down every offer thou didst make ta make me sail out ta sea again?" ~"And I fear nothing the sea can throw at me, thou barnacle!" "But I'll not deal with things born of magics, for I'm no fool and no mage!" ~"And I warned ye about saying false ta my name before..."
-"Now stop that, both of you!" ~"This is precisely what happened before!" "If thou dost break any more of my furniture, I will break thine head for thee!"
-"Will you two be quiet!" ~"You are loud enough to wake the dead..." ~"And I am beginning to lose patience with both of you!"
+"That worm!" "He'd spit in yer last cup of grog he would, if he thought he could make money off it!"
+"Thou art a fine one to talk, thou bilge-water rat!" "Thou wouldst hold an honest merchant hostage to thy drinking sprees!"
+"Why, thou overgrown dung beetle!" "I told ye when I landed that those seas were no safe place ta be with these forsaken storms!" "And thou shouldst suck salt spray for days on end, ye 'honest' merchant!" "Then thou'd know the difference between a drunk and a man with a thirst!"
+"Thou art the braggart that said he could sail through the fires of hell and back!" "And the only thirst thou hast is for more money, thou thief!"
+"Thief, is it!? When I turned down every offer thou didst make ta make me sail out ta sea again?" "And I fear nothing the sea can throw at me, thou barnacle!" "But I'll not deal with things born of magics, for I'm no fool and no mage!" "And I warned ye about saying false ta my name before..."
+"Now stop that, both of you!" "This is precisely what happened before!" "If thou dost break any more of my furniture, I will break thine head for thee!"
+"Will you two be quiet!" "You are loud enough to wake the dead..." "And I am beginning to lose patience with both of you!"
 "Flindo was the one that bribed the Pikemen into pulling me away from the fight he started!"
 
 bribed
-"Aye, bribed!" ~"I heard some of those scum..."
+"Aye, bribed!" "I heard some of those scum..."
 "...Er, Pikemen. Sorry, Argus."
-"Talking just after I woke up." ~"Seems like Flindo payed them ta rough me up so that I'd decide not ta stay and go back ta Moonshade." "But, moneybags Flindo didn't count on those swine getting greedy!"
+"Talking just after I woke up." "Seems like Flindo payed them ta rough me up so that I'd decide not ta stay and go back ta Moonshade." "But, moneybags Flindo didn't count on those swine getting greedy!"
 
 greedy
-"They thought they could make me pay for my release, but I have no money ta speak of..." ~"Then they thought they could convince Flindo ta pay my way out, but either he'd spent all his money bribing them ta rough me up or he wouldn't pay it out of spite!"
+"They thought they could make me pay for my release, but I have no money ta speak of..." "Then they thought they could convince Flindo ta pay my way out, but either he'd spent all his money bribing them ta rough me up or he wouldn't pay it out of spite!"
 
 Selina
 "Pretty little thing, [...]... Brought her over from Moonshade a while back. Might have been the return trip from takin' that fat sage Batlin across."
@@ -3333,7 +3333,7 @@ Selina
 "She must have been someone's servant. Said she wanted ta go home for a visit. Said she might be here for me ta take her back."
 
 servant
-"Selina certainly isn't one of those over-dressed mages, for sure!" ~"She's too timid ta be anything but a servant."
+"Selina certainly isn't one of those over-dressed mages, for sure!" "She's too timid ta be anything but a servant."
 
 home
 "I don't think she said, but I did perceive it was somewhere like Monitor."
@@ -3341,34 +3341,34 @@ home
 Pikemen
 "Well, to honor the fine keeper of this establishment..."
 "'An thee, o' course, [...]..."
-"I'll try ta be kind." ~"So I'll merely say that Monitor's finest are no longer cut from the same sailcloth as Argus..." "If what I've seen and heard is any judge, I'd say that the Pikemen are more interested in money than in valor... and me treasure."
+"I'll try ta be kind." "So I'll merely say that Monitor's finest are no longer cut from the same sailcloth as Argus..." "If what I've seen and heard is any judge, I'd say that the Pikemen are more interested in money than in valor... and me treasure."
 
 treasure
 "Aye, treasure... from me wilder, younger days."
 "Those Pikemen scoundrels tried ta convince me ta tell 'em where I keep me map. 'Tis lucky fer me that Argus would never let 'em search me room. I never keep it on me... Hide it in me room most times."
 
 storms
-"I've sailed the seas almost all the days of my life, [...]." ~"And I'll tell ye that there's nothing on the water that I can't sail a ship through." "But how can a man fight something that plucks a ship out o' the water, or turns a ship's sails into slabs of stone?" ~"And I'll not think me a coward ta tell ye that these storms have me plenty mindful of how deep them seas are!"
+"I've sailed the seas almost all the days of my life, [...]." "And I'll tell ye that there's nothing on the water that I can't sail a ship through." "But how can a man fight something that plucks a ship out o' the water, or turns a ship's sails into slabs of stone?" "And I'll not think me a coward ta tell ye that these storms have me plenty mindful of how deep them seas are!"
 
 journey
-"I can take ye to Moonshade, [...]." ~"Wait for me out on the Arabella, and we'll try to outrace these blasted storms!"
+"I can take ye to Moonshade, [...]." "Wait for me out on the Arabella, and we'll try to outrace these blasted storms!"
 
 leave island
 "So ye're still trying ta leave this island?"
-"Well, I didn't want ta mention it before, but there are caves in the southern mountains." ~"Legend says they lead ta the mainland, if thou canst find the right path..." ~"But none who ventured there have ever returned!" ~"I wager that Julia doth have possession of a key that would let thee in down there, but I would think twice if I were thee before I made such a journey!"
-"Not on my ship, thou won't!" ~"'Tis too dangerous ta sail these waters in these storms!" "If thou dost want ta travel elsewhere, why not speak ta the mages?" ~"They know how ta magic themselves for short distances..." "And I've heard it said that Old Erstam the Mad Mage can travel anywhere he pleases!"
+"Well, I didn't want ta mention it before, but there are caves in the southern mountains." "Legend says they lead ta the mainland, if thou canst find the right path..." "But none who ventured there have ever returned!" "I wager that Julia doth have possession of a key that would let thee in down there, but I would think twice if I were thee before I made such a journey!"
+"Not on my ship, thou won't!" "'Tis too dangerous ta sail these waters in these storms!" "If thou dost want ta travel elsewhere, why not speak ta the mages?" "They know how ta magic themselves for short distances..." "And I've heard it said that Old Erstam the Mad Mage can travel anywhere he pleases!"
 
 blue egg
-"A rotten egg!" ~"Why art thou shoving such a thing at me?"
-"Take that thing out of here!" ~"My patrons are trying to eat!"
-"A blue aig?" ~"[...], I have never seen or heard of any such thing in all my travels." "Might be that thou shouldst ask a scholar, like Fedabiblio the Magister, though."
+"A rotten egg!" "Why art thou shoving such a thing at me?"
+"Take that thing out of here!" "My patrons are trying to eat!"
+"A blue aig?" "[...], I have never seen or heard of any such thing in all my travels." "Might be that thou shouldst ask a scholar, like Fedabiblio the Magister, though."
 "Then ye be out of luck, matey."
 
 pinecone
-"Anyone can see 'tis a pinecone..." ~"What's thy question?"
-"In the northern woods, of course." ~"But thou canst not travel there no more -- no ship will sail there, and the Swamp of Gorlab will let no man pass!"
-"Pinecones come from the northern woods." ~"Purty things, ain't they? I collect 'em and give 'em to sweet gals like Bucia at the Canton."
-"Can't git 'em now." ~"Ain't gonna sail my ship no more, and a ship is the only way past Gorlab Swamp."
+"Anyone can see 'tis a pinecone..." "What's thy question?"
+"In the northern woods, of course." "But thou canst not travel there no more -- no ship will sail there, and the Swamp of Gorlab will let no man pass!"
+"Pinecones come from the northern woods." "Purty things, ain't they? I collect 'em and give 'em to sweet gals like Bucia at the Canton."
+"Can't git 'em now." "Ain't gonna sail my ship no more, and a ship is the only way past Gorlab Swamp."
 
 ### Devra
 
@@ -3478,7 +3478,7 @@ room
 
 ### Flindo
 
-"So, thou art still alive!" ~"I had wondered when thy companion arrived in such a strange state."
+"So, thou art still alive!" "I had wondered when thy companion arrived in such a strange state."
 "I never thought I would live to see mighty Moonshade humbled, but Shamino hath certainly managed it quite handily."
 "I would be careful in the streets here now, [...]. 'Tis somewhat... unsafe. Oh, and the... fallen Filbercio is searching for thee."
 "The name is Flindo. I own a provisioning shop here in Moonshade and have many important connections here."
@@ -3767,84 +3767,84 @@ thy promise
 
 ### Kane
 
-"I am not in trouble, am I?" ~"I did not do anything!"
+"I am not in trouble, am I?" "I did not do anything!"
 "M'name's Kane. I be a sheepherder..."
-"Edrin is returned, [...]!" ~"Edrin was Ale!" "I mean, the storm trans... er, changed, Edrin into that parrot I found!" ~"All that time I was searchin' for him, and I had him right there wit me!"
-"I knew one of them Mages could help me!" "We be goin' home soon..." ~"After Edrin finds a ship to return on."
+"Edrin is returned, [...]!" "Edrin was Ale!" "I mean, the storm trans... er, changed, Edrin into that parrot I found!" "All that time I was searchin' for him, and I had him right there wit me!"
+"I knew one of them Mages could help me!" "We be goin' home soon..." "After Edrin finds a ship to return on."
 "I be searchin' for a Mage to help me find my brother what was lost in the storms, if thou pleasest."
 "I am waitin' for passage to Moonshade, if thou pleasest."
 "How may I serve thee, [...]?"
-"Edrin is returned! Edrin was Ale!" "I mean, the storm trans... er, changed, Edrin into that parrot I found!" ~"All that time I was searchin' for him, and I had him right there wit me!"
-"I knew one of them Mages could help me!" "We be goin' home soon..." ~"After Edrin finds a ship to return on."
+"Edrin is returned! Edrin was Ale!" "I mean, the storm trans... er, changed, Edrin into that parrot I found!" "All that time I was searchin' for him, and I had him right there wit me!"
+"I knew one of them Mages could help me!" "We be goin' home soon..." "After Edrin finds a ship to return on."
 "M'name's Kane. I be searchin' for a Mage to help me find my brother what was lost in the storms, if thou pleasest."
-"M'name's Kane. I be a sheepherder..." ~"I be waitin' for passage to Moonshade, if thou pleasest."
+"M'name's Kane. I be a sheepherder..." "I be waitin' for passage to Moonshade, if thou pleasest."
 "Welcome back, [...]."
-"Edrin is returned, [...]!" ~"Edrin was Ale!" "I mean, the storm trans... er, changed, Edrin into that parrot I found!" ~"All that time I was searchin' for him, and I had him right there wit me!"
-"Did I not tell thee that one of them Mages could help me?" ~"I knew it!" "We be goin' home soon..." ~"After Edrin finds a ship to return on."
+"Edrin is returned, [...]!" "Edrin was Ale!" "I mean, the storm trans... er, changed, Edrin into that parrot I found!" "All that time I was searchin' for him, and I had him right there wit me!"
+"Did I not tell thee that one of them Mages could help me?" "I knew it!" "We be goin' home soon..." "After Edrin finds a ship to return on."
 "Is not this place marvelous, [...]? There be so much to see... Everything is so fancy! I wish Edrin was here wit me. I be certain he could show me around."
 "I hope some of these powerful Mages will help me find him."
 
 passage
 "Now that we are here in Moonshade it seems that thou canst not find passage to go elsewhere. Not even Captain Hawk will brave those Teleport Storms again."
-"I was told by Mistress Devra that I could buy passage with Captain Hawk to Moonshade." ~"But when the Cap'n came to the dock, he swore that he'd not go out in these storms again." "I do not blame him, to tell thee the honest truth, [...]." ~"But I do wish there was some way for me to talk to the mages there."
+"I was told by Mistress Devra that I could buy passage with Captain Hawk to Moonshade." "But when the Cap'n came to the dock, he swore that he'd not go out in these storms again." "I do not blame him, to tell thee the honest truth, [...]." "But I do wish there was some way for me to talk to the mages there."
 
 Devra
 "I wish Edrin and I were back with Mistress Devra. She was nice to me, and said that I could return to Sleeping Bull and be her helper. I'd like that."
-"Oh, she be a nice lady, [...]!" ~"Mistress Devra helped me to count my money when I came."
-"She put part of it in a little sack and told me that I was to give it to Captain Hawk to buy passage." ~"And when she counted the rest I could not afford to stay here until the Captain decided it was safe to sail." "But she said if I helped by choppin' wood and such I could stay as a servant, like." ~"That was terrible kind of her."
+"Oh, she be a nice lady, [...]!" "Mistress Devra helped me to count my money when I came."
+"She put part of it in a little sack and told me that I was to give it to Captain Hawk to buy passage." "And when she counted the rest I could not afford to stay here until the Captain decided it was safe to sail." "But she said if I helped by choppin' wood and such I could stay as a servant, like." "That was terrible kind of her."
 
 Hawk
 "After that terrible crossing, Hawk swore he'd drink all of Moonshade dry. I doubt that thou wilt find him far from a mug of strong spirits."
-"Cap'n Hawk sails the Arabella, that's the ship at the dock out there a ways." ~"He was staying here until he got in a fight and the Pikemen took him away..."
-"Thou art not here to take me too, art thou?" ~"I didn't fight, honest. I hid under the table when Cap'n Hawk and Master Flindo started shoutin' at one another."
-"I didn't fight, honest. I hid under the table when Cap'n Hawk and Master Flindo started shoutin' at one another." ~"I hope they don't think I did anything..."
+"Cap'n Hawk sails the Arabella, that's the ship at the dock out there a ways." "He was staying here until he got in a fight and the Pikemen took him away..."
+"Thou art not here to take me too, art thou?" "I didn't fight, honest. I hid under the table when Cap'n Hawk and Master Flindo started shoutin' at one another."
+"I didn't fight, honest. I hid under the table when Cap'n Hawk and Master Flindo started shoutin' at one another." "I hope they don't think I did anything..."
 
 Pikemen
-"Beggin' thy pardon, [...]." ~"I don't mean any disrespect..."
-"Master Flindo came in with several Pikemen and said something to Cap'n Hawk that I didn't hear." ~"Then the two of them began yellin', and well, then someone began swinging..." ~"I did not see who, bein' under the table and all."
-"Someone clouted Captain Hawk pretty hard and then the Pikemen were draggin' him away." ~"Master Argus shouted at them to leave him be, but, thy pardon, they told him to mind his own innkeepin' and nothin' else." "Master Argus was mighty angry, and was for goin' after them. But Mistress Devra stopped him." ~"He said words I ain't never heard before..."
-"Master Flindo came in with several Pikemen and said something to Captain Hawk that I didn't hear." ~"Then the two of them began shoutin', and well, then someone began swinging..." ~"I didn't see who, bein' under the table and all."
-"Someone clouted Cap'n Hawk pretty hard and then the Pikemen were draggin' him away." ~"Master Argus yelled at them to leave him be, but they told him to mind his innkeepin' and nothin' else." "Master Argus was mighty angry, and was for goin' after them. But Mistress Devra stopped him." ~"He said words I ain't never heard before..."
+"Beggin' thy pardon, [...]." "I don't mean any disrespect..."
+"Master Flindo came in with several Pikemen and said something to Cap'n Hawk that I didn't hear." "Then the two of them began yellin', and well, then someone began swinging..." "I did not see who, bein' under the table and all."
+"Someone clouted Captain Hawk pretty hard and then the Pikemen were draggin' him away." "Master Argus shouted at them to leave him be, but, thy pardon, they told him to mind his own innkeepin' and nothin' else." "Master Argus was mighty angry, and was for goin' after them. But Mistress Devra stopped him." "He said words I ain't never heard before..."
+"Master Flindo came in with several Pikemen and said something to Captain Hawk that I didn't hear." "Then the two of them began shoutin', and well, then someone began swinging..." "I didn't see who, bein' under the table and all."
+"Someone clouted Cap'n Hawk pretty hard and then the Pikemen were draggin' him away." "Master Argus yelled at them to leave him be, but they told him to mind his innkeepin' and nothin' else." "Master Argus was mighty angry, and was for goin' after them. But Mistress Devra stopped him." "He said words I ain't never heard before..."
 
 Argus
-"Ain't he big and strong, though? I'll wager he could lift even more than my brother." ~"And Edrin can lift two full-grown ewes all by himself!"
-"I can tell that Master Argus is... or was... a Pikeman." ~"He doth have those marks on his face." "But I do not understand why those other fellows treated him like they did." ~"Mayhaps they were angry at him for talkin' like that in front of his mother..."
+"Ain't he big and strong, though? I'll wager he could lift even more than my brother." "And Edrin can lift two full-grown ewes all by himself!"
+"I can tell that Master Argus is... or was... a Pikeman." "He doth have those marks on his face." "But I do not understand why those other fellows treated him like they did." "Mayhaps they were angry at him for talkin' like that in front of his mother..."
 
 Flindo
 "First this Flindo was unhappy that we would not sail to Moonshade, now he is unhappy that we will not sail back! I have had enough of him and his lust for commerce. Let us change the subject."
-"Master Flindo is a merchant of some sort, I think." ~"He is not very nice."
-"All he doth do is complain about Cap'n Hawk not wantin' to sail to Moonshade." ~"He says that Cap'n Hawk only wants more money... But the Cap'n refused all his offers of more money."
-"I think the Cap'n doth not want to put any of us in danger, is all." ~"And Master Flindo was not very happy when the Pikemen took Cap'n Hawk away."
+"Master Flindo is a merchant of some sort, I think." "He is not very nice."
+"All he doth do is complain about Cap'n Hawk not wantin' to sail to Moonshade." "He says that Cap'n Hawk only wants more money... But the Cap'n refused all his offers of more money."
+"I think the Cap'n doth not want to put any of us in danger, is all." "And Master Flindo was not very happy when the Pikemen took Cap'n Hawk away."
 
 storms
 "'Tis strange what them storms can do, [...]. To think that they could change mine own brother into a bird -- wondrous strange!"
 "I am most glad to have Edrin back."
 "I was frightened during that storm when Edrin disappeared. But it weren't nothing compared to that sea crossing in Hawk's ship."
 "I am not looking forward to sailing again, I can tell thee."
-"Enough to make a man's blood turn to ice, [...]!" ~"Why one moment Edrin was not more than five paces from me, and then he weren't nowhere to be found." "'Course it took a minute or two for mine eyes to clear and mine ears to cease ringing, after that lightnin' strike." ~"But I went searchin' right away, and I couldn't find hide nor hair of him."
+"Enough to make a man's blood turn to ice, [...]!" "Why one moment Edrin was not more than five paces from me, and then he weren't nowhere to be found." "'Course it took a minute or two for mine eyes to clear and mine ears to cease ringing, after that lightnin' strike." "But I went searchin' right away, and I couldn't find hide nor hair of him."
 
 Edrin
 "He is doing fine now that he's not a parrot any more. Though he says that he hath been having bad dreams of late. I do not blame him."
 "I'll wager being a bird would give anyone nightmares..."
 "I have not yet spoken with any of them Mages. I'll admit that they frighten me..."
 "But I know that I have to do it sometime. They are mine only hope of finding Edrin again."
-"Edrin is mine older brother, [...]." ~"We were herdin' the sheep into the pen one night when one of these strange storms hit outta a clear sky." "I looked and looked and looked, but ain't no one seen him." ~"All I found was this here parrot, which I brought along for the company to Moonshade."
+"Edrin is mine older brother, [...]." "We were herdin' the sheep into the pen one night when one of these strange storms hit outta a clear sky." "I looked and looked and looked, but ain't no one seen him." "All I found was this here parrot, which I brought along for the company to Moonshade."
 
 parrot
-"I'd been searchin' for Edrin a little over a day, I suppose, when I found this here parrot sittin' under a tree, all pitiful like." ~"Well, now I was awful lonesome, so I asked the bird what it was doin' out in the forest instead of home in a cage." "Like to leapt out of my skin when the thing croaked 'Ale!'." ~"But Cap'n Hawk said that's the way of such birds."
-"Still and all, I think Ale -- 'tis his name now -- is smarter than some of the folks I know." ~"And he doth have a powerful fondness for ale." "I hope Edrin will allow me to keep Ale..." ~"After all, he doth have his crystal and I do not have nothin'."
+"I'd been searchin' for Edrin a little over a day, I suppose, when I found this here parrot sittin' under a tree, all pitiful like." "Well, now I was awful lonesome, so I asked the bird what it was doin' out in the forest instead of home in a cage." "Like to leapt out of my skin when the thing croaked 'Ale!'." "But Cap'n Hawk said that's the way of such birds."
+"Still and all, I think Ale -- 'tis his name now -- is smarter than some of the folks I know." "And he doth have a powerful fondness for ale." "I hope Edrin will allow me to keep Ale..." "After all, he doth have his crystal and I do not have nothin'."
 
 crystal
-"When I was not very old, Da took Edrin to Moonshade with him." ~"I remember I cried and cried, but Mother said I was too young to go. She promised I'd be allowed to go the next time."
-"Only there wasn't a next time because Da died that fall, and Edrin and I have been too busy with the sheep to go since then." ~"But sometimes, when I was scared at night, Edrin would let me hold the crystal until I fell asleep..." "And I never had any dreams then." ~"Who would've thought I'd travel all alone to Moonshade like this one day?"
+"When I was not very old, Da took Edrin to Moonshade with him." "I remember I cried and cried, but Mother said I was too young to go. She promised I'd be allowed to go the next time."
+"Only there wasn't a next time because Da died that fall, and Edrin and I have been too busy with the sheep to go since then." "But sometimes, when I was scared at night, Edrin would let me hold the crystal until I fell asleep..." "And I never had any dreams then." "Who would've thought I'd travel all alone to Moonshade like this one day?"
 
 Moonshade
-"Well, [...], as near as I can surmise, if these storms ain't natural then that means they must be magic-like." ~"And ever'one knows that if thou dost want anything magic-like, thou shouldst go to Moonshade." "If these storms took Edrin away and they're magic-like, then one of them mages must be able to tell me how to find him." ~"All I have to do is go there and ask..."
-"Mistress Devra told me I might ask Master Ensorcio if he could help me." ~"She said he was one of them mages." "I wondered a little about that... because ever'one doth know that all mages live in Moonshade." ~"But I asked anyhow..."
+"Well, [...], as near as I can surmise, if these storms ain't natural then that means they must be magic-like." "And ever'one knows that if thou dost want anything magic-like, thou shouldst go to Moonshade." "If these storms took Edrin away and they're magic-like, then one of them mages must be able to tell me how to find him." "All I have to do is go there and ask..."
+"Mistress Devra told me I might ask Master Ensorcio if he could help me." "She said he was one of them mages." "I wondered a little about that... because ever'one doth know that all mages live in Moonshade." "But I asked anyhow..."
 
 Ensorcio
-"I do not like to speak ill of anyone, [...]." ~"But Master Ensorcio doth have the worst temper I've ever seen!" "All I did was ask if he was a mage and could he help me..." ~"And he threatened to change me to a frog!"
-"All he would have had to do was tell me to go away and leave him alone." ~"And I would've not bothered him no more." ~"Now I know why Da used to say if we were bad the mages would come and take us away..." ~"Mayhap Master Ensorcio never had a Da to teach him manners."
+"I do not like to speak ill of anyone, [...]." "But Master Ensorcio doth have the worst temper I've ever seen!" "All I did was ask if he was a mage and could he help me..." "And he threatened to change me to a frog!"
+"All he would have had to do was tell me to go away and leave him alone." "And I would've not bothered him no more." "Now I know why Da used to say if we were bad the mages would come and take us away..." "Mayhap Master Ensorcio never had a Da to teach him manners."
 
 ### Selina
 
@@ -4465,7 +4465,7 @@ Fawn Tower
 "Everyone is so relieved that thy fine Pikemen companions have retaken the Tower from Pomdirgun. But they do not understand that it is only a matter of time before we die... Admittedly though, I will grant that most any death would be better than becoming a Goblin's supper."
 "Everyone is so worried, now that Pomdirgun hath taken the Tower from thy Pikemen companions. But they do not understand that it is only a matter of time before we die... But I intend to try my luck with the storms, rather than becoming a Goblin's supper."
 "Everyone is so relieved that the Tower hath been retaken from Pomdirgun. But they do not understand that it is only a matter of time before we die... Admittedly though, I will grant that most any death would be better than becoming a Goblin's supper."
-"Everyone is so worried, now that Pomdirgun holds the Tower." ~"But they do not understand that it is only a matter of time before we die... But I intend to try my luck with the storms, rather than becoming a Goblin's supper."
+"Everyone is so worried, now that Pomdirgun holds the Tower." "But they do not understand that it is only a matter of time before we die... But I intend to try my luck with the storms, rather than becoming a Goblin's supper."
 
 Pomdirgun
 "I am certain that Pomdirgun would be very disappointed to learn that thou dost not know of him. He hath gone to great lengths to be sure that we in Fawn know the name of the Goblin leader that will bring us to our knees..."
@@ -4638,79 +4638,79 @@ Varo Leaves
 "Welcome to Fawn, noble Pikeman. We are honored by thy presence." "I am Great Captain Garth. Call me Garth."
 "Welcome to Fawn, most fair [...]! Now that thou art here, we can truly say that this is the city of Beauty."
 "I am Great Captain Garth, but thou canst call me Garth."
-"Thou art a welcome sight, noble [...]." ~"We are sorely in need of more able-bodied fighters in Fawn's darkest hour." "I am Great Captain Garth. Call me Garth."
+"Thou art a welcome sight, noble [...]." "We are sorely in need of more able-bodied fighters in Fawn's darkest hour." "I am Great Captain Garth. Call me Garth."
 "Now may I rest my weary eyes on thy lovely face. Thou art always a welcome sight, [...]."
 "'Tis good to see thee, [...]. I trust that thou art feeling well."
 
 storms
-"Without question, these storms are unnatural. If they do not cease soon, Fawn will perish!" ~"Already our livelihood hath been taken from us." ~"And women weep at the loss of those who once sailed in our fleet. We have no idea what became of them."
+"Without question, these storms are unnatural. If they do not cease soon, Fawn will perish!" "Already our livelihood hath been taken from us." "And women weep at the loss of those who once sailed in our fleet. We have no idea what became of them."
 
 livelihood
 "As thou canst see, Fawn is built upon the water. We are... or were... fishermen by trade."
 "That is how we fed our people, and how we traded with the other towns."
-"But we are a hardy lot." ~"We will weather these foul storms and rebuild what hath been destroyed."
+"But we are a hardy lot." "We will weather these foul storms and rebuild what hath been destroyed."
 "Perhaps I shall speak with Lady Yelinda again. Surely, she doth need mine advice if this town is to be saved..."
 "Lady Yelinda hath charged me with the task of finding a way to sustain the people until the storms pass."
-"We have lost most of our men to the sea and storms." ~"We do not know if they were drowned or transformed."
+"We have lost most of our men to the sea and storms." "We do not know if they were drowned or transformed."
 "May Beauty lay their souls to rest..."
-"Now Lady Yelinda hath charged me with the task of finding a way to sustain our people until we can rebuild our ships." ~"To be truthful, I am not hopeful..."
+"Now Lady Yelinda hath charged me with the task of finding a way to sustain our people until we can rebuild our ships." "To be truthful, I am not hopeful..."
 
 Lady Yelinda
-"Lady Yelinda rules Fawn, assisted by Joth, Voldin and myself." ~"Many say she is the most beautiful woman in the city." ~"Others, like Zulith, say Kylista is more beautiful."
-"Now that I have seen thee, I think they are all wrong." ~"Thou art the most wondrous beauty I have seen."
-"Lady Yelinda is a ruler of Fawn, at least in name." ~"Zulith fetches and carries for her, and makes her feel important." "But the truth of the matter is that Fawn's real power lies in the hands of Joth, Voldin and Kylista."
+"Lady Yelinda rules Fawn, assisted by Joth, Voldin and myself." "Many say she is the most beautiful woman in the city." "Others, like Zulith, say Kylista is more beautiful."
+"Now that I have seen thee, I think they are all wrong." "Thou art the most wondrous beauty I have seen."
+"Lady Yelinda is a ruler of Fawn, at least in name." "Zulith fetches and carries for her, and makes her feel important." "But the truth of the matter is that Fawn's real power lies in the hands of Joth, Voldin and Kylista."
 
 Zulith
-"He is the messenger between the Great Captains and Lady Yelinda." ~"He takes orders well enough, if thou dost stroke his ego enough." "But, if thou shouldst belittle him, beware!" ~"He hath the ears of both Yelinda and Kylista."
+"He is the messenger between the Great Captains and Lady Yelinda." "He takes orders well enough, if thou dost stroke his ego enough." "But, if thou shouldst belittle him, beware!" "He hath the ears of both Yelinda and Kylista."
 
 Joth
 "Joth was a fine seaman, before his injury. But he hath little use for the politics of those on the land." "He doth do his best to represent the interests of the fleet. But it is plain that his heart is still at sea."
-"Without his support on the Council, I am locked against Voldin and must defer to his seniority." ~"If Joth would waken to life as it is, Fawn would be in far better shape."
+"Without his support on the Council, I am locked against Voldin and must defer to his seniority." "If Joth would waken to life as it is, Fawn would be in far better shape."
 
 injury
-"Before one of those freak storms hit, a fine lighthouse stood near the town to guide the fleet home at night." ~"During one very bad storm, its light went out and the sailors could not see to make their way back to the docks."
-"Joth ordered his ship to stand near the shoals and set fire to her sails so that the remainder of the fleet could find their way in." ~"All of the ships docked safely that night, except for his."
+"Before one of those freak storms hit, a fine lighthouse stood near the town to guide the fleet home at night." "During one very bad storm, its light went out and the sailors could not see to make their way back to the docks."
+"Joth ordered his ship to stand near the shoals and set fire to her sails so that the remainder of the fleet could find their way in." "All of the ships docked safely that night, except for his."
 "A freak change of wind cast his ship aground and he was trapped in the rigging."
 "The healers say his back will never be the same again. He can never go back to sea."
 
 lighthouse
-"The heart seemed to go out of the sailors when the storms exchanged our lighthouse for a haunted building." ~"They believed that it was a bad omen..." "They were right."
+"The heart seemed to go out of the sailors when the storms exchanged our lighthouse for a haunted building." "They believed that it was a bad omen..." "They were right."
 
 haunted building
-"Joth led a party of sailors and guardsmen to check what happened to the lighthouse." ~"We suspected goblin mayhem, to lure us out of the city."
-"The party returned pale and shaken. All they could tell us was that the lighthouse was gone." ~"In its place was a strange haunted building!"
+"Joth led a party of sailors and guardsmen to check what happened to the lighthouse." "We suspected goblin mayhem, to lure us out of the city."
+"The party returned pale and shaken. All they could tell us was that the lighthouse was gone." "In its place was a strange haunted building!"
 "I know no more than that. I must concern myself with trying to provide Fawn with food."
 
 Voldin
-"Voldin is the senior member of the Great Captains." ~"He is a very ambitious man with strong opinions and no great love for our fishing captains."
+"Voldin is the senior member of the Great Captains." "He is a very ambitious man with strong opinions and no great love for our fishing captains."
 
 opinions
-"I shall merely say that Voldin's views are very old fashioned, [...]." ~"He firmly believes in the sanctity of Beauty and the protection of all things beautiful."
-"Voldin doth have a very limited opinion of a woman's intelligence." ~"He doth not believe that they are capable of making decisions more challenging than what to wear in the morning." "I fear that Lady Yelinda is too easily led by Voldin's wishes."
+"I shall merely say that Voldin's views are very old fashioned, [...]." "He firmly believes in the sanctity of Beauty and the protection of all things beautiful."
+"Voldin doth have a very limited opinion of a woman's intelligence." "He doth not believe that they are capable of making decisions more challenging than what to wear in the morning." "I fear that Lady Yelinda is too easily led by Voldin's wishes."
 
 fishing captains
-"Voldin hath long been a bully -- from his days as a guardsman, to his days as a sea captain." ~"Few sailors were willing to serve under him for long."
-"When the Council seat opened, they begged Lady Yelinda to appoint Voldin to the post. They told her it was to honor his years of service." ~"But Voldin knows, as doth every other sailor, that it was to bring him in off the sea." "This was a vaster mistake than anyone could foretell."
+"Voldin hath long been a bully -- from his days as a guardsman, to his days as a sea captain." "Few sailors were willing to serve under him for long."
+"When the Council seat opened, they begged Lady Yelinda to appoint Voldin to the post. They told her it was to honor his years of service." "But Voldin knows, as doth every other sailor, that it was to bring him in off the sea." "This was a vaster mistake than anyone could foretell."
 
 Kylista
-"Kylista is the Priestess of Beauty." ~"She presides over the Oracle and insures that Fawn adheres to the tenets of Beauty." "It is her duty to advise Lady Yelinda on spiritual matters."
-"Kylista is the Priestess of Beauty." ~"She is a very ambitious woman who is not above using her feminine wiles or the words of the Oracle to obtain what she wants."
-"Kylista holds Zulith in her thrall, I know." ~"I think she seeks to use Voldin to gain power of her own. But Voldin thinks to use her as his own pawn." ~"'Tis a monumental game, and I fear Fawn is the prize."
+"Kylista is the Priestess of Beauty." "She presides over the Oracle and insures that Fawn adheres to the tenets of Beauty." "It is her duty to advise Lady Yelinda on spiritual matters."
+"Kylista is the Priestess of Beauty." "She is a very ambitious woman who is not above using her feminine wiles or the words of the Oracle to obtain what she wants."
+"Kylista holds Zulith in her thrall, I know." "I think she seeks to use Voldin to gain power of her own. But Voldin thinks to use her as his own pawn." "'Tis a monumental game, and I fear Fawn is the prize."
 
 Oracle
-"The Oracle is a strange magical device built long ago as an instrument of truth." "But of late its revelations have become echoes of Kylista and Voldin." ~"I do not know how they accomplish this, but I am certain that their plots are anything but divine."
+"The Oracle is a strange magical device built long ago as an instrument of truth." "But of late its revelations have become echoes of Kylista and Voldin." "I do not know how they accomplish this, but I am certain that their plots are anything but divine."
 
 revelations
-"When I was a lad, the Oracle was called on to settle disputes and reveal the truth." ~"Now it pronounces marriages based more on wealth and power than on love." ~"The Oracle hath become a political tool, and I have no idea how."
+"When I was a lad, the Oracle was called on to settle disputes and reveal the truth." "Now it pronounces marriages based more on wealth and power than on love." "The Oracle hath become a political tool, and I have no idea how."
 
 fleet
-"After the lighthouse was lost, the fleet sailed only in the daylight hours. There was no other choice." ~"But the storms seemed drawn to the water. They took the ships as well, one by one."
+"After the lighthouse was lost, the fleet sailed only in the daylight hours. There was no other choice." "But the storms seemed drawn to the water. They took the ships as well, one by one."
 
 ships
-"A few we know were lost at sea... transformed into blazes knows what." ~"The others could have been transported to the frozen mountains, for all we know. None have been seen again."
+"A few we know were lost at sea... transformed into blazes knows what." "The others could have been transported to the frozen mountains, for all we know. None have been seen again."
 
 goblins
-"We have battled goblins since the time of Fawn's founding." ~"We drove the savage creatures from this area when we settled here." "Because of their innate cowardice, we have always been able to drive them away with ease. Until Pomdirgun gathered them under his leadership."
+"We have battled goblins since the time of Fawn's founding." "We drove the savage creatures from this area when we settled here." "Because of their innate cowardice, we have always been able to drive them away with ease. Until Pomdirgun gathered them under his leadership."
 
 Pomdirgun
 "Pomdirgun is far more cunning than normal goblins. He hath attacked Fawn without respite for nearly a year now."
@@ -4722,17 +4722,17 @@ attacks
 "Delphynia is all we have now."
 
 Delphynia
-"Delphynia is a horticulturist." ~"Her knowledge of herbs made her the only logical choice as healer when Seth was killed."
+"Delphynia is a horticulturist." "Her knowledge of herbs made her the only logical choice as healer when Seth was killed."
 "She doth seem happier of late, since the Lady did allow the Fellowship scum to return to the city."
 "How can she abide that fellow Ruggs? He is so confounded ugly..."
-"Delphynia hath been a sad lady since Kylista arranged to exile the Fellowship sailors from the city." ~"She cannot decide whether she is glad that Ruggs is gone, or not. Poor lady."
+"Delphynia hath been a sad lady since Kylista arranged to exile the Fellowship sailors from the city." "She cannot decide whether she is glad that Ruggs is gone, or not. Poor lady."
 
 Fellowship sailors
-"They sailed in quite a while ago. We had never seen the like of their ship before." ~"Then one of them proved to be a charismatic leader who spoke eloquently of some new belief called The Fellowship." ~"It appealed to many people, especially the women."
-"Kylista was mightily put out, I will tell thee." ~"So she blamed the storms on the strangers and had them banned from the city. She still has everyone atoning for their transgressions against Beauty." ~"She says the storms will not stop until the heavens are appeased. I do not think she knows when -- or if -- they will stop."
+"They sailed in quite a while ago. We had never seen the like of their ship before." "Then one of them proved to be a charismatic leader who spoke eloquently of some new belief called The Fellowship." "It appealed to many people, especially the women."
+"Kylista was mightily put out, I will tell thee." "So she blamed the storms on the strangers and had them banned from the city. She still has everyone atoning for their transgressions against Beauty." "She says the storms will not stop until the heavens are appeased. I do not think she knows when -- or if -- they will stop."
 
 Ruggs
-"Ruggs is one of the Fellowship sailors." ~"He is a good man who thinks that Delphynia put the stars in the sky." ~"The only problem is that he is hideously ugly." "Ruggs could curdle milk with that face! But he is a gentle man."
+"Ruggs is one of the Fellowship sailors." "He is a good man who thinks that Delphynia put the stars in the sky." "The only problem is that he is hideously ugly." "Ruggs could curdle milk with that face! But he is a gentle man."
 
 ### Joth
 
@@ -4805,7 +4805,7 @@ Pomdirgun
 "Pomdirgun's larger than most goblins. Certainly meaner or he would never have gotten the brutes all under his command. I'm almost willin' ta believe that he's half daemon, like some folk say."
 
 daemon
-"There are daemon ruins all around this land. Thou canst not miss them -- they are all covered with evil lookin' serpents." "Some say that the daemons are still here. They say that civilized man drove them underground when we settled here." ~"Haven't ever seen one. Wouldn't want to neither."
+"There are daemon ruins all around this land. Thou canst not miss them -- they are all covered with evil lookin' serpents." "Some say that the daemons are still here. They say that civilized man drove them underground when we settled here." "Haven't ever seen one. Wouldn't want to neither."
 
 ### Voldin
 
@@ -5229,7 +5229,7 @@ nothing
 "Well met, [...]! 'Tis good to see thee again."
 
 tower
-"When the goblins took the tower, we feared that Fawn would be crushed without the Pikemen. 'Twas a horrible thought -- trapped between the storms and the goblins with no escape." "'Twas certainly the bravest of Monitorians that led the assault to retake the tower." ~"Wert thou there?"
+"When the goblins took the tower, we feared that Fawn would be crushed without the Pikemen. 'Twas a horrible thought -- trapped between the storms and the goblins with no escape." "'Twas certainly the bravest of Monitorians that led the assault to retake the tower." "Wert thou there?"
 "How remarkable! Thou art surely as beautiful as Lady Yelinda, and as brave as any Pikeman." "Pray, forgive mine astonishment. In Fawn, all females -- especially the beautiful ones -- are forbidden to endanger themselves. We could not bear to see Beauty such as thine marred in any way."
 "Oh, how I wish I could have been at thy side! My duty to Lady Yelinda is such that -- even had we enough able-bodied men to attempt it -- I could not leave her unprotected to undertake the task." "I envy thee, [...]."
 "Perhaps 'twas for the best. Do not mistake me, [...]. I do not mean to imply that thou wouldst not have fought valiantly." "In Fawn, all females -- especially the beautiful ones -- are forbidden to endanger themselves. Beauty that rivals even that of Lady Yelinda should not be marred in any way."
@@ -5735,7 +5735,7 @@ island of cats
 "Frighten such an adventurous wench? Now where was I? Oh, yes..."
 "None ta this one, though it is a bigger tale than the story about the flying whale. But I know thee! Let thee start on one tale and thou must tell them all. And I'll not have thee makin' a payin' customer sick wit' thy stories."
 "Turn the stomach of so bold a lad? Now where was I? Oh, yes..."
-"The whole island is crawling with glowin' cats. Don't know how they arrived there, nor how they live in such a forsaken spot. But I've heard it said that they live there guarding some fantastical cat treasure." ~"This be little Delphynia's favorite tale..."
+"The whole island is crawling with glowin' cats. Don't know how they arrived there, nor how they live in such a forsaken spot. But I've heard it said that they live there guarding some fantastical cat treasure." "This be little Delphynia's favorite tale..."
 
 Delphynia
 "Delphynia is an herbalist."
@@ -5937,7 +5937,7 @@ goblins
 "Fierce little monsters, the goblins are. Not long in brains, but hard ta handle in a fight. Pomdirgun sends them at us in waves until we are all so tired that we can hardly stand and fight. But still, I'd rather deal with goblins than Gwani."
 
 Pomdirgun
-"He's not like other goblins, no. ~He's smart, and clever. Almost makes me think he might be a Daemon of some sort, leadin' them ta take over the world. Cook us all if they can, they will."
+"He's not like other goblins, no. He's smart, and clever. Almost makes me think he might be a Daemon of some sort, leadin' them ta take over the world. Cook us all if they can, they will."
 "They'll not cook thee, Olon. Thou art already pickled!"
 "An' they'll not eat thy tongue, either... 'Tis too tough from overuse!"
 
@@ -7202,7 +7202,7 @@ I renounce Lord British
 "Who doth know? Perhaps one day thou couldst become a true knight of Monitor. But only if thou passest the Test of Knighthood."
 
 I serve Lord British
-"Away with thee, foul servant of the Beast!" ~"Renounce thine allegiance with that cruel tyrant or feel a halberd in thy back as the pikemen escort thee from our fine town!"
+"Away with thee, foul servant of the Beast!" "Renounce thine allegiance with that cruel tyrant or feel a halberd in thy back as the pikemen escort thee from our fine town!"
 
 Astrid
 "Canst thou imagine the horrors of being devoured alive?! She was a masterful warrior, and deserved a finer death than this..."
@@ -8546,10 +8546,10 @@ Adept's daughter
 "I cared enough for her to spend my magics upon her, hoping that she would come to care for me. I'll not have thee blacken her name, for all that's been done to me!"
 
 bye
-"Do not interfere with me, Avatar!" ~"I am the MageLord now..."
-"Thou dost know that Filbercio is lower than swine..." ~"He doth deserve to be tortured for all the ill that he hath done."
-"Do not meddle in that which thou dost not understand, hero!" ~"I am the MageLord, and this man is evil."
-"He hath destroyed the lives of many." ~"He doth deserve to be tortured for all the ill that he hath done."
+"Do not interfere with me, Avatar!" "I am the MageLord now..."
+"Thou dost know that Filbercio is lower than swine..." "He doth deserve to be tortured for all the ill that he hath done."
+"Do not meddle in that which thou dost not understand, hero!" "I am the MageLord, and this man is evil."
+"He hath destroyed the lives of many." "He doth deserve to be tortured for all the ill that he hath done."
 
 ### Lord Of Discipline
 
@@ -8766,8 +8766,8 @@ Flee
 ### D Stefano
 
 "Why dost thou interrupt my dreaming? Canst thou not see that I have important matters to attend to?" "Argh! I am waking..."
-"Ah, Avatar!" ~"This is as it should be... The food is good, the wine is sweet and the company is warm! Wouldst thou care to join me?"
-"Still bound by thy quest, I see." ~"Well, if thou dost change thy mind, thou art welcome here any time." "Oh, and Avatar?" ~"Thou shouldst honestly relax a bit..."
+"Ah, Avatar!" "This is as it should be... The food is good, the wine is sweet and the company is warm! Wouldst thou care to join me?"
+"Still bound by thy quest, I see." "Well, if thou dost change thy mind, thou art welcome here any time." "Oh, and Avatar?" "Thou shouldst honestly relax a bit..."
 
 ### Butler
 
@@ -8909,13 +8909,13 @@ Neyobi
 "Botoka na guta!" This creature looks at you with eyes so filled with hate that it is painful to look at them.
 "Umgabar fotuba na Gwani!" This one looks at you with eyes that are cold and feral.
 "Be good very much to meet again."
-"Thou... the one... Gwenno spoke." ~You can tell the creature obviously has great trouble with your language.
+"Thou... the one... Gwenno spoke." You can tell the creature obviously has great trouble with your language.
 
 name
 "Bwundai my name is."
 
 Gwani
-"Our village near. But, thou seek Gwenno..." ~He pauses thoughtfully before speaking to you again. ~"Gwani Death Temple on island north. West of Ice dragon caves."
+"Our village near. But, thou seek Gwenno..." He pauses thoughtfully before speaking to you again. "Gwani Death Temple on island north. West of Ice dragon caves."
 
 ### Mwaerno
 
@@ -9799,7 +9799,7 @@ Draygan
 
 ### Prison2
 
-"At last thou hast found me, Avatar... I thought that I was free of thee when that strange lightning teleported me to this place..." ~"But now we are joined and I shall remain with thee until thou dost release me!"
+"At last thou hast found me, Avatar... I thought that I was free of thee when that strange lightning teleported me to this place..." "But now we are joined and I shall remain with thee until thou dost release me!"
 "I have fulfilled the task thou didst set for me back in Britannia. Did I not serve thee well on the Isle of Fire? Thou didst not bind me for service in another land. Thou shouldst release me from my prison to be free again. Wilt thou?"
 "Free! Free! Free at last!"
 "Fool! Thou hast no idea what thou hast lost..."
@@ -10484,7 +10484,7 @@ defeat
 ### D Cantra
 
 "Why dost thou attack me? Do thine eyes deceive thee so?" "Slay the foul bane that wishes to devour me instead! If it is not stopped, it will destroy us all!" "I can stand this nightmare no more..."
-"Iieeeee.... Help me!" ~"I cannot escape..." ~"It will catch and devour me!" "Canst thou not see it? Please, help me!"
+"Iieeeee.... Help me!" "I cannot escape..." "It will catch and devour me!" "Canst thou not see it? Please, help me!"
 "Art thou blind! Canst thou not see the foul beast?" "Have mercy! I beg thee to slay such an horror! Please, thou must kill it before it takes me!"
 
 ### Metal Man
@@ -10506,7 +10506,7 @@ question
 "Only a devout student of Order would know the answer."
 
 Give me the test
-"Which book tells us, ~'Being sincere and fair in all of thy transactions will provide thee with more power than thou ever hadst.'"
+"Which book tells us, 'Being sincere and fair in all of thy transactions will provide thee with more power than thou ever hadst.'"
 "'Thou wert strong, thou wilt be stronger. Thy strength will be exalted in truth.'"
 
 Strength Though Ethics
@@ -11145,36 +11145,36 @@ final task
 ### D Byrin
 
 "Art thou insane? Why art thou attacking me? This is my dream!" "If I had a two-handed sword, I would make mincemeat of thee!" "I must awaken..."
-"I had wondered when I would encounter thee here, Avatar." ~"I expect that thou wouldst like some answers, no doubt." "Or perhaps I could sing thee a song to ease thy way."
-"Welcome, fellow dreamer!" ~"I am Byrin, a gleeman by trade." "Thou dost look perplexed. I'll warrant that thou wouldst like some answers." ~"Or perhaps I could sing thee a song to ease thy way."
+"I had wondered when I would encounter thee here, Avatar." "I expect that thou wouldst like some answers, no doubt." "Or perhaps I could sing thee a song to ease thy way."
+"Welcome, fellow dreamer!" "I am Byrin, a gleeman by trade." "Thou dost look perplexed. I'll warrant that thou wouldst like some answers." "Or perhaps I could sing thee a song to ease thy way."
 
 answers
-"Thou mayest find that the answers only give rise to more questions." ~"But I shall do my best to help thee." "First thou shouldst know that thou dost walk in the land of dreamers." ~"There are only two ways to enter or exit here."
+"Thou mayest find that the answers only give rise to more questions." "But I shall do my best to help thee." "First thou shouldst know that thou dost walk in the land of dreamers." "There are only two ways to enter or exit here."
 
 two ways
-"The first way to enter this realm is from the safety of thy bed..." ~"In thy nightly slumber." "The second way to enter here is far more perilous..." ~"By falling prey to the enchantments in Gorlab Swamp."
+"The first way to enter this realm is from the safety of thy bed..." "In thy nightly slumber." "The second way to enter here is far more perilous..." "By falling prey to the enchantments in Gorlab Swamp."
 
 Gorlab Swamp
-"Long ago -- even before the serpent people made this land their home -- a sorceror named Rabindrinath swore to destroy the peaceful town of Gorlab." ~"But the town healer, Siranush, opposed him and the evil spell went awry." "The inhabitants of the town were not destroyed, but were instead trapped within the realm of dreams..." ~"Along with the mad sorceror..." ~"And any who dare enter the environs of Gorlab."
+"Long ago -- even before the serpent people made this land their home -- a sorceror named Rabindrinath swore to destroy the peaceful town of Gorlab." "But the town healer, Siranush, opposed him and the evil spell went awry." "The inhabitants of the town were not destroyed, but were instead trapped within the realm of dreams..." "Along with the mad sorceror..." "And any who dare enter the environs of Gorlab."
 
 Rabindrinath
-"Rabindrinath hath struggled mightily against Siranush across the span of time." ~"Each of his attacks have been repelled..." ~"Much to his displeasure."
+"Rabindrinath hath struggled mightily against Siranush across the span of time." "Each of his attacks have been repelled..." "Much to his displeasure."
 
 displeasure
 "Rabindrinath releases his anger by troubling the thoughts of those who venture here within their dreams."
 
 Siranush
-"Siranush is a strong-willed woman who hath repelled all of Rabindrinath's attacks on her people." ~"She is no sorceror, and I fear that her strength will one day fail her." "Were Siranush to be vanquished, I am sure that Rabindrinath would turn his evil intent on the wandering dreamers." ~"Without Siranush's guidance, those who enter here might never leave."
+"Siranush is a strong-willed woman who hath repelled all of Rabindrinath's attacks on her people." "She is no sorceror, and I fear that her strength will one day fail her." "Were Siranush to be vanquished, I am sure that Rabindrinath would turn his evil intent on the wandering dreamers." "Without Siranush's guidance, those who enter here might never leave."
 
 leave
-"As I said before, there are two ways to enter the land of dreamers." ~"If thou didst come here from the comfort of thy bed, thou canst simply awaken and thou wilt return to the land of waking men." "But, if thou didst come here through the enchantments in the Swamp, thou must die here to return to thy body."
+"As I said before, there are two ways to enter the land of dreamers." "If thou didst come here from the comfort of thy bed, thou canst simply awaken and thou wilt return to the land of waking men." "But, if thou didst come here through the enchantments in the Swamp, thou must die here to return to thy body."
 
 die
-"By die, I do not mean that thou must cease living." ~"I mean that thy perceived life here must end..." "Thy death here returns thee to thy body." ~"So long as Siranush prevails and thy body lives, thou canst return to the world of waking men." "But if Siranush should fall, or thy body die..." ~"thou shalt remain trapped here for all time."
+"By die, I do not mean that thou must cease living." "I mean that thy perceived life here must end..." "Thy death here returns thee to thy body." "So long as Siranush prevails and thy body lives, thou canst return to the world of waking men." "But if Siranush should fall, or thy body die..." "thou shalt remain trapped here for all time."
 
 song
-"I know many songs..." ~"Dost thou wish to hear one I have already sung?" ~"Or dost thou wish to hear a new song?"
-"I'm sorry... ~Thou hast heard all of my songs."
+"I know many songs..." "Dost thou wish to hear one I have already sung?" "Or dost thou wish to hear a new song?"
+"I'm sorry... Thou hast heard all of my songs."
 
 tales
 "For those with an adventurous spirit, I can tell thee of the northern savages."
@@ -11182,77 +11182,77 @@ tales
 "For those who would hear a tale of bitter bravery, I can tell thee of the lost king."
 
 northern savages
-"Once thou leavest the warm lands of Man, thou dost come into the realm of the northern savages." ~"These creatures have faces that strongly resemble that of a normal man, but they are covered head to foot in a shaggy fur pelt."
-"Some say that these creatures are some lost tribe of Man that hath adapted to the cold." ~"Still others claim that the savages are a mage-created race that guards some great, mystical secret."
-"None can say if they are intelligent." ~"They build no structures and speak no recognizable language."
-"There is also a song about the northern savages. ~Wouldst thou care to hear it?"
+"Once thou leavest the warm lands of Man, thou dost come into the realm of the northern savages." "These creatures have faces that strongly resemble that of a normal man, but they are covered head to foot in a shaggy fur pelt."
+"Some say that these creatures are some lost tribe of Man that hath adapted to the cold." "Still others claim that the savages are a mage-created race that guards some great, mystical secret."
+"None can say if they are intelligent." "They build no structures and speak no recognizable language."
+"There is also a song about the northern savages. Wouldst thou care to hear it?"
 "All right, then..."
 "Perhaps some other time, then."
 
 lost culture
-"Long ago, before any of the cities thou knowest today were built, there was a race of Man who worshipped three great elemental serpents." ~"Some followed one of fire. Others followed one of ice. And still others followed one of earth."
-"As only the serpent of earth could withstand both the fire and the ice of the other serpents, it did possess the most power." ~"The fire and ice serpents were violently opposed to each other, but were held in check by the serpent of earth."
-"Then the serpent of earth lost power. The fire and ice serpents warred for supremacy." ~"When the battle ended, it mattered not which serpent had won..." ~"for the land was destroyed and all the worshippers lay dead."
+"Long ago, before any of the cities thou knowest today were built, there was a race of Man who worshipped three great elemental serpents." "Some followed one of fire. Others followed one of ice. And still others followed one of earth."
+"As only the serpent of earth could withstand both the fire and the ice of the other serpents, it did possess the most power." "The fire and ice serpents were violently opposed to each other, but were held in check by the serpent of earth."
+"Then the serpent of earth lost power. The fire and ice serpents warred for supremacy." "When the battle ended, it mattered not which serpent had won..." "for the land was destroyed and all the worshippers lay dead."
 
 lost king
-"To the north of here stand two castles, seemingly empty from the ravages of time." ~"But neither is truly empty, for they both hold the ghosts of trust betrayed."
-"In one majestic castle a lady waits for her faithless lover who pledged his love and never returned." ~"In the other, a father and ruler, driven mad by the loss of daughter and erstwhile friend, took his people beyond the cares of time."
-"All the trapped souls await the return of the one whose desertion forever changed the land he had sworn to protect." ~"All wait for the return of the lost king... and revenge!"
-"There is a song about the lady." ~"Wouldst thou care to hear it?"
+"To the north of here stand two castles, seemingly empty from the ravages of time." "But neither is truly empty, for they both hold the ghosts of trust betrayed."
+"In one majestic castle a lady waits for her faithless lover who pledged his love and never returned." "In the other, a father and ruler, driven mad by the loss of daughter and erstwhile friend, took his people beyond the cares of time."
+"All the trapped souls await the return of the one whose desertion forever changed the land he had sworn to protect." "All wait for the return of the lost king... and revenge!"
+"There is a song about the lady." "Wouldst thou care to hear it?"
 "It is a sad ballad indeed..."
 "Another time, then."
-"There is a song about the other castle, as well." ~"Wouldst thou care to hear it?"
+"There is a song about the other castle, as well." "Wouldst thou care to hear it?"
 "Prepare thyselves..."
 "Another time, then."
 
 tunes
-"For thee, brave lady, I would sing of dreams, or perhaps of tragedy." ~"Of course, although I sing to entertain others, I hope for some small token of appreciation..." ~"if possible. Singing is thirsty business."
-"For thee, noble sir, I would sing a heart-rending ballad, or perhaps long-lost lore." ~"Of course, although I sing to entertain others, I hope for some small token of appreciation..." ~"if possible. Singing is thirsty business."
-"I sense that thou dost like adventure." ~"For thee I would sing of strange beings and strange places." ~"Of course, although I sing to entertain others, I hope for some small token of appreciation..." ~"if possible. Singing is thirsty business."
+"For thee, brave lady, I would sing of dreams, or perhaps of tragedy." "Of course, although I sing to entertain others, I hope for some small token of appreciation..." "if possible. Singing is thirsty business."
+"For thee, noble sir, I would sing a heart-rending ballad, or perhaps long-lost lore." "Of course, although I sing to entertain others, I hope for some small token of appreciation..." "if possible. Singing is thirsty business."
+"I sense that thou dost like adventure." "For thee I would sing of strange beings and strange places." "Of course, although I sing to entertain others, I hope for some small token of appreciation..." "if possible. Singing is thirsty business."
 
 dreams
-"I believe that thou hast already heard that one." ~"Wouldst thou like to hear it again?"
+"I believe that thou hast already heard that one." "Wouldst thou like to hear it again?"
 "My pleasure..."
 "Perhaps I could find another song for thee..."
 "I hope thou dost enjoy it..."
 
 tragedy
-"I seem to remember singing this for thee before..." ~"Wouldst thou like to hear it again?"
+"I seem to remember singing this for thee before..." "Wouldst thou like to hear it again?"
 "One more time, then..."
 "Perhaps I could find another song for thee..."
 "Relax and be at ease..."
 
 ballad
-"I'm certain that thou hast before..." ~"Wouldst thou like to hear it again?"
+"I'm certain that thou hast before..." "Wouldst thou like to hear it again?"
 "As thou wishest..."
 "Perhaps I could find another song for thee..."
 "I do hope I remember it..."
 
 lore
-"I fear that thou dost already know this one..." ~"Wouldst thou like to hear it again?"
+"I fear that thou dost already know this one..." "Wouldst thou like to hear it again?"
 "Thou canst sing along if thou wishest..."
 "Perhaps I could find another song for thee..."
 "I think I am in the right key..."
 
 strange beings
-"I have done this one for thee before..." ~"Wouldst thou like to hear it again?"
+"I have done this one for thee before..." "Wouldst thou like to hear it again?"
 "Very well..."
 "Perhaps I could find another song for thee..."
 "Thou wilt like the tempo on this one..."
 
 strange places
-"Thou knowest this one..." ~"Wouldst thou like to hear it again?"
+"Thou knowest this one..." "Wouldst thou like to hear it again?"
 "I am cheered in that thou dost like it..."
 "Perhaps I could find another song for thee..."
 "Listen carefully..."
 
 ### D Ensorcio
 
-"Do not interfere with me, Avatar!" ~"I am the MageLord now...
-"Thou dost know that Filbercio is lower than swine..." ~"He doth deserve to be tortured for all the ill that he hath done."
+"Do not interfere with me, Avatar!" "I am the MageLord now...
+"Thou dost know that Filbercio is lower than swine..." "He doth deserve to be tortured for all the ill that he hath done."
 "Help me, Please! I beseech thee..." "I cannot survive much more of this..." "Uunnggghhh!"
-"Do not meddle in that which thou dost not understand, hero!" ~"I am the MageLord, and this man is evil."
-"He hath destroyed the lives of many." ~"He doth deserve to be tortured for all the ill that he hath done."
+"Do not meddle in that which thou dost not understand, hero!" "I am the MageLord, and this man is evil."
+"He hath destroyed the lives of many." "He doth deserve to be tortured for all the ill that he hath done."
 "Help me, Please! I beseech thee... It is he who is evil, not I." "I cannot survive much more of this torture..."
 Ha, ha, ha, ha, ha!
 
@@ -11569,13 +11569,13 @@ certificate
 ### NPC 554
 
 MY LIFE AND MY BELIEFS by Svenjaja
-I do not have much time left. I hope it will be enough time to write everything down, before THEY come to take me. And THEY will come...~
-I came here to this Temple full of love and inspiration. All I wanted was to read the writings of artistic truth. The wise men would talk to me and I wanted to listen to them. But then it happened...~
-I did everything right, I followed the rules, but I still got confused. After fasting for two days in the meditation room and staring at the red and black floor, I was still waiting for a sign. A sign which would show me the right path to follow.~
-And finally, I could rejoice. I found my calling and I was taken to the Pool of Dedication. But then the soldiers came and destroyed everything. They killed the Great Hierophant of Chaos in the garden. Somehow the people could save the Sceptre of Enlightenment. They were able to hide it beneath the lectern...~
+I do not have much time left. I hope it will be enough time to write everything down, before THEY come to take me. And THEY will come...
+I came here to this Temple full of love and inspiration. All I wanted was to read the writings of artistic truth. The wise men would talk to me and I wanted to listen to them. But then it happened...
+I did everything right, I followed the rules, but I still got confused. After fasting for two days in the meditation room and staring at the red and black floor, I was still waiting for a sign. A sign which would show me the right path to follow.
+And finally, I could rejoice. I found my calling and I was taken to the Pool of Dedication. But then the soldiers came and destroyed everything. They killed the Great Hierophant of Chaos in the garden. Somehow the people could save the Sceptre of Enlightenment. They were able to hide it beneath the lectern...
 I hope for the safety of my brother Sethys, for he doth have the key to the Altar of Tolerance. The Great Hierophant had entrusted him with the key, moments before the soldiers arrived...
 I cannot hope for mine own safety, for I am sitting here now, awaiting my death. The Order fanatics will come soon and with them my death is arriving...
-~True follower of Order do not despair! The Hierophant hath led us to a new world via passage through the Wall of Lights! Though thou wert not here to make the passage, fear not. Some day thou too wilt join us. If thou wishest to enter into the Temple of the Hierophant thou must merely place the symbols of Order upon the pedestal indicated by the plaque. ~Once the three artifacts have been placed one at a time, the door will swing wide. If thou art a true disciple thou wilt have read the scrolls that contain the words of wisdom that thou needest to decipher the plaque's meaning. The sacred Library of the Hierophant shall remain secure from those who art not of Order. For if thou art not true, thou wilt never enter into the Hierophant's temple.
+True follower of Order do not despair! The Hierophant hath led us to a new world via passage through the Wall of Lights! Though thou wert not here to make the passage, fear not. Some day thou too wilt join us. If thou wishest to enter into the Temple of the Hierophant thou must merely place the symbols of Order upon the pedestal indicated by the plaque. Once the three artifacts have been placed one at a time, the door will swing wide. If thou art a true disciple thou wilt have read the scrolls that contain the words of wisdom that thou needest to decipher the plaque's meaning. The sacred Library of the Hierophant shall remain secure from those who art not of Order. For if thou art not true, thou wilt never enter into the Hierophant's temple.
 Behold! Thou art worthy to cross to the Temple of Balance!
 Within my pages lie the bridges to the great chasms. When thou dost reach the great pillars, stand between them and read my words once more.
 
@@ -11676,27 +11676,27 @@ I think bitterly of his treachery.
 The ship is burnt. We are doomed.
 The howling is getting closer...
 HAZARD'S LEDGER
-PELTS~Sales by customer~Expressed in monetari
+PELTS Sales by customer Expressed in monetari
 ...Summer Glendor, 3 pelts - 90 Miri, 1 pelt - 50 Tranch, 6 pelts - 180 Falco, 3 pelts - 90 Autumn Cellia of Monitor, 4 pelts - 88 Voldin of Fawn, 2 pelts - 90 Early Winter Tornaldo of Moonshade, 3 pelts - 1035 Yelinda of Fawn, 4 pelts - 138 Jorvin of Fawn, 1 pelt - 34 Hard freeze Marsten of Monitor, 4 pelts - 88 Brendann of Monitor, 2 pelts - 69 Fedabiblio of Moonshade, 1 pelt - 34 Late Winter Cellia of Monitor, 2 pelts - 63 Torrissio of Moonshade, 4 pelts - 140 Early Spring Cellia of Monitor, 1 pelt - 35 Late Spring Karl of Monitor, 1 pelt - 25 Garth of Fawn, 2 pelts - 79 Marnok, 1 pelt - 35
 BRIGGIO'S BOOK OF ASTONISHING THINGS
 A compiled volume of items of interest both magical and mundane by Briggio of Moonshade
 In this volume, compiled for easy reference, are some of the many fascinating constructions I have found during my researches. These items range from interesting uses for mundane items to fascinating miscarriages of magic.
-Wands: A trio of terrible weaponry.~
+Wands: A trio of terrible weaponry.
 The three identified varieties of magical wand all seem to have been made for the express purpose of changing the combat-weak spellcaster into a battle-ready automaton. And, for those with the ability to keep them from losing their potency (no small feat of magic, mind thee, but simple for anyone capable of crafting the wand in the first place), they are perhaps the most formidable weapons of their size.
-Fire Wand: This wand releases a bolt of flaming death. According to all known texts on the subject, the carnage was called "amazing."~
-Lightning Wand: The effect of a bolt of lightning as it bursts forth from the wand is as devastating as its counterpart, the fire wand. However, according to one of its proponents, "the corpses look and smell much less offensive."~
+Fire Wand: This wand releases a bolt of flaming death. According to all known texts on the subject, the carnage was called "amazing."
+Lightning Wand: The effect of a bolt of lightning as it bursts forth from the wand is as devastating as its counterpart, the fire wand. However, according to one of its proponents, "the corpses look and smell much less offensive."
 Magician's Wand: While only slightly more lethal than the typical bow, this wand is rendered quite effective due to two interesting facets: Its damage is of a most magical nature and more than powerful against monsters with a predilection for challenging mages, and, it NEVER ceases to function. If thou art interested in power and duration, this is the wand for thee.
-FireDoom Staff: Lethality itself.~
+FireDoom Staff: Lethality itself.
 This staff, which hurls exploding fireballs that actually seek out a target, is perhaps the most lethal of all magical weapons created in the era of human-gargoyle cooperation. But, as with most of the more powerful magic weapons, its limited life means it may fail thee at the worst of times.
-Glass Swords : A historical legacy of death.~
+Glass Swords : A historical legacy of death.
 These single-use swords will almost always kill any creature in a single blow, but they are seldom useful for a second opponent.
-Other Miscellaneous Magical Weaponry.~
+Other Miscellaneous Magical Weaponry.
 As a general case, any person with a modicum of magical talent can identify magical weapons, armour and other apparatus by their pulsating glow. Often, however, the color indicates even more about the item than merely the existence of the enchantment. For example, a green field often denotes a poisoning weapon.
-Burst Arrows: An arrow of myriad targets.~
+Burst Arrows: An arrow of myriad targets.
 The arrow functions as a normal arrow, but upon impact, explodes into a thousand flying shards of death.
-Venom Dagger : The assassin's tool.~
+Venom Dagger : The assassin's tool.
 This shimmering green dagger is actually the enchanted tooth of a poisonous sea serpent, joined to the hilt of a normal dagger. Its envenomed blade injects a slow poison into its victim, but it frequently breaks. It is the perfect assassination weapon (see Alagner's History, Assassination of Baron Johann IV (page 54)).
-Stone Harpy: Unnatural beast.~
+Stone Harpy: Unnatural beast.
 The stone harpy is the creation of the twisted mind of the magus. It is reputed to be magically triggered by the close approach of any creature.
 DRINKING SONGS DUPRE TAUGHT ME Volume One
 MAIDS IN TRADES
@@ -11771,8 +11771,8 @@ Thereupon, I set out to modify the Power Generator. Thus began the experiments. 
 After several manipulations I was successful in increasing their lives up to nine times. Thus no one would be able to truly defeat them until their ninth life.
 The source of all extra life resides in the Power Generator.
 Dear reader, make of mine experiments what thou wilt.
-~MINE EXPERIMENTS by Teldrono
-~This book belongs to Teldrono~The Mage
+MINE EXPERIMENTS by Teldrono
+This book belongs to Teldrono The Mage
 For thee, bright reader, I have been deep in the heart of darkness
 in search of the Way. The Way to reverse or even negate the effects
 of Bloodspawn hath been my quest. Stoneheart is also on my mind, thou
@@ -11809,14 +11809,14 @@ This powerful knowledge painfully extracted from the heart of darkness must outl
 
 ### NPC 571
 
-~OBSERVATIONS OF PAIN by MageLord Filbercio
+OBSERVATIONS OF PAIN by MageLord Filbercio
 I. Introduction
 We have always thought of "pain" as the unpleasant reaction of a being's nervous system to certain environmental stimuli. But through my recent studies, I believe that I have come to understand pain as a state of mind, rather than a simple physical reaction.
 It is very easy to inflict physical pain on someone. A casual look about my laboratory will prove that. Iron maidens, thumbscrews, and racks are all useful for this purpose, but what should be done for the person who can literally accept and even ignore physical pain? In this case, a test of one's mental faculties shall be necessary. Research thy subject carefully, and discover what tears into his soul. Understand his psyche, and use what thou dost discover to help augment the physical torture.
 We will look now at a few examples. Suppose thou dost want to cause a harpsichordist pain. Thumbscrews are the obvious choice, but why not add to his experience by playing the blissful tune "Sea Shanty"? This should produce some very good results. Similarly, if the subject is a writer, strapping him to "the rack" and reading from the dismal "Sir Trout's Plot Guide" will have him writhing.
 Throughout these pages, thou wilt find even more insidious ways to produce pain. Read them well, and thou wilt never be disappointed with the results.
-~POETRY FOR THE ROMANTIC LUTE by Sir D. Dey
-"Soliloquy" ~
+POETRY FOR THE ROMANTIC LUTE by Sir D. Dey
+"Soliloquy"
 I gave my love a chicken
 that had no bone
 I gave my love a cherry
@@ -11864,11 +11864,11 @@ What a beautiful sunrise!
 I can almost taste the salt breeze from the sea.
 How invigorating!
 A SHORT TREATISE ON COMBAT TACTICS & HABILIMENTS OF WAR
-~Introduction~
-~Trusty and well-beloved adventurer, I greet thee well and thank thee for reading this short treatise. Herein, combat tactics will be described for thy benefit in setting forth, dearest adventurer.
+Introduction
+Trusty and well-beloved adventurer, I greet thee well and thank thee for reading this short treatise. Herein, combat tactics will be described for thy benefit in setting forth, dearest adventurer.
 Thou wilt learn how to read a book and how to fight intelligently in our worlds.
 Thy safety is important for the worlds are vast enough for thee to roam freely about. Restless warrior, I know thou hast oft crisscrossed the land and oft the swamps, so think how easy a prey an injured man would be for the creatures who inhabit these realms.
-~ The basic rule of safety in combat and in unknown territories is not to think of thyself as over-mighty. Thou mayest be witty and subtle in thy speech, but thou must be even more alert and aware of thy combat environment. Adapt to thine opponent, to the weather and to the terrain.
+The basic rule of safety in combat and in unknown territories is not to think of thyself as over-mighty. Thou mayest be witty and subtle in thy speech, but thou must be even more alert and aware of thy combat environment. Adapt to thine opponent, to the weather and to the terrain.
 Know thyself, know thine opponent. Thou shalt know thy limits. Thou shalt identify as quickly as possible what kind of creature thou art faced with so that thou canst use the most appropriate strategy.
 For example, know that herbivores will flee quite oft.
 On the other hand, carnivorous creatures attack the weakest opponent.
@@ -11908,11 +11908,11 @@ When attacking foes, a good strategy is easily available to thee: thou canst alw
 Thy band members armed with heavy weapons should be swift to attack the strongest opponent. Other members should follow thy guidance and attack the weakest enemies.
 When reading a book, look for useful information and memorize it or jot it down, for thou mayest have need of it later. Read quickly, but read all pages. I cannot emphasize enough the importance of reading all of the pages of a book.
 Conclusion
-~ Dearest adventurer, I beseech thee to thoroughly consider the aforesaid cautions and advice.
+Dearest adventurer, I beseech thee to thoroughly consider the aforesaid cautions and advice.
 The reason that I wrote such a treatise is to sharpen thy fighting skills, but thou canst tell that is not a goal in itself.
 My goal in using my quill is truly to convince thee with all mine heart and all mine expertise to hasten home safely once thy quest hath been completed and thy thirst for adventuring quenched.
 THE SLEEPING SOLDIER Registry
-~ ~Gwenno~ ~Alinda of Monitor~ ~Batlin the Sage~ ~Draygan Peter of Monitor
+Gwenno Alinda of Monitor Batlin the Sage Draygan Peter of Monitor
 A TREATISE ON TORTURE by Evad, Royal Servant to the King of the White Dragon
 I have been given the privilege of chronicling the King's romp through madness. As a reward, I will be slain quickly. His Majesty began with a commoner named Patric, stretching him on the rack. By his own hands, His Majesty turned the man to a babbling wretch over the course of twelve hours.
 ...After boiling the flesh from a family of farmers, His Majesty became inspired. He restrained a noble, a guest at the great banquet, upon the torture table and applied tourniquets to each of his limbs. One by one the limbs became useless strands of dead flesh. He showed mercy on the victim by killing him only five hours later by opening numerous small wounds on his person and letting him bleed to death.
@@ -11937,78 +11937,78 @@ Lost in the history books of the other two cities, however, is the tale of what 
 The greatest honor gone, the Fawnese and Monitorians descended the gangplank together. The Moonshadians scattered themselves like the four winds before they could be reprimanded, and the Fawnese ran to explore the beauty of the island. At that moment, emerging from the hills and woodlands, trolls began an assault on the intrepid band. Were it not for Kosric and Pedigar and their Monitorian soldiers, the expedition would have failed then and there, for the Fawnese and Moonshadians were caught unawares. However, the two launched themselves at the foes, Kosric wielding his hammer, "Thunderbolt," and Pedigar with his greatsword, and brought doom upon the foul trolls.
 When the battle was over, a score of courageous Monitorians lay dead beside the bodies of twice that number of trolls. Let it not be forgotten, brave Monitorian, that it was thine ancestors who led the way for all civilized life on this island.
 RECIPE BOOK By Petra
-Apple Way~ ~ 2 apples, peeled and sliced~ 1 cup sugar~ 2 tablespoons of corn starch~ 2 tablespoons of butter~ 1 teaspoon cinnamon~ 1 double pie crust
+Apple Way 2 apples, peeled and sliced 1 cup sugar 2 tablespoons of corn starch 2 tablespoons of butter 1 teaspoon cinnamon 1 double pie crust
 Place the apples, sugar, cornstarch, and cinnamon into a large bowl and combine them. Put the mixture into the bottom pie crust with the butter. Put on top pie crust and cut slits for steam to escape. Bake in 350 degree oven for about 45 minutes.
 RECIPE BOOK By Petra
-Sweet Muffins~ ~ 3/4 cup milk~ 1/2 cup sugar~ 2 teaspoons salt~ 1/2 cup butter~ 1/2 cup warm water~ 5 ounces of yeast~ 1 egg~ 4 cups unsifted flour~
+Sweet Muffins 3/4 cup milk 1/2 cup sugar 2 teaspoons salt 1/2 cup butter 1/2 cup warm water 5 ounces of yeast 1 egg 4 cups unsifted flour
 Scald milk, stir in sugar, salt, and butter. Cool to lukewarm. Measure warm water into a large warm bowl. Add yeast and stir until dissolved. Stir in lukewarm milk mixture, egg, and half of the flour, and beat until smooth. Stir in remaining flour to make a stiff batter. Cover the bowl tightly with waxed paper. Refrigerate the dough at least two hours.
 Divide dough into two halves and roll each piece into a 9 by 14 inch rectangle. Brush lightly with melted butter.
-Filling:~ Sprinkle the rectangle with a mixture of 3/4 cup sugar, 1 teaspoon cinnamon, and 1/3 cup raisins and pecans. Roll the rectangles so that they are 9 inches long (like a jelly roll). Make sure the edges are firmly sealed.
+Filling: Sprinkle the rectangle with a mixture of 3/4 cup sugar, 1 teaspoon cinnamon, and 1/3 cup raisins and pecans. Roll the rectangles so that they are 9 inches long (like a jelly roll). Make sure the edges are firmly sealed.
 Cut each roll into nine equal pieces and place them in a greased pan (leave enough room for the pieces to expand). Cover the pan and let the dough rise in a warm place until the rolls have doubled in size. Bake at a moderate temperature (350 F degrees) for about 30 minutes.
-Frosting:~ Frost with a mixture of confectioner's sugar (1 1/2 cup) and 5 teaspoons of milk.
+Frosting: Frost with a mixture of confectioner's sugar (1 1/2 cup) and 5 teaspoons of milk.
 FIGHTING IS AN ART By Johnson
-~ Lesson One: ~ In fighting, thou must never lose, no matter what thou must do. Anyone fighting thee is an enemy. An enemy must be destroyed. ~ During battle thou wilt be confronted by thine enemy. Thou must defeat him, or thou wilt bring disgrace upon thyself, thy clan, and thy trainer. ~ Battles are always on the horizon. Thou must train hard, and work thyself hard. Thou must think battle, eat battle, sleep battle if thou dost expect to be victorious. Those warriors who do not think they can do this should contemplate another line of work.
-~ Knowing thy weapon is the greatest value. Be it sword, mace, or bow, thou must train with it until mastery if thou dost want to be a true warrior. If thou hast not the time or the mind to train in this fashion then thou shouldst perhaps train with the shovel and the carrying of animal wastes from the fields instead. It is better for thee to serve thy clan as best as thou canst, though it be a less than knight-worthy post, than for thee to run in battle and endanger thy comrades.
+Lesson One: In fighting, thou must never lose, no matter what thou must do. Anyone fighting thee is an enemy. An enemy must be destroyed. During battle thou wilt be confronted by thine enemy. Thou must defeat him, or thou wilt bring disgrace upon thyself, thy clan, and thy trainer. Battles are always on the horizon. Thou must train hard, and work thyself hard. Thou must think battle, eat battle, sleep battle if thou dost expect to be victorious. Those warriors who do not think they can do this should contemplate another line of work.
+Knowing thy weapon is the greatest value. Be it sword, mace, or bow, thou must train with it until mastery if thou dost want to be a true warrior. If thou hast not the time or the mind to train in this fashion then thou shouldst perhaps train with the shovel and the carrying of animal wastes from the fields instead. It is better for thee to serve thy clan as best as thou canst, though it be a less than knight-worthy post, than for thee to run in battle and endanger thy comrades.
 Anyone caught running away from a battle should be put to the sword immediately, lest others feel that they may let their womanish fears prevail. The true knight is not he who fights battles, but he who relishes in the spilling of blood. He who is enthralled with the smell of a bowel split wide, or the sight of anothers' blood staining his sword and armour, should be praised above all. This is what a true knight seeks. He is a true master in the arts of fighting.
 Lord British's Tyrannical Adventure by Anon
-~Lord British was a monarch who was haughty and vain ~And especially proud of his despotic reign. ~But conceit of this sort isn't proper at all ~And soon the old tyrant was doomed for a fall. ~One day as he viewed his subjects from on high, ~A voluptuous young wench caught his tired old eye.
-~Bending over to see, that oversexed goat ~Let his gold crown slip and fall into the moat. ~With a cry of sheer terror he jumped like a fool, ~he rushed to his ditch (it reeked like a cesspool).
-~He leaped in kersplash! and sank like a stone. ~(Everyone hoped for a new heir to the throne.) ~But alas he came up and staggered from the sewer, ~his robes smelled of offal, his breath like manure.
-~"Why did I do that? What possessed me today? ~I'm as daft as old Iolo, and now I smell like Dupre." ~"And if anyone sees me, oh what a disgrace, ~I had better leave if I want to save face!"
-~But a crowd had assembled and stared, amazed, ~the sight confused them, the stench left them dazed. ~Then with a shriek a young boy began to laugh, ~giggling and pointing at the king's fecal bath.
-~Becoming enraged, the monarch suddenly turned wild, ~He looked like he wanted to strangle the child! ~His hand turned to fist, he struck lightning fast, ~but the old poop missed, and fell on his ass.
-~Not holding back, the crowd soon roared, ~The laughter was deafening. It grew till it soared. ~But the king found no humor and called for his men. ~The arrival of the guard quickly silenced the din.
-~"For all of you who found humor in my sorrow and misfortune ~Will soon find the rack! And pain! And contortion! ~Then I will cackle as you stew and boil, ~in a pot full of lard and bubbling oil.
-~And for those who survive this (they'd liefer be dead), ~I'll pluck out their eyes, and chop off their head! ~Finally in the wind their bodies will swing, ~Then you fools will be sorry for laughing at this king!"
-~Then all were led away at the point of a sword, ~While old Lord Brit took a dip in a ford. ~Then he laughed at the cries that screamed through the night, ~He chuckled at their anguish, he cackled at their plight.
-~In Britannia today no one openly tells this tale, ~lest they find themselves thrown in tyrant's darkest jail. ~But here in our new homeland this song can be sung, ~the tale of how British acquired his faint smell of dung.
+Lord British was a monarch who was haughty and vain And especially proud of his despotic reign. But conceit of this sort isn't proper at all And soon the old tyrant was doomed for a fall. One day as he viewed his subjects from on high, A voluptuous young wench caught his tired old eye.
+Bending over to see, that oversexed goat Let his gold crown slip and fall into the moat. With a cry of sheer terror he jumped like a fool, he rushed to his ditch (it reeked like a cesspool).
+He leaped in kersplash! and sank like a stone. (Everyone hoped for a new heir to the throne.) But alas he came up and staggered from the sewer, his robes smelled of offal, his breath like manure.
+"Why did I do that? What possessed me today? I'm as daft as old Iolo, and now I smell like Dupre." "And if anyone sees me, oh what a disgrace, I had better leave if I want to save face!"
+But a crowd had assembled and stared, amazed, the sight confused them, the stench left them dazed. Then with a shriek a young boy began to laugh, giggling and pointing at the king's fecal bath.
+Becoming enraged, the monarch suddenly turned wild, He looked like he wanted to strangle the child! His hand turned to fist, he struck lightning fast, but the old poop missed, and fell on his ass.
+Not holding back, the crowd soon roared, The laughter was deafening. It grew till it soared. But the king found no humor and called for his men. The arrival of the guard quickly silenced the din.
+"For all of you who found humor in my sorrow and misfortune Will soon find the rack! And pain! And contortion! Then I will cackle as you stew and boil, in a pot full of lard and bubbling oil.
+And for those who survive this (they'd liefer be dead), I'll pluck out their eyes, and chop off their head! Finally in the wind their bodies will swing, Then you fools will be sorry for laughing at this king!"
+Then all were led away at the point of a sword, While old Lord Brit took a dip in a ford. Then he laughed at the cries that screamed through the night, He chuckled at their anguish, he cackled at their plight.
+In Britannia today no one openly tells this tale, lest they find themselves thrown in tyrant's darkest jail. But here in our new homeland this song can be sung, the tale of how British acquired his faint smell of dung.
 The Crying Lute By Gannt
-~The lute in mine hands as I softly strum, ~cries for it knows the hollow man I have become, ~of my tragedy, of my sorrow, of my lonely despair. ~Only my lute listens, alone, only it cares. ~ ~Though I am a knight, ~and mine emotions I hide, ~I still feel the soul-eating darkness inside. ~I am a man of armour and a man of the sword, ~but the blackness I feel I cannot ward.
-~The green swine came, silent coward attacks, ~with bow and arrow, with sword and axe. ~They came for our blood, for our flesh to eat, ~We hacked them to death, our blades flaying their meat. ~ ~Though I have loved her, she still left this life, ~her pale white skin pierced by a goblin's bloody knife. ~But I am left here, an empty shell of a man. ~I cannot speak, the sorrow is more than I can stand. ~ ~Others drink themselves blind, but I cannot partake ~The others celebrate, but smiles I can't fake. ~I will sit here by the fire and softly strum, ~only my lute knows the hollow man I have finally become.
+The lute in mine hands as I softly strum, cries for it knows the hollow man I have become, of my tragedy, of my sorrow, of my lonely despair. Only my lute listens, alone, only it cares. Though I am a knight, and mine emotions I hide, I still feel the soul-eating darkness inside. I am a man of armour and a man of the sword, but the blackness I feel I cannot ward.
+The green swine came, silent coward attacks, with bow and arrow, with sword and axe. They came for our blood, for our flesh to eat, We hacked them to death, our blades flaying their meat. Though I have loved her, she still left this life, her pale white skin pierced by a goblin's bloody knife. But I am left here, an empty shell of a man. I cannot speak, the sorrow is more than I can stand. Others drink themselves blind, but I cannot partake The others celebrate, but smiles I can't fake. I will sit here by the fire and softly strum, only my lute knows the hollow man I have finally become.
 The House of the Unicorn By Gannt
-~Come! Enter into the rich house of the Unicorn. ~Open your ears and minds, ~Absorb the magic of the steed's fair horn! ~We are not now, ~nor never have we been ~Children of the Unicorn. ~But if we give in to ourselves, ~and listen to music of the elves ~one day soon we will be with the Unicorn.
-~On the day of thy birth ~came forth a new ray of sun to our earth ~Providing warmth and green riches ~to drive away the sorcery of witches. ~And we all take part in the gifts of the harvest moon, ~and give ourselves to the lute and the tune ~and drink the wealth of the early morning dew ~and savor the pleasure held by the precious chosen few.
-~Oh, to belong to the chosen of the Unicorn, ~The wealth of spirit, no fear of the forlorn. ~We can dance in the meadows by the whispering wonders, ~and ride forth on lightning and command the thunder. ~Oh, great steed, thou magical beast, ~in thine honor we break bread and feast. ~We raise our cups high in twilight's last never ~We are in the House of the Unicorn where we will dwell forever.
+Come! Enter into the rich house of the Unicorn. Open your ears and minds, Absorb the magic of the steed's fair horn! We are not now, nor never have we been Children of the Unicorn. But if we give in to ourselves, and listen to music of the elves one day soon we will be with the Unicorn.
+On the day of thy birth came forth a new ray of sun to our earth Providing warmth and green riches to drive away the sorcery of witches. And we all take part in the gifts of the harvest moon, and give ourselves to the lute and the tune and drink the wealth of the early morning dew and savor the pleasure held by the precious chosen few.
+Oh, to belong to the chosen of the Unicorn, The wealth of spirit, no fear of the forlorn. We can dance in the meadows by the whispering wonders, and ride forth on lightning and command the thunder. Oh, great steed, thou magical beast, in thine honor we break bread and feast. We raise our cups high in twilight's last never We are in the House of the Unicorn where we will dwell forever.
 No Such Thing as Fairies By Gannt
-~In our childhood years we learn that fairies glow, ~and this is good as everyone knows. ~But we partake the juice of the dark berries ~though we know there are no such thing as fairies... ~ ~We cry, though we rarely let it show, ~our tears fall like melting mountain snow. ~But still the fairies float like smoke rings though the night. ~stealing us blind with their mythical magical sight.
-~And with the fortune to seize priceless treasures, ~and the subsequent Moonshadian pleasures ~and as we grow older and bolder and drawn, ~the fairies visit us less till, alas, they are gone. ~ ~But for our offspring the fairies will still glow, ~and this is good as every child knows. ~But we keep partaking in the juice of the dark berries ~for we know that there are no such things as fairies...
+In our childhood years we learn that fairies glow, and this is good as everyone knows. But we partake the juice of the dark berries though we know there are no such thing as fairies... We cry, though we rarely let it show, our tears fall like melting mountain snow. But still the fairies float like smoke rings though the night. stealing us blind with their mythical magical sight.
+And with the fortune to seize priceless treasures, and the subsequent Moonshadian pleasures and as we grow older and bolder and drawn, the fairies visit us less till, alas, they are gone. But for our offspring the fairies will still glow, and this is good as every child knows. But we keep partaking in the juice of the dark berries for we know that there are no such things as fairies...
 DEVRA'S RECIPES
-Chicken and Rice~ ~ 2 cups rice~ 1 1/2 cups coarsely chopped green pepper~ 3/4 cup thinly sliced onions~ 3 tablespoons salad oil~ 1/4 cup cornstarch~ 2 cups chicken stock~ 3 tablespoons soy sauce~ 2 cups slivered cooked chicken~ 3 ripe tomatoes, cut in thin wedges~ ~ Cook green pepper and onions in oil till tender. Blend cornstarch and a little chicken stock. Add remaining stock and soy sauce. Gently stir chicken and stock into vegetables. Cook and stir until sauce is clear and thickened. Add tomatoes and cook just until heated. Serve over rice. Serves six.
-Broccoli Casserole~ ~ 1/2 stick butter~ 1 cup of rice, cooked~ 1 cup chopped onions~ 1 bunch broccoli, chopped~ 6 ounces of cream of mushroom soup~ 4 ounces of melted cheese~ ~ Melt butter in skillet; add chopped onion and saute until clear. Add the chopped broccoli. Stir thoroughly. Add the cream of mushroom soup. Stir and simmer a few minutes. Add 1 cup cooked rice; stir and simmer. If too thick, add a small amount of water and cook 25 to 30 minutes at 350 degrees.
-Apple Nut Squares~ ~ 3 eggs~ 1 3/4 cups sugar~ 1 cup cooking oil~ 2 teaspoons vanilla~ 2 cups flour~ 1 teaspoon salt~ 1 teaspoon baking soda~ 1 1/2 teaspoons cinnamon~ 2 cups peeled, diced apples~ 1/2 cup chopped pecans~ ~ Heat the oven to 325 degrees. Lightly grease a 9 by 13 inch pan. In large mixing bowl, combine first 8 ingredients; beat rapidly for 3 minutes (about 150 strokes). Stir in apples and pecans. Pour into prepared pan. Bake 50 to 60 minutes until toothpick inserted in center comes out clean. Serve with whipped topping, ice cream, or as is, dusted with powdered sugar. Serves 12 to 15.
-Teatime Tassies~ ~ 3 ounces cream cheese~ 1/2 cup butter~ 1 cup sifted flour~ 3/4 cup brown sugar~ 1 tablespoon soft butter~ 1 teaspoon vanilla~ 1 egg~ dash of salt~ 2/3 cup broken almonds, or other nuts~ ~ Blend cream cheese and butter. Stir in flour. Chill 1 hour. Shape in 2 dozen 1" balls. Form dough on bottom and sides of cups or muffin tins. Beat remaining ingredients together except nuts. Divide half of the nuts among the cups. Add egg mixture to top with remaining nuts. Bake at 325 degrees for 25 minutes.
-Saucy Franks~ ~ 1 lb. franks~ 2 tablespoons butter~ 10 3/4 oz. tomato soup~ 1/4 cup brown sugar~ 1/4 cup water~ 3 tablespoons vinegar~ 1 tablespoon worcestershire sauce~ 1/2 lemon, thinly sliced~ 1/2 onion, thinly sliced~ 1/4 cup chopped green pepper~ ~ ~ Score franks in corkscrew fashion. In skillet, brown franks lightly in butter. Add remaining ingredients except green pepper. Simmer covered 10 minutes. Add green pepper and cook 5 minutes longer.
-Peanut Butter Fudge~ ~ 2 cups sugar~ dash of salt~ 2/3 cup milk~ 1 tablespoon light syrup~ 2 tablespoons butter~ 1 cup peanut butter~ 1 teaspoon vanilla~ ~ ~ Mix first 4 ingredients and cook until soft ball stage. Add remaining ingredients and blend. Pour quickly into greased pan and cut into squares.
-Noodles~ ~ ~ 1 egg, beaten~ 1 teaspoon soft butter~ 1/2 teaspoon salt~ 2 tablespoons milk~ 1 teaspoon cider vinegar~ 1 cup flour~ ~ ~ Combine egg, butter, salt, milk, and vinegar. Add enough flour to make a stiff dough. Roll out very thin on floured surface. Let dough stand about 2 hours, until dried. Cut into strips. Drop noodles in salted water or broth. Cook for 10 minutes. Makes 3 cups of uncooked noodles.
+Chicken and Rice 2 cups rice 1 1/2 cups coarsely chopped green pepper 3/4 cup thinly sliced onions 3 tablespoons salad oil 1/4 cup cornstarch 2 cups chicken stock 3 tablespoons soy sauce 2 cups slivered cooked chicken 3 ripe tomatoes, cut in thin wedges Cook green pepper and onions in oil till tender. Blend cornstarch and a little chicken stock. Add remaining stock and soy sauce. Gently stir chicken and stock into vegetables. Cook and stir until sauce is clear and thickened. Add tomatoes and cook just until heated. Serve over rice. Serves six.
+Broccoli Casserole 1/2 stick butter 1 cup of rice, cooked 1 cup chopped onions 1 bunch broccoli, chopped 6 ounces of cream of mushroom soup 4 ounces of melted cheese Melt butter in skillet; add chopped onion and saute until clear. Add the chopped broccoli. Stir thoroughly. Add the cream of mushroom soup. Stir and simmer a few minutes. Add 1 cup cooked rice; stir and simmer. If too thick, add a small amount of water and cook 25 to 30 minutes at 350 degrees.
+Apple Nut Squares 3 eggs 1 3/4 cups sugar 1 cup cooking oil 2 teaspoons vanilla 2 cups flour 1 teaspoon salt 1 teaspoon baking soda 1 1/2 teaspoons cinnamon 2 cups peeled, diced apples 1/2 cup chopped pecans Heat the oven to 325 degrees. Lightly grease a 9 by 13 inch pan. In large mixing bowl, combine first 8 ingredients; beat rapidly for 3 minutes (about 150 strokes). Stir in apples and pecans. Pour into prepared pan. Bake 50 to 60 minutes until toothpick inserted in center comes out clean. Serve with whipped topping, ice cream, or as is, dusted with powdered sugar. Serves 12 to 15.
+Teatime Tassies 3 ounces cream cheese 1/2 cup butter 1 cup sifted flour 3/4 cup brown sugar 1 tablespoon soft butter 1 teaspoon vanilla 1 egg dash of salt 2/3 cup broken almonds, or other nuts Blend cream cheese and butter. Stir in flour. Chill 1 hour. Shape in 2 dozen 1" balls. Form dough on bottom and sides of cups or muffin tins. Beat remaining ingredients together except nuts. Divide half of the nuts among the cups. Add egg mixture to top with remaining nuts. Bake at 325 degrees for 25 minutes.
+Saucy Franks 1 lb. franks 2 tablespoons butter 10 3/4 oz. tomato soup 1/4 cup brown sugar 1/4 cup water 3 tablespoons vinegar 1 tablespoon worcestershire sauce 1/2 lemon, thinly sliced 1/2 onion, thinly sliced 1/4 cup chopped green pepper Score franks in corkscrew fashion. In skillet, brown franks lightly in butter. Add remaining ingredients except green pepper. Simmer covered 10 minutes. Add green pepper and cook 5 minutes longer.
+Peanut Butter Fudge 2 cups sugar dash of salt 2/3 cup milk 1 tablespoon light syrup 2 tablespoons butter 1 cup peanut butter 1 teaspoon vanilla Mix first 4 ingredients and cook until soft ball stage. Add remaining ingredients and blend. Pour quickly into greased pan and cut into squares.
+Noodles 1 egg, beaten 1 teaspoon soft butter 1/2 teaspoon salt 2 tablespoons milk 1 teaspoon cider vinegar 1 cup flour Combine egg, butter, salt, milk, and vinegar. Add enough flour to make a stiff dough. Roll out very thin on floured surface. Let dough stand about 2 hours, until dried. Cut into strips. Drop noodles in salted water or broth. Cook for 10 minutes. Makes 3 cups of uncooked noodles.
 TROUT SURPRISE By Jendon
-Pan Fried Whole Trout~ ~ Trout, 2 to 3 lbs. cleaned~ 2 tsp. salt~ 1/2 tsp. ground pepper~ 1/2 cup yellow cornmeal~ 1/2 cup flour~ 3 tbsp. butter~ 8 tbsp. vegetable oil~ 1 lemon, cut into wedges~
+Pan Fried Whole Trout Trout, 2 to 3 lbs. cleaned 2 tsp. salt 1/2 tsp. ground pepper 1/2 cup yellow cornmeal 1/2 cup flour 3 tbsp. butter 8 tbsp. vegetable oil 1 lemon, cut into wedges
 Wash trout under cold water; pat dry with a towel. Sprinkle with salt and pepper. Mix cornmeal and flour. In heavy skillet, melt butter in oil over moderate heat. When the foam begins to subside, roll trout in cornmeal/flour mixture, shake off excess and put in skillet. Fry 4-5 minutes on each side, until golden brown and flaky. Serve with lemon wedges.
 GUIDE TO KNIGHTHOOD By Graeme of Monitor
 Courage is in thine heart; if thine heart is not in danger of being pierced by a blade, then thou canst not fight with courage.
-Courageous men choose as weapons the sword, hammer, mace, and axe. Be wary of those who wield these weapons well, for they are fierce foes.~
+Courageous men choose as weapons the sword, hammer, mace, and axe. Be wary of those who wield these weapons well, for they are fierce foes.
 Be also wary of those who weave spells, for they have no courage, and the cowardly weave webs of deceit, lies, and trickery.
-Courage manifests itself on a battlefield, and the side whose courage is greatest, regardless of numbers, shall emerge victorious.~
+Courage manifests itself on a battlefield, and the side whose courage is greatest, regardless of numbers, shall emerge victorious.
 A courageous man knows that one can leave the battlefield only two ways: By eliminating all of the enemies or in death.
-A man whose life thou hast saved, or who hath saved thine, can be trusted the rest of thy life.~
-A knight must never work toward personal goals in lieu of the goals of his Lord.~
+A man whose life thou hast saved, or who hath saved thine, can be trusted the rest of thy life.
+A knight must never work toward personal goals in lieu of the goals of his Lord.
 Courage is not only taking sword up against his foe; it is the courage to admit to and remedy his own shortcomings, and if it happens that the knight is wrong, he must have the courage to admit as much.
-A knight must know, beyond the martial skills of the weapon of his fancy, the art of tactics, as it may some day come to him that the lives of his fellow knights may be decided by his tactical decisions.~
-Any knight who betrays another will never be allowed to take up arms again. A knight who perpetrates such a wrongdoing is no knight; he is like unto the goblins he once warred against.~
-Courage is separate from stupidity; there comes a time to run and regroup in some battles, but only those which are unwinnable.~
+A knight must know, beyond the martial skills of the weapon of his fancy, the art of tactics, as it may some day come to him that the lives of his fellow knights may be decided by his tactical decisions.
+Any knight who betrays another will never be allowed to take up arms again. A knight who perpetrates such a wrongdoing is no knight; he is like unto the goblins he once warred against.
+Courage is separate from stupidity; there comes a time to run and regroup in some battles, but only those which are unwinnable.
 WARRIORS OF FORTUNE QUARTERLY The Adventurer's Guidebook
-~ For you men who are stern of heart and gifted in the ways of weapons of steel, fortunes more mightier than you can dream of lie in your near future. All you must do is read the secrets held within these pages and you will be on the way to riches. Enter into mysteries that have baffled men through the ages, with rewards greater than those of today's kingdoms. Come, adventure and gold are on your horizon.
-~This issue offers the stern-hearted adventurer a chance to be the first to a miser's treasure! With more gold than ten ships can carry! Read on, and learn the history and the location of one of the world's richest lost lairs. Couldst thou be the first to find it? ~ Many hundreds of years ago there was a miser named Triphako who had accumulated a massive fortune by swindling the local natives and by hiring pirates to attack his competitor's ships and cargo.
-~ One night after he had a vivid dream about losing his vast wealth, Triphako consulted a great wizard. The sage forewarned that the miser was about to lose all of his wealth in the near future and that nothing that he could do would prevent this. Thinking that he could avoid the prophecy, the miser took all of his gold to a cave in the northern icy reaches for safe storage. He hired the wizard to create a series of tunnels in the rear of the cave that no one could find their way through without a magical map. ~ When all was finished, the wizard conjured an Ice Dragon to guard the mouth of the cave that led to the riches. On the voyage back to the palace, the miser, fearing that the wizard would allow his secret to be known, killed the wizard by pushing him into the sea.
-~ Unfortunately for him, upon the wizard's death, the magical map disappeared in a puff of blue smoke. Fearing that the prophecy had come true, the miser returned to the cave and tried to find the route to his riches. True to the wizard's warning, the miser never did reach his riches. Most say that he lies somewhere within the frozen caverns, for he never returned.
-~ To this day no one hath survived the tunnels and reached the lair of the Ice Dragon. Some have attempted to face the Ice Dragons at the mouth of their cave, but all have either fled, or become permanent fixtures in the ice surrounding the cavern's mouth. ~ If thou beest brave, and sure of thy skills in battle, thou mayest find the secret way into the lair of Triphako and to his riches untold.
+For you men who are stern of heart and gifted in the ways of weapons of steel, fortunes more mightier than you can dream of lie in your near future. All you must do is read the secrets held within these pages and you will be on the way to riches. Enter into mysteries that have baffled men through the ages, with rewards greater than those of today's kingdoms. Come, adventure and gold are on your horizon.
+This issue offers the stern-hearted adventurer a chance to be the first to a miser's treasure! With more gold than ten ships can carry! Read on, and learn the history and the location of one of the world's richest lost lairs. Couldst thou be the first to find it? Many hundreds of years ago there was a miser named Triphako who had accumulated a massive fortune by swindling the local natives and by hiring pirates to attack his competitor's ships and cargo.
+One night after he had a vivid dream about losing his vast wealth, Triphako consulted a great wizard. The sage forewarned that the miser was about to lose all of his wealth in the near future and that nothing that he could do would prevent this. Thinking that he could avoid the prophecy, the miser took all of his gold to a cave in the northern icy reaches for safe storage. He hired the wizard to create a series of tunnels in the rear of the cave that no one could find their way through without a magical map. When all was finished, the wizard conjured an Ice Dragon to guard the mouth of the cave that led to the riches. On the voyage back to the palace, the miser, fearing that the wizard would allow his secret to be known, killed the wizard by pushing him into the sea.
+Unfortunately for him, upon the wizard's death, the magical map disappeared in a puff of blue smoke. Fearing that the prophecy had come true, the miser returned to the cave and tried to find the route to his riches. True to the wizard's warning, the miser never did reach his riches. Most say that he lies somewhere within the frozen caverns, for he never returned.
+To this day no one hath survived the tunnels and reached the lair of the Ice Dragon. Some have attempted to face the Ice Dragons at the mouth of their cave, but all have either fled, or become permanent fixtures in the ice surrounding the cavern's mouth. If thou beest brave, and sure of thy skills in battle, thou mayest find the secret way into the lair of Triphako and to his riches untold.
 THE RITES OF CREMATION by Tolbert
-~ Let this book serve as a guide to those who follow me in the honorable profession of cremator to the finest warriors in all the lands known to mankind, the fine fighters of Monitor!
-Most of this will become known during thine apprenticeship, but these written words will serve to bolster that which thy predecessor will be teaching thee.~
+Let this book serve as a guide to those who follow me in the honorable profession of cremator to the finest warriors in all the lands known to mankind, the fine fighters of Monitor!
+Most of this will become known during thine apprenticeship, but these written words will serve to bolster that which thy predecessor will be teaching thee.
 The most important thing thou canst learn of thy profession is this: being a cremator is no less honorable or worthy a duty than taking up sword and shield and doing battle with goblins, trolls, and all the other uncivilized fiends that populate our land. I put to any doubters this question: where would a warrior be if he knew that, should he die valiantly in battle, his body would not be brought back to receive a proper cremation? That his body, primed and trained for war in life, should feed the carrion cowards who would rather flee than fight, or perhaps a meal for the wives of those foul beings who struck him down? He would be in the rear of the force, hoping that he returns home; worried more for his life than guiding his blade through the hearts of his enemies.
-I have shown thee the worth of thy profession; now I will reveal to thee the import of burning one's body, as opposed to the primitive practice of burial. Thou hast known from the day thy first words were spoken that there is mystical power in the ashes of the dead. 'Tis true, and thou dost know this from thy Test of Knighthood. Ashes are the soul of a man; his spirit is locked within the remains of his lifeless body, and burning it releases the spirit from its imprisonment. If this is not done, the spirit will go insane and rise up as a monster -- lifeless, yet hateful and vengeful and animated. The spirit is in torment. This is no way for a courageous knight to spend eternity. For such a reason, the cremator is a respected and honored member of our stout city.~
+I have shown thee the worth of thy profession; now I will reveal to thee the import of burning one's body, as opposed to the primitive practice of burial. Thou hast known from the day thy first words were spoken that there is mystical power in the ashes of the dead. 'Tis true, and thou dost know this from thy Test of Knighthood. Ashes are the soul of a man; his spirit is locked within the remains of his lifeless body, and burning it releases the spirit from its imprisonment. If this is not done, the spirit will go insane and rise up as a monster -- lifeless, yet hateful and vengeful and animated. The spirit is in torment. This is no way for a courageous knight to spend eternity. For such a reason, the cremator is a respected and honored member of our stout city.
 The question arises that, after the body is cremated (the method is described in detail in a later chapter), where must the ashes be stored? Fortune and wisdom on the part of our forefathers have placed us in a land whereby an opening in the great mountains to the west can serve as catacombs; a tomb for the courageous dead. It seems that these were once daemon lands, as evidenced by the ruins in the northwest, but more definitively by the catacombs. Therein, coffins and dusty tapestries hold their unburned dead. No doubt the place is naught but ruins because the maddened corpses did rise up and wreak their vengeance on the fools...
-TEMPLES OF CHAOS~ Translated by Miggim
-~Xenka's prophecies mention the ancient Ophidian temples of Chaos as somehow being important to the Hero From Another World. Though I have not been able to decipher the true meaning of Xenka's visions regarding these temples, I feel that the Hero From Another World shall surely need some information regarding their location. I have translated a brief description of the Chaos temples from Ophidian script into Runic.
+TEMPLES OF CHAOS Translated by Miggim
+Xenka's prophecies mention the ancient Ophidian temples of Chaos as somehow being important to the Hero From Another World. Though I have not been able to decipher the true meaning of Xenka's visions regarding these temples, I feel that the Hero From Another World shall surely need some information regarding their location. I have translated a brief description of the Chaos temples from Ophidian script into Runic.
 The Temple of Emotion was carved from the living rock of Skullcrusher. To find the Temple of Emotion thou shouldst look for a small lake. The temple's entrance is a small distance south of this lake. The Temple of Enthusiasm lies along the coast, north of the great Spinebreaker mountains. The Temple of Tolerance was built near the coast at the northern end of the snowy valley between the Spinebreaker and Skullcrusher mountains.
 Great Practical Jokes
 Chapter One: Exploding Books
@@ -12214,7 +12214,7 @@ Rest easy.
 
 ### NPC 998
 
-"Here ye be, [...]..." ~"I never thought we'd make it, but Moonshade lies over yon."
+"Here ye be, [...]..." "I never thought we'd make it, but Moonshade lies over yon."
 "I'll not even attempt to make the Arabella seaworthy until these blasted storms are over!"
 "If ye be wantin' Captain Hawk, I'll be at the bottom of a mug at the Blue Boar Inn."
 
@@ -12675,7 +12675,7 @@ no questions
 "Wouldst thou care for more?"
 "What wouldst thou like to quench thy thirst, [...]?"
 "Our cellars are full, if thou dost change thy mind!"
-"Ah, that will be [...] gold coins. We have very little left." ~"Dost thou accept?"
+"Ah, that will be [...] gold coins. We have very little left." "Dost thou accept?"
 "At [...], wilt thou try some?"
 "[...] is the price. Dost thou find that acceptable?"
 "How many [...] wouldst thou like?"
@@ -12699,14 +12699,14 @@ no questions
 "Dost thou agree on a price of [...], [...]?"
 "I thought we had an agreement!"
 "I have no time for this!"
-"Dost thou take me for a fool?" ~"I do not have all day to stand and argue!"
-"[...] is my final offer." ~"Dost thou accept?"
+"Dost thou take me for a fool?" "I do not have all day to stand and argue!"
+"[...] is my final offer." "Dost thou accept?"
 "Very well. [...] is my final offer."
 "'Tis a good offer. How doth [...] sound?"
 "Thou art a shrewd bargainer, [...]. Have we agreed on [...] gold coins?"
 "My price is [...]. Dost thou accept?"
 "These are perilous times and supplies are low. Wilt thou accept [...]?"
-"I do not know..." ~"Wouldst thou consider [...]?"
+"I do not know..." "Wouldst thou consider [...]?"
 "I am not certain... What sayest thou to [...]?"
 "[...] is as low as I can go. What sayest thou?"
 "Surely thou canst see that I can accept no less than [...]."
@@ -12777,7 +12777,7 @@ bye
 "Perhaps another time, [...]..."
 "Thou must offer at least [...] [...] to exchange for [...]!"
 "My fee will leave thee with nothing!"
-"Let me think..."~"I will take thy [...] [...] and in exchange give thee [...] Monetari, subtracting my charge of [...] Monetari, for a final sum of [...] Monetari given to thee."
+"Let me think..." "I will take thy [...] [...] and in exchange give thee [...] Monetari, subtracting my charge of [...] Monetari, for a final sum of [...] Monetari given to thee."
 "'Tis done, [...]!"
 "Perhaps another time, [...]..."
 "Thou dost not have any [...] to exchange for [...]!"
@@ -12795,7 +12795,7 @@ bye
 "Perhaps another time, [...]..."
 "Thou must offer at least [...] [...] to exchange for [...]!"
 "My fee will leave thee with nothing!"
-"Let me think..."~"I will take thy [...] [...] and in exchange give thee [...] Guilders, subtracting my charge of [...] [...], for a final sum of [...] [...] given to thee."
+"Let me think..." "I will take thy [...] [...] and in exchange give thee [...] Guilders, subtracting my charge of [...] [...], for a final sum of [...] [...] given to thee."
 "'Tis done, [...]!"
 "Perhaps another time, [...]..."
 "Thou dost not have any [...] to exchange for [...]!"
@@ -12813,7 +12813,7 @@ bye
 "Perhaps another time, [...]..."
 "Thou must offer at least [...] [...] to exchange for [...]!"
 "My fee will leave thee with nothing!"
-"Let me think..."~"I will take thy [...] [...] and in exchange give thee [...] Filari, subtracting my charge of [...] Filari, for a final sum of [...] Filari given to thee."
+"Let me think..." "I will take thy [...] [...] and in exchange give thee [...] Filari, subtracting my charge of [...] Filari, for a final sum of [...] Filari given to thee."
 "'Tis done, [...]!"
 "Perhaps another time, [...]..."
 "Thou dost not have any [...] to exchange for [...]!"
@@ -12831,7 +12831,7 @@ bye
 "Perhaps another time, [...]..."
 "Thou must offer at least [...] [...] to exchange for [...]!"
 "My fee will leave thee with nothing!"
-"Let me think..."~"I will take thy [...] [...] and in exchange give thee [...] Gold Coins, subtracting my charge of [...] [...], for a final sum of [...] [...] given to thee."
+"Let me think..." "I will take thy [...] [...] and in exchange give thee [...] Gold Coins, subtracting my charge of [...] [...], for a final sum of [...] [...] given to thee."
 "'Tis done, [...]!"
 "Perhaps another time, [...]..."
 "Thou dost not have any [...] to exchange for [...]!"
@@ -13004,9 +13004,9 @@ bye
 "'Tis lower than I expected... but I shall agree to this price."
 "Thou art very good at bargaining. I will accept this price."
 "I see." "Very well, I will agree to this price even though 'tis lower than I did expect."
-"Hmm..." ~"I suppose one must accept such a price -- though it could have been higher."
-"'Tis not such an indecent offer." ~"I accept."
-"I will accept this price." ~"I can always use the extra funds for research."
+"Hmm..." "I suppose one must accept such a price -- though it could have been higher."
+"'Tis not such an indecent offer." "I accept."
+"I will accept this price." "I can always use the extra funds for research."
 "Very well." "I accept thine offer!"
 "It hath been a pleasure!" "I will accept thine offer."
 "Yes..." "'Tis a very good price."
@@ -13074,7 +13074,7 @@ bye
 "[...]"
 "How many [...] wouldst thou like?"
 "I am certain that thou wilt enjoy thy purchase, [...]."
-"Ah, er..." ~"I believe that thine hands are full, [...]!"
+"Ah, er..." "I believe that thine hands are full, [...]!"
 "Ah... it doth appear that thy purse is empty, [...]."
 "'Twould appear thou dost not have enough money for that..."
 "Dost thou desire another purchase?"
@@ -13199,7 +13199,7 @@ bye
 "Perhaps another time then..."
 "Thou must offer at least [...] [...] to exchange for [...]!"
 "My fee will leave thee with nothing!"
-"Very well..." ~"I will take thy [...] [...] and give thee [...] Monetari, subtracting my charge of [...] Monetari, for a final sum of [...] Monetari given to thee."
+"Very well..." "I will take thy [...] [...] and give thee [...] Monetari, subtracting my charge of [...] Monetari, for a final sum of [...] Monetari given to thee."
 "'Tis done!"
 "Perhaps another time then..."
 "Thou dost not have any [...] to exchange for [...]!"
@@ -13217,7 +13217,7 @@ bye
 "Perhaps another time then..."
 "Thou must offer at least [...] [...] to exchange for [...]!"
 "My fee will leave thee with nothing!"
-"Very well..." ~"I will take thy [...] [...] and give thee [...] Guilders, subtracting my charge of [...] [...], for a final sum of [...] [...] given to thee."
+"Very well..." "I will take thy [...] [...] and give thee [...] Guilders, subtracting my charge of [...] [...], for a final sum of [...] [...] given to thee."
 "'Tis done!"
 "Perhaps another time then..."
 "Thou dost not have any [...] to exchange for [...]!"
@@ -13235,7 +13235,7 @@ bye
 "Perhaps another time then..."
 "Thou must offer at least [...] [...] to exchange for [...]!"
 "My fee will leave thee with nothing!"
-"Very well..." ~"I will take thy [...] [...] and give thee [...] Filari, subtracting my charge of [...] Filari, for a final sum of [...] Filari given to thee."
+"Very well..." "I will take thy [...] [...] and give thee [...] Filari, subtracting my charge of [...] Filari, for a final sum of [...] Filari given to thee."
 "'Tis done!"
 "Perhaps another time then..."
 "Thou dost not have any [...] to exchange for [...]!"
@@ -13253,7 +13253,7 @@ bye
 "Perhaps another time then..."
 "Thou must offer at least [...] [...] to exchange for [...]!"
 "My fee will leave thee with nothing!"
-"Very well..." ~"I will take thy [...] [...] and give thee [...] Gold Coins, subtracting my charge of [...] [...], for a final sum of [...] [...] given to thee."
+"Very well..." "I will take thy [...] [...] and give thee [...] Gold Coins, subtracting my charge of [...] [...], for a final sum of [...] [...] given to thee."
 "'Tis done!"
 "Perhaps another time then..."
 "Thou dost not have any [...] to exchange for [...]!"
@@ -13724,7 +13724,7 @@ I have no supplies coming, with these storms. [...] filari, no less."
 "[...]"
 "[...] monetari is a small price to pay for one of my torches."
 "[...]"
-"Thou wilt sleep most comfortably on one of my bedrolls." ~"I swear!" "I will sell thee one for [...] monetari."
+"Thou wilt sleep most comfortably on one of my bedrolls." "I swear!" "I will sell thee one for [...] monetari."
 "[...]"
 "I can sell thee a fine pick for [...] monetari that will not break even upon the hardest stone!"
 "[...]"
@@ -13944,9 +13944,9 @@ I have no supplies coming, with these storms. [...] filari, no less."
 "'Tis lower than I expected... but I shall agree to this price."
 "Thou art very good at bargaining. I will accept this price."
 "I see." "Very well, I will agree to this price even though 'tis lower than I did wish."
-"Hmm..." ~"I suppose one must accept such a price -- though it could have been higher."
-"'Tis not such an indecent offer." ~"I accept."
-"I will accept this price." ~"I can always use the extra funds for research."
+"Hmm..." "I suppose one must accept such a price -- though it could have been higher."
+"'Tis not such an indecent offer." "I accept."
+"I will accept this price." "I can always use the extra funds for research."
 "Very well." "I accept thine offer!"
 "It hath been a pleasure!" "I will accept thine offer."
 "Yes..." "'Tis a very good price."
@@ -14426,7 +14426,7 @@ I have no supplies coming, with these storms. [...] filari, no less."
 "How many great helms wouldst thou care to sell?"
 "Perhaps another time, [...]..."
 "[...]"
-"Very well..." ~"I can offer thee [...] monetari for thy [...] great helms."
+"Very well..." "I can offer thee [...] monetari for thy [...] great helms."
 "[...]"
 "[...]"
 "Very well, I will buy thy great helm for [...] monetari."
@@ -14490,7 +14490,7 @@ I have no supplies coming, with these storms. [...] filari, no less."
 "Your companion [...] is badly poisoned. I shall remove it. There. 'Tis done."
 "Ah, thou dost wish to sell me gems? But, of course I will buy all that thou dost have! Master Ducio has a constant need for gems in his most important works! I will buy gems from thee for 100 guilders each."
 "How many gems wouldst thou like to sell?"
-"Very well...~Here, take thy [...] guilders, and I wilt take thy [...] [...] in exchange."
+"Very well... Here, take thy [...] guilders, and I wilt take thy [...] [...] in exchange."
 "Perhaps another time, then..."
 "Thou dost not have any gems to sell!"
 "Oh, we sell all manner of things. Cloaks, swords..."
@@ -14660,7 +14660,7 @@ I have no supplies coming, with these storms. [...] filari, no less."
 "Couldst thou please decide!?"
 "Thou must offer at least [...] [...] to exchange for [...]!"
 "My fee will leave thee with nothing!"
-"Hmmm..."~"Very well, I will take thy [...] [...] and in exchange give thee [...] Monetari, subtracting my fee of [...] Monetari, for a final sum of [...] Monetari given to thee."
+"Hmmm..." "Very well, I will take thy [...] [...] and in exchange give thee [...] Monetari, subtracting my fee of [...] Monetari, for a final sum of [...] Monetari given to thee."
 "The transaction is done!"
 "Couldst thou please make up thy mind!?"
 "Thou dost not have any [...] to exchange for [...]!"
@@ -14675,7 +14675,7 @@ I have no supplies coming, with these storms. [...] filari, no less."
 "Couldst thou please make a decision!?"
 "Thou must offer at least [...] [...] to exchange for [...]!"
 "My fee will leave thee with nothing!"
-"Hmmm..."~"Very well, I will take thy [...] [...] and in exchange give thee [...] Guilders, subtracting my fee of [...] [...], for a final sum of [...] [...] given to thee."
+"Hmmm..." "Very well, I will take thy [...] [...] and in exchange give thee [...] Guilders, subtracting my fee of [...] [...], for a final sum of [...] [...] given to thee."
 "The transaction is done!"
 "Couldst thou please make up thy mind!?"
 "Thou dost not have any [...] to exchange for [...]!"
@@ -14690,7 +14690,7 @@ I have no supplies coming, with these storms. [...] filari, no less."
 "Couldst thou please make up thy mind!?"
 "Thou must offer at least [...] [...] to exchange for [...]!"
 "My fee will leave thee with nothing!"
-"Hmmm..."~"Very well, I will take thy [...] [...] and in exchange give thee [...] Filari, subtracting my fee of [...] Filari, for a final sum of [...] Filari given to thee."
+"Hmmm..." "Very well, I will take thy [...] [...] and in exchange give thee [...] Filari, subtracting my fee of [...] Filari, for a final sum of [...] Filari given to thee."
 "The transaction is done!"
 "Couldst thou please make up thy mind!?"
 "Thou dost not have any [...] to exchange for [...]!"
@@ -14706,7 +14706,7 @@ I have no supplies coming, with these storms. [...] filari, no less."
 "Couldst thou please decide!?"
 "Thou must offer at least [...] [...] to exchange for [...]!"
 "My fee will leave thee with nothing!"
-"Hmmm..."~"Very well, I will take thy [...] [...] and in exchange give thee [...] Gold Coins, subtracting my fee of [...] [...], for a final sum of [...] [...] given to thee."
+"Hmmm..." "Very well, I will take thy [...] [...] and in exchange give thee [...] Gold Coins, subtracting my fee of [...] [...], for a final sum of [...] [...] given to thee."
 "The transaction is done!"
 "Couldst thou please make up thy mind!?"
 "Thou dost not have any [...] to exchange for [...]!"

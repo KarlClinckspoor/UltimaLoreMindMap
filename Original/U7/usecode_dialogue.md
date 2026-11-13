@@ -1059,7 +1059,7 @@ knocked
 "It was just about sunrise. I was looking out to the sea. All of a sudden, I felt a blow on the back of mine head." He winces in pain.
 
 pain
-Gilberto still seems a little wobbly, but his gesture indicates that he does not desire your aid.~"My skull is still ringing, but I shall be all right momentarily."
+Gilberto still seems a little wobbly, but his gesture indicates that he does not desire your aid. "My skull is still ringing, but I shall be all right momentarily."
 
 blow
 "The next thing I knew, I was on the ground. Johnson, the guard for the next watch, was shaking me. I had been out about ten minutes. I knew that because the sun had just peeked over the horizon. And 'The Crown Jewel' had gone and sailed!"
@@ -1368,43 +1368,43 @@ You see a salty old sailor who reeks of tobacco.
 "Yes, matey?" Gargan asks, coughing.
 
 name
-"My name is Gargan."~He sniffs loudly.
+"My name is Gargan." He sniffs loudly.
 
 job
 "I am the Trinsic shipwright. If thou wouldst like to know about a ship or a sextant, just say so."
 Gargan coughs.
 
 ship
-"Thou dost want to buy a ship?" the old man asks, smiling. (Apparently not too many folks buy ships these days.)~"My ships are sturdy and well built. They may not be built by Owen, but they are fine vessels! But thou must first purchase a deed."
+"Thou dost want to buy a ship?" the old man asks, smiling. (Apparently not too many folks buy ships these days.) "My ships are sturdy and well built. They may not be built by Owen, but they are fine vessels! But thou must first purchase a deed."
 Gargan wipes his runny nose on his sleeve.
 
 sextant
 "Well, ye'll have to come to the shop when it is is open."
-"I sell sextants for 80 gold. Want one?"~Gargan clears his throat.
+"I sell sextants for 80 gold. Want one?" Gargan clears his throat.
 "Here ye are!"
-"Thine arms are too full to carry the sextant!"~Gargan sneezes.
-"Thou dost not have enough gold, sailor." ~Gargan sneezes.
-"Suit thyself."~Gargan sneezes.
+"Thine arms are too full to carry the sextant!" Gargan sneezes.
+"Thou dost not have enough gold, sailor." Gargan sneezes.
+"Suit thyself." Gargan sneezes.
 
 Owen
-"Thou hast not heard of Owen? Finest shipwright in the land. He lives in Minoc."~Gargan coughs.
+"Thou hast not heard of Owen? Finest shipwright in the land. He lives in Minoc." Gargan coughs.
 
 deed
 "Well, ye'll have to come to the shop when it is open."
 "I already sold thee the deed to 'The Scaly Eel'! It was the only ship I had!"
 Gargan coughs loudly.
 "The deed I can sell thee is for the ship 'The Scaly Eel.' It goes for 600 gold. Interested?"
-"All right, then!" the sailor replies. He hands you the deed and takes your gold.~Gargan sneezes.
-"Thou'rt already carrying enough to sink a galleon, [...]! If thou wilt leave something behind, mayhaps thou wilt be able to sail, and I will be glad, indeed, to sell thee the deed."~Gargan sneezes.
-"Sorry, matey," Gargan says. "Thou dost not have enough gold!"~Gargan sneezes.
-"Some other time, then," the sailor shrugs, disappointed.~Gargan sneezes.
+"All right, then!" the sailor replies. He hands you the deed and takes your gold. Gargan sneezes.
+"Thou'rt already carrying enough to sink a galleon, [...]! If thou wilt leave something behind, mayhaps thou wilt be able to sail, and I will be glad, indeed, to sell thee the deed." Gargan sneezes.
+"Sorry, matey," Gargan says. "Thou dost not have enough gold!" Gargan sneezes.
+"Some other time, then," the sailor shrugs, disappointed. Gargan sneezes.
 
 murder
-"I heard about that. Terrible thing to happen. Can't say I saw or heard anything, though."~Gargan coughs, clears his throat loudly, then spits.
+"I heard about that. Terrible thing to happen. Can't say I saw or heard anything, though." Gargan coughs, clears his throat loudly, then spits.
 "Ooooh, yuck!"
 
 Crown Jewel
-"Yes, that ship was docked overnight." He consults his log. "She sailed for Britain at sunrise. I do not recall seeing anyone get on or off."~Gargan snorts and coughs a couple of times.
+"Yes, that ship was docked overnight." He consults his log. "She sailed for Britain at sunrise. I do not recall seeing anyone get on or off." Gargan snorts and coughs a couple of times.
 
 Hook
 "Matey, I have always seen pirates and sailors with peglegs and hooks. If thou hast seen one, thou hast seen another." But the man suddenly frowns. "Hmm. Now that thou dost mention it, I -did- see a man with a hook late last night after sundown. I was leaving the shop and saw him outside. There was a wingless gargoyle with him. They were walking east."
@@ -1412,7 +1412,7 @@ Gargan sneezes, then coughs a couple of times.
 "I told thee! It was him!"
 
 Fellowship
-"I am too old to pay attention to them."~Gargan wipes his runny nose on his sleeve.
+"I am too old to pay attention to them." Gargan wipes his runny nose on his sleeve.
 
 bye
 "May thy day have smooth sailing," the sailor starts to say, but a coughing spasm interrupts him.
@@ -1822,7 +1822,7 @@ job
 "Why, I am famous throughout the land! Hast thou not heard of me?"
 "I told thee so!
 "-Really-!? I am surprised! But never mind...
-"I am the Director of the Royal Theatre here in Britain. I am also Playwright-in-Residence. I compose a tune now and then as well. I sometimes act, but it is not wise to act in something that one directs.~
+"I am the Director of the Royal Theatre here in Britain. I am also Playwright-in-Residence. I compose a tune now and then as well. I sometimes act, but it is not wise to act in something that one directs.
 "We are working on a play at the moment."
 "Come by the theatre during the day and watch the rehearsals for our play."
 
@@ -2554,63 +2554,63 @@ Patterson nods his head at you.
 ### Carrocio
 
 You see a flamboyant-looking gentleman. He is very cheerful and outgoing, greeting you with a smile and a wave.
-"In a wink, in a word,~"I do greet thee, Milord."
-"To greet thee, On this day,~"'Tis my pleasure, Milady."
+"In a wink, in a word, "I do greet thee, Milord."
+"To greet thee, On this day, "'Tis my pleasure, Milady."
 
 name
-"From out the dawn, when sun doth rise,~"Until next morn when moon must go,~"I answer to thy beck and cries,~"thine humble servant, Carrocio!"
+"From out the dawn, when sun doth rise, "Until next morn when moon must go, "I answer to thy beck and cries, "thine humble servant, Carrocio!"
 
 job
-"The puppet's curtain I unfurl,~"And from mine hands the story's told,~"For pleasure of a boy or girl,~"To see doth cost one coin of gold.~"To take good measure of thy power,~"Forged in fire of virtue's heart,~"To ring the bell this very hour,~"Do test thy strength 'til thy muscles smart."
+"The puppet's curtain I unfurl, "And from mine hands the story's told, "For pleasure of a boy or girl, "To see doth cost one coin of gold. "To take good measure of thy power, "Forged in fire of virtue's heart, "To ring the bell this very hour, "Do test thy strength 'til thy muscles smart."
 "And perhaps impress thine own sweetheart!" Carrocio winks at you.
-"Or dost thou wish to be a king?~"Yonder sticks a sword in stone.~"If thou canst only pull it out~ "Thou wilt be the next upon the throne!"
+"Or dost thou wish to be a king? "Yonder sticks a sword in stone. "If thou canst only pull it out "Thou wilt be the next upon the throne!"
 
 puppet show
-"My childhood's eye spied father's toil,~"A puppet's show of splendor royal.~"Time's breeze has blown, My father's gone,~"His child has grown, Regrets anon,~"Gears and wheels move the moppets now, in need of no one,~"And so I keep his carnival song playing on and on alone."
+"My childhood's eye spied father's toil, "A puppet's show of splendor royal. "Time's breeze has blown, My father's gone, "His child has grown, Regrets anon, "Gears and wheels move the moppets now, in need of no one, "And so I keep his carnival song playing on and on alone."
 
 strength test
-"I am sorry to say~"I have called it a day.~"Come to the grounds to test thy fitness~"when I am, yea verily, open for business."
-"Take the hammer in thine hands and strike a blow upon the ground,~"If thine arms be possessed of might then thou shalt hear a ringing sound.~"Once thou hast struck if thou hearest naught then thou dost know thy strength is flagging.~"But if thou dost win the strength test game thou shalt receive a stuffed dragon."
+"I am sorry to say "I have called it a day. "Come to the grounds to test thy fitness "when I am, yea verily, open for business."
+"Take the hammer in thine hands and strike a blow upon the ground, "If thine arms be possessed of might then thou shalt hear a ringing sound. "Once thou hast struck if thou hearest naught then thou dost know thy strength is flagging. "But if thou dost win the strength test game thou shalt receive a stuffed dragon."
 
 gears and wheels
-"I fear an end to my family craft, where the show is run by human heart,~"But bones do age, not so machines, and we cannot simply replace a part.~"I carry on as best I can, A machine to play my father's role,~"Control the marionettes unseen, struggling to imbue them with a soul."
+"I fear an end to my family craft, where the show is run by human heart, "But bones do age, not so machines, and we cannot simply replace a part. "I carry on as best I can, A machine to play my father's role, "Control the marionettes unseen, struggling to imbue them with a soul."
 
 regrets
-"The faces pressed before me, fleeting moments chance of glee, From the lowly mongrel beggar to the resident of throne,~"Each know their place and gave me chase to find the one for me, Woman whom my life may share, this heart that waits alone."
+"The faces pressed before me, fleeting moments chance of glee, From the lowly mongrel beggar to the resident of throne, "Each know their place and gave me chase to find the one for me, Woman whom my life may share, this heart that waits alone."
 
 mongrel beggar
-"A beggar man called Snaz will come to watch my show, ~"to steal and sell all my best jokes, mine own personal foe."
+"A beggar man called Snaz will come to watch my show, "to steal and sell all my best jokes, mine own personal foe."
 
 resident of throne
-"Thine ignorance doth make me skittish,~"surely thou hast heard of wise Lord British."
+"Thine ignorance doth make me skittish, "surely thou hast heard of wise Lord British."
 
 woman
-"The awakening of mine heart's idyll,~"Lies 'neath me for I see her still,~"No bard could e'er describe nor tell,~"the tenderness of my fair Nell."
+"The awakening of mine heart's idyll, "Lies 'neath me for I see her still, "No bard could e'er describe nor tell, "the tenderness of my fair Nell."
 
 Nell
-"'Tis said love is a fiery angel,~"Riding soft silk wings of pure redemption,~"My puppet's heart still as an anvil,~"At the wicked thrill of her attention.~"By mine angel Nell I am anointed,~"Humble cowardice felled by Passion's blade,~"As her beloved I was hence appointed,~"Perchance through destiny a marriage made."
+"'Tis said love is a fiery angel, "Riding soft silk wings of pure redemption, "My puppet's heart still as an anvil, "At the wicked thrill of her attention. "By mine angel Nell I am anointed, "Humble cowardice felled by Passion's blade, "As her beloved I was hence appointed, "Perchance through destiny a marriage made."
 
 wicked thrill
-Carrocio looks as if he is lost in a memory. After a moment he returns to reality. "I would not be a gentleman if I spoke of this more, Forgive me the candor of mine heart's open door."~He appears somewhat embarrassed and clears his throat loudly several times.
+Carrocio looks as if he is lost in a memory. After a moment he returns to reality. "I would not be a gentleman if I spoke of this more, Forgive me the candor of mine heart's open door." He appears somewhat embarrassed and clears his throat loudly several times.
 
 marriage
-"My coins are arrows rushing to make good,~"'Til the day when the jeweller sells his ring,~"For my sure heart is not but carved from wood,~"And she doth tend to the bed of a king."
+"My coins are arrows rushing to make good, "'Til the day when the jeweller sells his ring, "For my sure heart is not but carved from wood, "And she doth tend to the bed of a king."
 
 Nell with child
-Carrocio gives you a shocked look and drops to his knees before you. "I beseech thee, [...], ~"Keep still thy tongue,~"My Nell has ne'er harmed anyone,~"It would cause grievous injury to her reputation,~"Through the town's wagging lips our secret to spread,~"'Twould make a permanent end of mine occupation,~"And kill our hope of a happy life dead." He looks you in the eyes, pleadingly. "In thee I must place mine hope and trust,~"Part, parcel and whole.~"To ne'er again speak of the spoils of my lust, ~"Thou must not tell a soul!"
+Carrocio gives you a shocked look and drops to his knees before you. "I beseech thee, [...], "Keep still thy tongue, "My Nell has ne'er harmed anyone, "It would cause grievous injury to her reputation, "Through the town's wagging lips our secret to spread, "'Twould make a permanent end of mine occupation, "And kill our hope of a happy life dead." He looks you in the eyes, pleadingly. "In thee I must place mine hope and trust, "Part, parcel and whole. "To ne'er again speak of the spoils of my lust, "Thou must not tell a soul!"
 He looks at you awaiting some sort of indication. Will you keep his secret?
-"Thou dost walk with honor,~"I know thou wilt not tell,~"Of dignity's stains I do not bother,~"My concerns are none save for Nell."
-"Reconsider, I must insist of thee, Thou art too thin of hide,~"If he knew, Nell's brother would murder me,~"And I would not see Nell widowed before having the chance to become a bride."
+"Thou dost walk with honor, "I know thou wilt not tell, "Of dignity's stains I do not bother, "My concerns are none save for Nell."
+"Reconsider, I must insist of thee, Thou art too thin of hide, "If he knew, Nell's brother would murder me, "And I would not see Nell widowed before having the chance to become a bride."
 
 Charles is angry
-"I am grateful for thine honesty about thy lack of care,~"But why hast thou placed thyself in the center of our affair?~"For Nell's sake I could not bring myself to cause harm to her brother,~"I shall convince him of mine intentions,~"I love Nell and no other.~"Leave me now for I must use this time to properly prepare."
+"I am grateful for thine honesty about thy lack of care, "But why hast thou placed thyself in the center of our affair? "For Nell's sake I could not bring myself to cause harm to her brother, "I shall convince him of mine intentions, "I love Nell and no other. "Leave me now for I must use this time to properly prepare."
 
 see
-"I am sorry to say~"I have called it a day.~"Come to the grounds at daybreak~"when the puppets are, yea verily, up and awake."
-"See foolish pride and love, brutality and sin, Carrocio's tiny world of moving dolls,~"Enough to make thee gasp, or cry or grin,~"All who wish to see 'tis time to hear my calls,~"For now the puppet show is about to begin!"
+"I am sorry to say "I have called it a day. "Come to the grounds at daybreak "when the puppets are, yea verily, up and awake."
+"See foolish pride and love, brutality and sin, Carrocio's tiny world of moving dolls, "Enough to make thee gasp, or cry or grin, "All who wish to see 'tis time to hear my calls, "For now the puppet show is about to begin!"
 
 bye
-"Perchance to find in mercy's ear, A voice to know as gentle friend,~"I bid thee well, but hark return, If thou wouldst see the puppet's play or test thy strength again."
+"Perchance to find in mercy's ear, A voice to know as gentle friend, "I bid thee well, but hark return, If thou wouldst see the puppet's play or test thy strength again."
 
 ### Figg
 
@@ -2824,7 +2824,7 @@ Stay thine hand!
 You explain to Amanda what you have learned. Kalideth had gone mad when he fought with Iskander and the source of what is causing the problems with magic and the mage's minds - the thing that really killed Kalideth - has been destroyed. "Thou hast robbed me of my rightful vengeance! How dare thee!"
 Eiko sighs, and her shoulders slump. "Come now, sister. With the matter of our father's untimely death now settled we can at last let it go. Now we can devote our lives to ourselves rather than remain trapped in the past. It is for the best, thou must trust me."
 Amanda shakes her head, dazed and confused. "Perhaps thou art correct, Eiko. I must think."
-Amanda turns and slams her fist into the wall, then collapses onto it with a sob. After a moment, she straightens, but does not turn to face you. "Have no fear that I will continue my vengeance against the cyclops. I am not so far gone that I would kill a creature for acting in self-defense.~"But I must have some time to myself now. Please, go. I must think."
+Amanda turns and slams her fist into the wall, then collapses onto it with a sob. After a moment, she straightens, but does not turn to face you. "Have no fear that I will continue my vengeance against the cyclops. I am not so far gone that I would kill a creature for acting in self-defense. "But I must have some time to myself now. Please, go. I must think."
 
 bye
 "Good journey to thee, [...]."
@@ -3053,14 +3053,14 @@ bye
 
 Coop is onstage with The Avatars. He sees you and says, "Uhm, there is someone special listening tonight, and this next tune is dedicated to them."
 He signals to his partners and they begin to play. He sings the following lyrics:
-"Across the country we do fly -- ~Best to heed our battle cry!
-"We fight for virtues, far and wide, ~And we cause the damsel's sigh."
+"Across the country we do fly -- Best to heed our battle cry!
+"We fight for virtues, far and wide, And we cause the damsel's sigh."
 Then Neno and Judith join in on the chorus:
-"Oh, Avatars are we ~And virtuous we doth be!
-"Beware ye ogre and ye beast ~Lest thou be served at our next feast!
-"We rescue damsels, oh so fair, ~And battle pirates on a dare!
-"No evil liche doth daunt or sway! ~Against them all we win the day!
-"We are the Av-atars! ~We are the Av-atars! ~We are the Aaaa-Vaaa-Taaars!"
+"Oh, Avatars are we And virtuous we doth be!
+"Beware ye ogre and ye beast Lest thou be served at our next feast!
+"We rescue damsels, oh so fair, And battle pirates on a dare!
+"No evil liche doth daunt or sway! Against them all we win the day!
+"We are the Av-atars! We are the Av-atars! We are the Aaaa-Vaaa-Taaars!"
 The applause is tumultuous.
 "Hmmm. They must have seen thee coming, [...]."
 "Must not stop to speak now! I am late for a performance of The Avatars! Come and hear us play at The Blue Boar!"
@@ -6027,7 +6027,7 @@ aesthetics
 buy
 "Thou wishest to buy a bouquet?"
 "Dost thou have anyone to give these flowers to?"
-You tell her about the passing away of Reyna's mother.~"Ah, yes. I had heard of Reyna's loss. That is a noble reason. Please take these flowers and give them to her."
+You tell her about the passing away of Reyna's mother. "Ah, yes. I had heard of Reyna's loss. That is a noble reason. Please take these flowers and give them to her."
 "Good. 'Tis always best to have someone to receive flowers. The flowers will cost 10 gold. Dost thou still want them?"
 "I think thou wilt find these to be exceptionally beautiful."
 "It appears thou dost not have room for my flowers. A pity."
@@ -6251,7 +6251,7 @@ weaponry
 He unsheathes his own sword and shows it to you. The sword has an elaborate serpentine pattern engraved in it. "Thou mayest recognize a weapon of the Library of Scars by its engraving. It is the sign of the snake. Striking quick, silent, deadly, as are we!"
 
 dagger
-You produce the dagger found at the scene of the murders in Minoc. The serpentine engraving matches the markings of the Library of Scars exactly. De Snel looks at it and then back at you. He cannot conceal his surprise.~"From where didst thou get that dagger?"
+You produce the dagger found at the scene of the murders in Minoc. The serpentine engraving matches the markings of the Library of Scars exactly. De Snel looks at it and then back at you. He cannot conceal his surprise. "From where didst thou get that dagger?"
 De Snel peers at you, obviously aware you are lying.
 You look De Snel in the eye and tell him that you found it at the scene of the murders in Minoc. He gives you a curious look.
 "That dagger was stolen from the Library of Scars weeks ago. I have no further knowledge of it."
@@ -7665,7 +7665,7 @@ You notice the music box he spoke of sitting nearby.
 
 ring
 You hold out the ring to Trent. At first he ignores you. Then, recognizing the ring, he takes it from you and holds it before him. Something in him snaps and his huge frame slumps forward. You let the ghost cry for a while, and when he finishes, you see a remarkable change in his appearance.
-The flames that once burned in his eyes are now gone, replaced by a deep shade of blue. He looks like a new man, or rather, ghost as it were.~ "Forgive my behavior, [...]. I know not what came over me. I remember flames, but they burned no hotter than mine own Hatred." He looks pained at the memory. "Thou hast seen her? Thou hast seen Rowena? And she still cares for me. Well, all the more reason to finish this Soul Cage. We must free her from Horance's vile sorcery."
+The flames that once burned in his eyes are now gone, replaced by a deep shade of blue. He looks like a new man, or rather, ghost as it were. "Forgive my behavior, [...]. I know not what came over me. I remember flames, but they burned no hotter than mine own Hatred." He looks pained at the memory. "Thou hast seen her? Thou hast seen Rowena? And she still cares for me. Well, all the more reason to finish this Soul Cage. We must free her from Horance's vile sorcery."
 
 bye
 If he heard you, he ignores the fact as you take your leave. You truly feel pity for this deeply wounded spirit.
@@ -7695,7 +7695,7 @@ formula
 "Thou must have Caine's assistance in creating the formula, but I can give thee the ingredients."
 
 Dark Tower
-"The Dark Tower lies on the northwestern point of Skara Brae. There is something odd about its construction, for I find it very hard to penetrate with my magical senses.~Within it," she says, "thou wilt find the Well of Souls."
+"The Dark Tower lies on the northwestern point of Skara Brae. There is something odd about its construction, for I find it very hard to penetrate with my magical senses. Within it," she says, "thou wilt find the Well of Souls."
 
 Well of Souls
 "The Well of Souls is a powerful artifact, located beneath the Dark Tower, from which the Liche draws his power. The souls of the dead are incarcerated there, doomed to the torment of Horance's all-consuming appetite." An expression of pain shows in her features.
@@ -8278,7 +8278,7 @@ He seems truly worried. "I will do job better. I promise! I beat harder and more
 
 job
 "I torture prisoners," he says, thumping his chest proudly.
-Spark's eyes light up.~"Torture? Wow! He quickly looks at you and changes expressions. "I, er, mean, that is very awful."
+Spark's eyes light up. "Torture? Wow! He quickly looks at you and changes expressions. "I, er, mean, that is very awful."
 "Want to help?"
 He points to one of the prisoners. "He not fun like the other. Torture other first."
 "What? No, that's all right, [...]. Torture me, first."
@@ -8395,7 +8395,7 @@ citizens
 
 Fellowship
 "Our Branch has been open here in Moonglow for approximately half a decade. Rankin has been here the entire time, but I started at this branch only a few months ago."
-"The Fellowship is a society of spiritual seekers who strive to reach the highest levels of human potential. We espouse neo-realism through the Triad of Inner Strength. In addition, we manage and organize many festivals and also operate a shelter for the needy.~"Rankin is the branch head here in Moonglow. He can answer thy questions."
+"The Fellowship is a society of spiritual seekers who strive to reach the highest levels of human potential. We espouse neo-realism through the Triad of Inner Strength. In addition, we manage and organize many festivals and also operate a shelter for the needy. "Rankin is the branch head here in Moonglow. He can answer thy questions."
 
 Triad
 The Triad is basically three principles that, when applied in unison, enable the individual to better reach creativity, satisfaction, and success in life."
@@ -8413,7 +8413,7 @@ Worthiness
 "This basically means that individuals should strive to be worthy of that which they want in life. It is often misquoted as `thou dost receive what thou dost deserve,' but that tends to have negative connotations."
 
 Rankin
-"He is the branch head here in Moonglow."~She glances around cautiously. "Thou art travelling through the city, correct? And eventually going to visit another city -- Britain, perhaps?" She shoots another glance, apparently checking for something. Finally, she leans forward, speaking with a whisper.~"I am unsure whether Rankin is worthy of his position. I heard him talking to the new member, Tolemac, just before Rankin persuaded him to join. He admitted to having doubts about The Fellowship. He told Tolemac that he thought, perhaps, The Fellowship encouraged its members to be nothing more than sheep, and that those really `in charge' were charlatans, in it simply for the money. What does thou think about that?" She leans back.
+"He is the branch head here in Moonglow." She glances around cautiously. "Thou art travelling through the city, correct? And eventually going to visit another city -- Britain, perhaps?" She shoots another glance, apparently checking for something. Finally, she leans forward, speaking with a whisper. "I am unsure whether Rankin is worthy of his position. I heard him talking to the new member, Tolemac, just before Rankin persuaded him to join. He admitted to having doubts about The Fellowship. He told Tolemac that he thought, perhaps, The Fellowship encouraged its members to be nothing more than sheep, and that those really `in charge' were charlatans, in it simply for the money. What does thou think about that?" She leans back.
 
 bye
 "Goodbye, [...]. Remember what I have told thee."
@@ -8596,7 +8596,7 @@ bye
 ### Elad
 
 The man looks at you through smiling eyes.
-Elad bows in your direction.~"My pleasure to see thee again."
+Elad bows in your direction. "My pleasure to see thee again."
 
 name
 "Elad is my name, [...]."
@@ -8605,7 +8605,7 @@ job
 "I am the healer of the residents of this community."
 
 community
-"Moonglow is mine home. I have lived in this town for mine entire life. But I am weary of my life here. 'Tis time, I think, to move on. If only I did not have such strong ties here."~He sighs sadly.
+"Moonglow is mine home. I have lived in this town for mine entire life. But I am weary of my life here. 'Tis time, I think, to move on. If only I did not have such strong ties here." He sighs sadly.
 "There is a traveller visiting from Yew. He has seen many exciting things in Britannia. I enjoy listening to his many tales of adventure."
 
 traveller
@@ -8624,7 +8624,7 @@ residents
 "There are many people in Moonglow. My father once told me that the town was much smaller during his time. In fact, he said that Moonglow used to be separate from the Lycaeum! "But, I digress. Thou didst ask about the people. I know most of the residents here. Dost thou want to know about the Lycaeum, the observatory, The Fellowship, the farmers, the trainer, or the tavern?"
 
 Lycaeum
-"The Lycaeum is run by a kind man named Nelson. His advisor is Zelda. Do not break any rules in her presence or thou wilt receive a sharp reprimand!~"Jillian also studies there. She can teach thee many things. And do not worry about Mariah. She is harmless if thou wilt but leave her be."
+"The Lycaeum is run by a kind man named Nelson. His advisor is Zelda. Do not break any rules in her presence or thou wilt receive a sharp reprimand! "Jillian also studies there. She can teach thee many things. And do not worry about Mariah. She is harmless if thou wilt but leave her be."
 
 observatory
 "The head there is Brion. He is the twin of the head of the Lycaeum. I like him, although he and his brother are both a little eccentric."
@@ -8642,7 +8642,7 @@ trainer
 "The trainer is named Chad. I believe he specializes in swift, skillful fighting, with knives and swords and such. See him if thou wishest to improve thy skills."
 
 bye
-"Leaving so soon, [...]? Very well, may thy journeys be filled with prosperity."~He sighs. Suddenly, his face brightens.~ "Wait! Perhaps I could join thee?"~He quickly stands up, smiling. Then, just as suddenly, his smile fades.~"No. I cannot. I have far too many things to do, too many people to care for. Perhaps in the future?"~He forces a smile.~"I hope when we meet next time, [...], I will have the opportunity to join thee. Pleasant journey, my friend."
+"Leaving so soon, [...]? Very well, may thy journeys be filled with prosperity." He sighs. Suddenly, his face brightens. "Wait! Perhaps I could join thee?" He quickly stands up, smiling. Then, just as suddenly, his smile fades. "No. I cannot. I have far too many things to do, too many people to care for. Perhaps in the future?" He forces a smile. "I hope when we meet next time, [...], I will have the opportunity to join thee. Pleasant journey, my friend."
 
 ### Phearcy
 
@@ -8707,7 +8707,7 @@ farmers
 
 healer
 "Friendly fellow -- I like him. His name is Elad."
-"Sadly, his true desire is to leave Moonglow in search of adventure. But he will not leave, for he feels too much obligation for his patients." Phearcy shrugs.~"Perhaps not without reason."
+"Sadly, his true desire is to leave Moonglow in search of adventure. But he will not leave, for he feels too much obligation for his patients." Phearcy shrugs. "Perhaps not without reason."
 "But Brion is more interesting to me."
 
 Nelson
@@ -9773,7 +9773,7 @@ Terfin
 
 give up
 "To have been many favorite possessions. To be too much trouble to move so much." He sighs.
-~"To especially regret selling my Ethereal Ring."
+"To especially regret selling my Ethereal Ring."
 
 Ethereal Ring
 "Ah. To be, indeed, a lovely treasure. To have been quite useful. A shame to have been, really, to have had to sell it. To have been one of my favorites."
@@ -9952,7 +9952,7 @@ Runeb
 "To have been a sad case. To have wished to have been able to save him. To always have been uncontrollable, but to have gotten worse in the last few years. To have seemed to want to start as many fights as possible. To have found a reason for using his strength against all those weaker when to have joined The Fellowship."
 
 Inamo
-He smiles sadly, but with obvious pride.~
+He smiles sadly, but with obvious pride.
 "To have been a fine young gargoyle. The pride of us all. To wish to know who was responsible for his dishonorable end."
 "To miss him greatly. To have raised him from an egg. To have been rather vocal in his disagreements with The Fellowship. To have felt it safer for him to leave." He sighs, then looks up hopefully. "To have news of him?"
 "To be well?"
@@ -10869,7 +10869,7 @@ job
 
 Riky
 "Hast thou found my child?"
-"I cannot begin to express my gratitude, [...]. Thank thee ever so much!"~She begins sobbing for joy. "Pl-please set him back gently in the cradle."
+"I cannot begin to express my gratitude, [...]. Thank thee ever so much!" She begins sobbing for joy. "Pl-please set him back gently in the cradle."
 "Why, that's not my little Riky, [...]. Thou hast someone else's child. Oh, where could my boy have been taken?" she says, crying.
 "But, I see no child with thee. Thine humor is quite dark. Please return when thou art carrying my baby boy!"
 "Please, I beseech thee, continue thine hunt!"
@@ -12994,7 +12994,7 @@ why?
 "The flames, fool! The flames!" Again he gasps.
 
 job
-He smirks at your comment. "Thou wishest to know my job? I will tell thee my job!" he shouts.~"To burn here in eternal flames for my crime against the fair city of Skara Brae! That," he pauses for emphasis, "is my job!"~After a moment, he calms down.~"I apologize, [...]. I realize thy question was not intended to further torment me," he sighs, and turns his face away from you. "At one time, I was the alchemist here."
+He smirks at your comment. "Thou wishest to know my job? I will tell thee my job!" he shouts. "To burn here in eternal flames for my crime against the fair city of Skara Brae! That," he pauses for emphasis, "is my job!" After a moment, he calms down. "I apologize, [...]. I realize thy question was not intended to further torment me," he sighs, and turns his face away from you. "At one time, I was the alchemist here."
 
 flames
 He looks down at the ground, a remorseful expression on his face. "The flames are my punishment. Years ago, when the evil Liche first exerted his reign of death over Skara Brae, the healer, Mordra, conceived of a plan to remove the creature most foul. "She designed a concoction that would destroy the magical bonds that form the Liche. The formula was presented to our mayor, who passed it on to me. "But," he scowls, "something went wrong when I was preparing the potion. The proportions were mixed improperly, or... I don't know!" he shouts, fists clenched. "All I remember is the shop exploding, and the fire! The fire! All those people dead... because of me... because of my mistake...."
@@ -13242,7 +13242,7 @@ don't know
 "Well this is truly a tragedy! Please, [...], I would prefer to be alone now. If thou wouldst be so kind..."
 
 liqueur
-"The liqueur? Why, art thou implying that the merchant had cause to kill her? That is absurd!" He appears thoughtful.~ "Or perhaps not. Mayhaps we will look into that, what sayest thou?"
+"The liqueur? Why, art thou implying that the merchant had cause to kill her? That is absurd!" He appears thoughtful. "Or perhaps not. Mayhaps we will look into that, what sayest thou?"
 "Excellent. Let me know if thou dost find any information. Meanwhile, I will make arrangements for her funeral." He shakes his head sadly.
 "Very well, then I must conduct the search on mine own, -after- I have arranged for the funeral."
 
@@ -13714,8 +13714,8 @@ You see an angry guard. "Cease and desist immediately!. Wilt thou come quietly?"
 
 This is @not a @valid book
 THE DRAGON COMPENDIUM by Perrin
-Found almost exclusively in the dungeon Destard, dragons are an ancient race of large reptiles. They possess great intelligence, and a few also use magic, sometimes summoning other creatures to fight with -- or for -- them in battle.~
-However, in combat, they are quite formidable without any aid, for in addition to their sharp claws and the rows of razor-like teeth that fill their maws, they are capable of producing large clouds of fiery death. That, combined with their ability to become invisible makes them more than a match for any foolish enough to cross one.~
+Found almost exclusively in the dungeon Destard, dragons are an ancient race of large reptiles. They possess great intelligence, and a few also use magic, sometimes summoning other creatures to fight with -- or for -- them in battle.
+However, in combat, they are quite formidable without any aid, for in addition to their sharp claws and the rows of razor-like teeth that fill their maws, they are capable of producing large clouds of fiery death. That, combined with their ability to become invisible makes them more than a match for any foolish enough to cross one.
 Shouldst one ever be found that is willing to bargain with thee, I strongly suggest doing so, for very few can survive a battle with one of these terrible lizards, and even fewer can emerge victorious.
 THE JOURNAL OF GARRET MOORE
 Day 1: I arrived upon this forsaken isle.
@@ -13745,10 +13745,10 @@ Herein is the short book that discusses both moons of Britannia, Trammel and Fel
 CODAVAR by Nexa
 Within the pages of this novel is the parable of an usurping lord seemingly inspired by Blackthorn's tyrranical rule during Lord British's disappearance more than two hundred years ago.
 RITUAL MAGIC by Nicodemus
-The ability to combine one's power with that of another mage's is fundamental to the casting of enchantments. While standing in an outer triangle of a pentagram, up to five wizards may enhance the effects of their spells. The bloodletting from either a goat, sheep, or cat -- one per mage -- is necessary, in addition to the consumption of the secretion of a type three acid slug.~
+The ability to combine one's power with that of another mage's is fundamental to the casting of enchantments. While standing in an outer triangle of a pentagram, up to five wizards may enhance the effects of their spells. The bloodletting from either a goat, sheep, or cat -- one per mage -- is necessary, in addition to the consumption of the secretion of a type three acid slug.
 Once all the materials are gathered, each mage must stand within one of the five corners of a pentagram drawn from the dust of a dragon's thigh bone...
 PATHWAYS OF PLANAR TRAVEL by Nicodemus
-Herein are the many complex formulae necessary for travel between and through the many diverse planes of existence. Each plane is accessed by a moongate, and even our very own Lord British came to Britannia from one of these planes via a moongate.~
+Herein are the many complex formulae necessary for travel between and through the many diverse planes of existence. Each plane is accessed by a moongate, and even our very own Lord British came to Britannia from one of these planes via a moongate.
 However, this also leads to some concern. To this point, every individual who has entered Britannia from another plane has been benevolent (most notably Lord British and the Avatar). But if they have the ability to employ these gates, is there not the chance that other, evil beings might, too, be able to venture into our fair lands at their whimsy? A thought to be considered for the future.
 ENCHANTING ITEMS FOR HOUSEHOLD USE by Nicodemus
 Found upon the pages of this tome are many a recipe for the creation of "mundane" magic utensils and apparatuses, including such items as the SELF-PROPELLED BROOM, the GHOST WRITING QUILL, and the ALARM GEM.
@@ -13761,70 +13761,70 @@ THE SYMBOLOGY OF RUNES by Smidgeon the Green
 Found within is the complete dictionary of terms for understanding and translating runes. In addition, the work discusses in depth the relation between runes and magic. Based on the intense text within, it would seem that the author is either a profound dolt or a simple genius.
 THE BUNK AND STOOL
 Register
-~ ~Dosklin of Vesper Lord Shamino Erstran of Moonglow Aaron of Britain Karman of Buccaneer's Den The Avatar...
+Dosklin of Vesper Lord Shamino Erstran of Moonglow Aaron of Britain Karman of Buccaneer's Den The Avatar...
 THE MODEST DAMSEL
 Register
-~ ~Sir Dupre Lord Iolo Rasmereng of Britain Hetteth of Paws Dukat of New Magincia Newon of Britain...
+Sir Dupre Lord Iolo Rasmereng of Britain Hetteth of Paws Dukat of New Magincia Newon of Britain...
 THE CHECQUERED CORK
 Register
-~ ~Sars of Yew Lord Shamino Sir Dupre Keth of Moonglow Darek Vinder of Jhelom...
+Sars of Yew Lord Shamino Sir Dupre Keth of Moonglow Darek Vinder of Jhelom...
 THE HONORABLE HOUND
 Register
-~ ~Walter of Britain Jaffe of Yew Jaana Atans of Serpent's Hold...
+Walter of Britain Jaffe of Yew Jaana Atans of Serpent's Hold...
 THE OUT'N'INN
 Register
-~ ~Tyors of Britain Kellin of Buccaneer's Den Sir Dupre Wentok of Trinsic Uberak of Minok...
+Tyors of Britain Kellin of Buccaneer's Den Sir Dupre Wentok of Trinsic Uberak of Minok...
 THE WAYFARERER'S INN
 Register
-~ ~John-Paul of Serpent's Hold Horffe of Serpent's Hold Featherbank of Moonglow Tervis of Buccaneer's Den Lord Shamino...
+John-Paul of Serpent's Hold Horffe of Serpent's Hold Featherbank of Moonglow Tervis of Buccaneer's Den Lord Shamino...
 THE FALLEN VIRGIN
 Register
-~ ~Carson of Minoc Lord Iolo Lady Gwenno Yethrod of Britain Addom of Yew...
+Carson of Minoc Lord Iolo Lady Gwenno Yethrod of Britain Addom of Yew...
 BRITANNIAN MINING COMPANY log.
 ... Iron Ore -- 30 tons Lead -- 24 tons Iron Ore -- 27 tons B.R. -- 2 tons Lead -- 14 tons Lead -- 37 tons Iron Ore -- 26 tons B.R. -- 3 tons Iron Ore -- 31 tons...
 THE SALTY DOG
 Register
-~ ~Addom of Yew The Avatar Jalal of Britain Tim of Yew Blorn of Vesper Sir Dupre Penelope of Cove...
+Addom of Yew The Avatar Jalal of Britain Tim of Yew Blorn of Vesper Sir Dupre Penelope of Cove...
 A GUIDE TO CHILDCARE FOR THE RICH AND FAMOUS by Lady M with love for Samantha Meng Ling
-Within is the extensive guide for nannies, describing contemporary techniques and the latest in trouble shooting with children of all ages.~
+Within is the extensive guide for nannies, describing contemporary techniques and the latest in trouble shooting with children of all ages.
 A special chapter details the art of diaper changing, and adds a touch of humor by describing (for the more soldierly sorts who may be reading) the effects of hurling soiled diapers at one's enemies.
 ALAGNER'S BOOK OF MARVELOUS AND ASTONISHING THINGS
 A compiled volume of items of interest both magical and mundane by Alagner
 In this volume, compiled for easy reference, are some of the many fascinating constructions I have found during my researches. These items range from interesting uses for mundane items to fascinating miscarriages of magic. Please read and enjoy the varied realm of My Brittannia.
-Potions: An historical point of interest from the last several hundred years.~
+Potions: An historical point of interest from the last several hundred years.
 Circa 0207 there was a rather infamous case of a resourceful peeping-tom. One may ask what this has to do with potions, but the publicity generated from this trail about the use and misuse of magical potions of X-ray vision encouraged all honorable mages and alchemists to cease making the amazing potions. And, as these potions fell into disuse, the affectation of calling them white potions also slowly ceased, and a lesser known concoction (which, ironically, is appreciably more white than the original X-ray potion I was able to view (see Alagners Index of Treasures, entry 15, for more information), that of common illumination, became its replacement.
-Flying Carpets: A recurring magic.~
+Flying Carpets: A recurring magic.
 As many of you undoubtedly know the Flying Carpet was essential to the Avatar in his legendary quest to save Lord British from the Three Shadowlords. However,few people realize that this fascinating piece of lore has been rediscovered and, according to my sources, hidden just inside the dungeon Destard, (or is it Despise, I always get those mixed up (NOTE: look this up before publication)). This amazing carpet could fly over water and swamps with no adverse effects, a marvelous tool for the common adventurer and essential for the Avatar. (An interesting side note: according to an ancient tome, the carpet was actual believed a failure by its creater for its inability to rise more than a few inches off the ground)
-Wands: A trio of terrible weaponry.~
+Wands: A trio of terrible weaponry.
 The three identified varieties of magical wand all seem to have been made for the express purpose of changing the combat-weak spellcaster into a killing machine. And, for those with the ability to keep them from wearing out (no small feat of magic, mind you, but simple for anyone capable of crafting the wand in the first place), they are perhaps the most formidable weapons of their size.
-Fire Wand: This wand fires a bolt of flaming death. According to all known texts on the subject, the carnage was called "amazing."~
-Lightning Wand: The effects of a bolt of lightning as it bursts forth from the wand is as devastating, as its counterpart, the fire wand. However, according to one of its proponents, "the corpses look and smell much less offensive."~
+Fire Wand: This wand fires a bolt of flaming death. According to all known texts on the subject, the carnage was called "amazing."
+Lightning Wand: The effects of a bolt of lightning as it bursts forth from the wand is as devastating, as its counterpart, the fire wand. However, according to one of its proponents, "the corpses look and smell much less offensive."
 Magicians Wand: While only slightly more lethal than the typical bow, this wand is rendered quite effective due to two interesting facets: Its damage is of a most magical nature and more than quite powerful against monsters likely to hassle a mage, and, it NEVER runs out of charges. If thou art interested in power and duration, this is the wand for thee.
-Silver Serpent venom: mage's dream, youth's bane.~Once upon a time, the ability to gather this reagent was heralded as the beginning of a new era of magicry. It was the epitome of High Wizardry, but alas, as frequently happens, the promise paid but little. While direct doses of this reagent give a boost to strength, the permanent damage done to the body far outweighs any temporary advantage. Unfortunately, these adverse effects tend to carry over to the spells cast using this reagent.~ Before his illness, Garok Al-Mat, a mage of the high mountains, was experimenting with the vemom in conjunction with spider silk and giant bee pollen. His hope was to bind the qualities into an effective casting reagent for divination. But his work is now lost forever.
+Silver Serpent venom: mage's dream, youth's bane. Once upon a time, the ability to gather this reagent was heralded as the beginning of a new era of magicry. It was the epitome of High Wizardry, but alas, as frequently happens, the promise paid but little. While direct doses of this reagent give a boost to strength, the permanent damage done to the body far outweighs any temporary advantage. Unfortunately, these adverse effects tend to carry over to the spells cast using this reagent. Before his illness, Garok Al-Mat, a mage of the high mountains, was experimenting with the vemom in conjunction with spider silk and giant bee pollen. His hope was to bind the qualities into an effective casting reagent for divination. But his work is now lost forever.
 Hoe of Destruction: accidental glory. One of the most recent magic items created, this once ordinary hoe dates back to only a few years ago when one of the first mages (a bush mage of no real merit) to succumb to the illness that now plagues all mages, was asked to both repair a broken hoe for a local farmer and enchant a sword for a warrior. Unfortunately, his perhaps-never-to-be-repeated- enchantment has made this hoe one of the better melee weapons around today. This hoe can be distinguished by it distinctive red, glowing head. Be wary if thou dost ever face it.
 (Items below this point need more research before publication.)
-FireDoom Staff: lethality personified.~
+FireDoom Staff: lethality personified.
 This staff, which hurls exploding fireballs that actually seek out a target, is perhaps the most lethal of all magic weapons created in the era of human-gargoyle cooperation. But, as with most of the more powerful magic weapons, its limited life span means it may fail thee at the worst of times.
-Great Dagger: A great idea but shy of a wonder.~
+Great Dagger: A great idea but shy of a wonder.
 This dagger is perhaps one of the most ingeniously economical items ever produced. It appears to be naught more than an ordinary dagger, save for large, red stone for a pommel. However, when one strikes with it, it is magically transormed into a two-handed sword. It hides well, and is light on the belt, but no more dangerous that an ordinary two-handed sword (which, of course, is in no way feeble).
-Glass Swords : A historical legacy of death.~
+Glass Swords : A historical legacy of death.
 These single-use swords will almost always kill any creature in a single blow, but they are seldom useful for a second opponent.
-Other Miscellaneous Magical Weaponry.~
+Other Miscellaneous Magical Weaponry.
 As a general case, any person with a modicum of magical talent can identify magical weapons, armour and other apparatuses by their pulsating glow. Often, however, the color indicates even more about the item than just the existence of the enchantment. For example, a green field often denotes a poisoning weapon.
-Starbursts: clouds of flying death.~
+Starbursts: clouds of flying death.
 Originally designed as a small transportable weapon, this magically laminated throwing star bursts into a cloud of similar stars upon contact with its target. Although not terribly devasting, it is the tiny size that makes it such an effective defence. Its small size also makes it a valuable backup missile weapon, for many can be carried together.
-Burst Arrows: an area effect arrow.~
+Burst Arrows: an area effect arrow.
 The arrow functions as a regular arrow, but upon impact, explodes into a thousand flying shards of death.
-Magic Boomerangs: there and back again.~
+Magic Boomerangs: there and back again.
 These magical boomerangs are to the gargoyle race as the magical sword it to human warriors. Their most common weapon, boomerangs have the amazing ability to pass through walls and other solid objects and still return to the thrower. Excellent for hunting in the mountains
-Venom Dagger : the assassins tool.~
+Venom Dagger : the assassins tool.
 This shimmering green dagger is actually the enchanted tooth of a poisonous sea serpent, joined to the hilt of a regular dagger. Its envenomed blade injects the slow poison into its victim, but it frequently breaks. It is the perfect assassination weapon (see Alagners History, Assassination of Baron Johann IV (page 54)).
 Stone Harpy: The Stone harpy is the creation of the twisted mind of the magus and paranoid lord of Spectran. It is reputed to be magically triggered by the approaching close approach of any creature.
-BATHS - PROFITS ...April, 0360 - 9000~May, 0360 - 8700~June, 0360 - 8300~July, 0360 - 8000~August, 0630 - 6300~September, 0630 - 7600~ October, 0360 - 10,000...~...January, 0361 - 9600
+BATHS - PROFITS ...April, 0360 - 9000 May, 0360 - 8700 June, 0360 - 8300 July, 0360 - 8000 August, 0630 - 6300 September, 0630 - 7600 October, 0360 - 10,000... ...January, 0361 - 9600
 THE HISTORY OF STONEGATE by Shazle
-The story of Stonegate Castle is, indeed, an interesting one. At one time the keep was occupied by the Shadowlords, during Lord British's disappearance and Blackthorn's evil rule. However, once the Avatar returned our noble monarch to his throne, eliminating the Shadowlords from Britannia, a family of cyclops made the castle their home.~
-Not more than three decades from then the walls were abandoned. This lasted but for a short time, however, for a small colony of wingless gargoyles found refuge within the confines of the keep. Three years later they were driven out by Lord Vemelon of Jhelom , who chose to retain the castle for his own purposes~
-For several generations ownership was passed down the Vemelon line until one day the very mountains nearby opened up, and the swamps engulfed the castle.~
+The story of Stonegate Castle is, indeed, an interesting one. At one time the keep was occupied by the Shadowlords, during Lord British's disappearance and Blackthorn's evil rule. However, once the Avatar returned our noble monarch to his throne, eliminating the Shadowlords from Britannia, a family of cyclops made the castle their home.
+Not more than three decades from then the walls were abandoned. This lasted but for a short time, however, for a small colony of wingless gargoyles found refuge within the confines of the keep. Three years later they were driven out by Lord Vemelon of Jhelom , who chose to retain the castle for his own purposes
+For several generations ownership was passed down the Vemelon line until one day the very mountains nearby opened up, and the swamps engulfed the castle.
 Now, rumors purport that a colony of trolls have taken up residence amongst the ruins, along with an ancient wizard, but no one has ever confirmed their existence.
 THE WAY OF THE SWALLOW by Foiles
 Within the pages of this tome lies the story of a mother who loved, and was deeply loved by, her family. Though the work ends sadly with the death of the mother, her family gains comfort in the knowledge that her inner spirit has found a better place to rest.
@@ -13846,13 +13846,13 @@ ON ACTING by Laurence Olivier
 Within the pages of this tome are the theories and philosophies of acting, as well as personal anecdotes, written by a noted thespian of a distant land. Apparently this book was one of the many brought to Britannia by Lord British.
 THOU ART WHAT THEE EATS by Fordras
 Within these pages thou wilt find the comparitive analysis of many of things we, humans, place in our bodies in the name of food. I will attempt to provide for thee information on what constitutes "good" food and what constitutes "bad," and will display the information by mentioning each type from best to worst, first in terms of nutritional value and second by taste.
-A large chop of fine meat, including mutton, fowl, ham, or ribs, is by far the most nourishing. This does not include other forms of beef, however, for they are usually served in smaller portions. Pork and sausage are also lower on the proverbial "scale," for they are not quite as filling. In place of meat, I would recommend flounder, cheese, or potatoes, for they are also quite good for thee.~ In some instances, trout, fish and chips, and some breads will pass for a meal. An egg and most any other fruit and vegetable, including: an apple, a banana, a carrot, a pumpkin, a bunch of grapes, and various cakes, will suffice in a pinch. However, despite its delectible taste and extravagant price, Silverleaf meals have absolutely no value on this chart at all. The moral is, my friend, never pass up meats when thou hast the chance to dine upon them!
-Obviously, not everything that tastes good is nourishing. At the top of this list, I must put down Silverleaf. The taste is absolutely exquisite! Short of that, I recommend roast mutton with a lovely Minoxian glaze sauce. Add a potato as a side course, with the whole meal preceeded by a few raw vegetables, and thou truly hast a wonderful feast!~ For a second course, I would suggest...
+A large chop of fine meat, including mutton, fowl, ham, or ribs, is by far the most nourishing. This does not include other forms of beef, however, for they are usually served in smaller portions. Pork and sausage are also lower on the proverbial "scale," for they are not quite as filling. In place of meat, I would recommend flounder, cheese, or potatoes, for they are also quite good for thee. In some instances, trout, fish and chips, and some breads will pass for a meal. An egg and most any other fruit and vegetable, including: an apple, a banana, a carrot, a pumpkin, a bunch of grapes, and various cakes, will suffice in a pinch. However, despite its delectible taste and extravagant price, Silverleaf meals have absolutely no value on this chart at all. The moral is, my friend, never pass up meats when thou hast the chance to dine upon them!
+Obviously, not everything that tastes good is nourishing. At the top of this list, I must put down Silverleaf. The taste is absolutely exquisite! Short of that, I recommend roast mutton with a lovely Minoxian glaze sauce. Add a potato as a side course, with the whole meal preceeded by a few raw vegetables, and thou truly hast a wonderful feast! For a second course, I would suggest...
 MAN VERSUS FISH: THE ULTIMATE CONFLICT by Aquastyr
-Thou might consider fishing to be an activity designed simply to feed thy familty. Daily thou takest thy fishing pole and trod to the lake in hopes of catching thy dinner. However, say I, fishing is much more!~
-A fisherman is much like a knight, off to conquer the terrible dragon. Certainly, the terrain is familiar, just as the knight's homeland is to him, but the contest is where the real comparison lies. While a knight carries with him a great and powerful sword, and fisherman must arm himself with a sturdy pole.~
-Of course, another important weapon for the fisherman is his mind. He will need a keen sense of observation to aid him in his struggle against the slippery opponents. The first thing he must do is search for a body of water where the fish are so common that they are forced to jump above the water simply to have room for the others. A lake or pond filled with fish will provide the wise fisherman a better opportunity for an encounter.~
-And how does a fisherman catch his prey. Not by sitting idly by and waiting for them to jump into his pail! For once the creature grabs hold of the bait, the fisherman must fight and thrash his way, as if attacking the very beast, itself. Minutes seem to turn to hours as the warrior battles with his fish, until finally, all energy spent from both sides, the fish is dragged unwillingly into the waiting bucket.~
+Thou might consider fishing to be an activity designed simply to feed thy familty. Daily thou takest thy fishing pole and trod to the lake in hopes of catching thy dinner. However, say I, fishing is much more!
+A fisherman is much like a knight, off to conquer the terrible dragon. Certainly, the terrain is familiar, just as the knight's homeland is to him, but the contest is where the real comparison lies. While a knight carries with him a great and powerful sword, and fisherman must arm himself with a sturdy pole.
+Of course, another important weapon for the fisherman is his mind. He will need a keen sense of observation to aid him in his struggle against the slippery opponents. The first thing he must do is search for a body of water where the fish are so common that they are forced to jump above the water simply to have room for the others. A lake or pond filled with fish will provide the wise fisherman a better opportunity for an encounter.
+And how does a fisherman catch his prey. Not by sitting idly by and waiting for them to jump into his pail! For once the creature grabs hold of the bait, the fisherman must fight and thrash his way, as if attacking the very beast, itself. Minutes seem to turn to hours as the warrior battles with his fish, until finally, all energy spent from both sides, the fish is dragged unwillingly into the waiting bucket.
 And then, the process must begin anew...
 KNIGHT'S BRIDGE IN A NUTSHELL by Nicodemus
 This is a board game for two players. Each player begins with three pieces. The object is to move thy three pieces in concert in order to force the treasure from the center of the board to thine own side. All the while, thine opponent shall be attempting to do the same.
@@ -13864,48 +13864,48 @@ To win the game, a player must "push" the treasure to the back row of squares on
 MEMPTO RAYS A qualitative study in metaparaphilosophical radiation by Mempto
 Despite Felcrodan's theory of 0335, there are, indeed, rays of energy that constantly bombard Britannia. In fact, these very same rays permeate of all the known space between Britannia and the stars. Recent experiments have proven my theory that these rays, known hereafter as `Mempto Rays,' are lethal to all non-living matter. In fact, Mempto rays have demonstrated their ability numerous times, once killing an entire boulder in a matter of a few hours. It is my recommendation...
 THE BOOK OF CIRCLES Translated from Gargish to Britannian by Jillian
-All begins with the three principles: Control, Passion and Diligence.~
-From Control springs Direction. From Passion springs Feeling. From Diligence springs Persistence.~
-But these three virtues are no more important than the other five: Control combines with Passion to give Balance. Passion combines with Diligence to yield Achievement. And Diligence joins with Control to provide Precision.~
-The absence of Control, Passion, and Diligence is Chaos. Thus absence of the principles points toward the seventh virture, Order.~
-The three principles unify to form Singularity. This is the eight virtue, but it is also the first, because within Singularity can be found all the principles, and thus all the virtues.~
-A circle has no end. It continues forever, with all parts equally important to the success of the whole.~
+All begins with the three principles: Control, Passion and Diligence.
+From Control springs Direction. From Passion springs Feeling. From Diligence springs Persistence.
+But these three virtues are no more important than the other five: Control combines with Passion to give Balance. Passion combines with Diligence to yield Achievement. And Diligence joins with Control to provide Precision.
+The absence of Control, Passion, and Diligence is Chaos. Thus absence of the principles points toward the seventh virture, Order.
+The three principles unify to form Singularity. This is the eight virtue, but it is also the first, because within Singularity can be found all the principles, and thus all the virtues.
+A circle has no end. It continues forever, with all parts equally important to the success of the whole.
 Our society is the same. It, too, continues forever, with all members (and all virtues) equeal parts of the unified whole.
 CHICKEN RAISING by Daheness Gon
-While handling chickens is a relatively easy task, as is collecting eggs, there are several pieces of information that will be of much use to the novice owner. For example, quite a number of hens have soft, delect fluff on their underside which they developed as chicks, but never outgrew. As a result, the coarse straw of the nest tends to irritate their hide. As a result, many hens will bury their eggs beneath a thin layer of straw. This provides warmth that the egg is missing because the mother will not fully set herself down upon the egg.~
+While handling chickens is a relatively easy task, as is collecting eggs, there are several pieces of information that will be of much use to the novice owner. For example, quite a number of hens have soft, delect fluff on their underside which they developed as chicks, but never outgrew. As a result, the coarse straw of the nest tends to irritate their hide. As a result, many hens will bury their eggs beneath a thin layer of straw. This provides warmth that the egg is missing because the mother will not fully set herself down upon the egg.
 In addition, most hens do not lay their eggs at the same time as their sister hens. A hen must rest at the minimum three full hours before she will capable of producing another. And do not be concerned if more time is necessary for thy hens to create more of their offspring.
-THE ART OF FIELD DRESSING by Creston~Forward by Lady Leigh
+THE ART OF FIELD DRESSING by Creston Forward by Lady Leigh
 Though I personally advocate the use of healing herbs and more sterile bandaging environments, the steps told in this treatise will suffice until better healing care becomes available. Follow Creston's steps carefully, and thou wilt have no trouble forming a reliable, if not perfect, way to prevent serious blood-loss. Remember, however, that there is no care as good as clean sheets, a sturdy bed, and proper attention!
 -- Lady Leigh of Serpent's Hold
 As long as one has shears, cloth, and a conscious mind, thou wilt have little fear of bleeding to death on the corpse-littered fields of battle. Simply cut the cloth into strips and bandages. Quickly placing the center of the bandage over the wound, wrap the strip around and around the bleeding area. As the cloth begins to soak up the blood, it will combine with the natural healing aspects of the body to staunch the flow of blood and to quicken the healing process. In no time at all, thou wilt be ready to travel again (though I advise this travel to be to the house of a competent healer!).
 WATER ON THE CAT by Mowze
-(This text is a humorous diatribe, and should be taken as nothing more than such. Any of the following activities should only be performed when water is abundant enough to be in surplus. Droughts are serious business, and this work is in no way designed to indicate otherwise.~ -- The editor)~
-The using of a bucket to draw water from a well takes nothing more than common sense, however UPON what to use the water is often a more difficult question to answer. Cats are, of course, my personal favorite objects of such torture. But, thy friends will usually do quite nicely, providing they have no form of retaliation and are not quick to anger.~ Children are a little less choice, though considerably more deserving, for their parents DO often anger quickly when their offspring is threatened.
+(This text is a humorous diatribe, and should be taken as nothing more than such. Any of the following activities should only be performed when water is abundant enough to be in surplus. Droughts are serious business, and this work is in no way designed to indicate otherwise. -- The editor)
+The using of a bucket to draw water from a well takes nothing more than common sense, however UPON what to use the water is often a more difficult question to answer. Cats are, of course, my personal favorite objects of such torture. But, thy friends will usually do quite nicely, providing they have no form of retaliation and are not quick to anger. Children are a little less choice, though considerably more deserving, for their parents DO often anger quickly when their offspring is threatened.
 A SHORT TREATISE ON BRITANNIAN SOCIETY by Clayton
-The hierarchy of the peoples of Britannia follows a traditional order. Though little here is meant to be law, the entire content was compiled from observartiions made throughout the land.~
-All citizens of Britannia, obviously, owe alleigance to the just and noble Lord British. The next in line to receive our respect are the members of the Great Council, which comprises one citizen from each town or city in Britannia.~
-Members of the Great Council are followed by the winged gargoyles, for they are highly educated and well-versed in all matters of life. Many a winged friend has supplied words of wisdom to a traveler venturing through Terfin.~
-Just below the winged gargoyles follow the wonderous masses of humanity, without whom the economic and governmental aspects would collapse. These, of course, are followed by the less worldly, but quite, quite strong wingless gargoyles.~
+The hierarchy of the peoples of Britannia follows a traditional order. Though little here is meant to be law, the entire content was compiled from observartiions made throughout the land.
+All citizens of Britannia, obviously, owe alleigance to the just and noble Lord British. The next in line to receive our respect are the members of the Great Council, which comprises one citizen from each town or city in Britannia.
+Members of the Great Council are followed by the winged gargoyles, for they are highly educated and well-versed in all matters of life. Many a winged friend has supplied words of wisdom to a traveler venturing through Terfin.
+Just below the winged gargoyles follow the wonderous masses of humanity, without whom the economic and governmental aspects would collapse. These, of course, are followed by the less worldly, but quite, quite strong wingless gargoyles.
 Much of the impact upon our economic system has come from...
 A BAKER'S HANDBOOK by Settlar
-The fundamentals for baking all come from knowledge of how to perform one simple task: baking bread. If thou art able to do that, thou canst bake anything, from meat pies to tarts for thy guests.~
-It is important to set the flour first upon the table. Many bakers prefer to manipulate the dough on the hearth itself, but I prefer preheating the hearth (it makes for more thorough baking), so that is not possible.~
-To the four, add water and mix until the two are well combined. The dough should be damp enough to be kneaded easily but is should not be runny. Now is the time to place the dough on the hearth and bake it. After but a few minutes, thou wilt have quite tasty bread to eat.~
+The fundamentals for baking all come from knowledge of how to perform one simple task: baking bread. If thou art able to do that, thou canst bake anything, from meat pies to tarts for thy guests.
+It is important to set the flour first upon the table. Many bakers prefer to manipulate the dough on the hearth itself, but I prefer preheating the hearth (it makes for more thorough baking), so that is not possible.
+To the four, add water and mix until the two are well combined. The dough should be damp enough to be kneaded easily but is should not be runny. Now is the time to place the dough on the hearth and bake it. After but a few minutes, thou wilt have quite tasty bread to eat.
 Now, the next item will prove a true treat for thy loved ones...
 Logbook Astelleron
-... I have grown lonely here on the island. Despite my golems, I have no one with whom I can converse, no one with any personality. Even the animals spend less time here than on the main island.~Each day I look upon the horizon for a sign of someone. I have no fear of strangers, for either I will meet the Avatar, or the golems I created to protect the Shrines will fend off hostile visitors...~
-... I am exhilirated! Today, while on the main island, I happened by a tree. While this is not inherently odd, I noticed that the tree seemed to grow not out of the ground, but from a large rock. Equally unusual was the five stones surrounding it, each located the same distance from each other and from the center stone. They looked much like they could represent vertices of a five-pointed star.~And then I realized to what I was a witness: the legendary Stone of Castambre. Even had I not noticed the Tree of Life springing forth from the boulder, the Pentacle of rocks gave all away...
+... I have grown lonely here on the island. Despite my golems, I have no one with whom I can converse, no one with any personality. Even the animals spend less time here than on the main island. Each day I look upon the horizon for a sign of someone. I have no fear of strangers, for either I will meet the Avatar, or the golems I created to protect the Shrines will fend off hostile visitors...
+... I am exhilirated! Today, while on the main island, I happened by a tree. While this is not inherently odd, I noticed that the tree seemed to grow not out of the ground, but from a large rock. Equally unusual was the five stones surrounding it, each located the same distance from each other and from the center stone. They looked much like they could represent vertices of a five-pointed star. And then I realized to what I was a witness: the legendary Stone of Castambre. Even had I not noticed the Tree of Life springing forth from the boulder, the Pentacle of rocks gave all away...
 ... The first test was a success. I used a pick to chip away a bit of the stone. I was startled at first by the bleeding, but as I heard not a whit of any sound indicating pain, I continued. I am about to confer with the book to determine my next action...
 ... I am afraid I will have little time to continue this journal for the moment. I realize that a true scientist would record daily with the utmost accuracy what he has done and witnessed, but the amount of work each day requires leaves me long past the point of exhaustion...
 ... I have done it! My newest two golems can actually speak! And they offer original comments, not mere echoes of my own thought. The instructions in the book are correct. Bollux, my first attempt, succeeded, but my inexperience left him a little less intelligent than I would have preferred. However, his "brother," Adjhar, benefited from my mistake with the other, and has full speech capabilities. As I sit now, writing this, I can hear them discussing weather! I must go now and talk with them. Oddly enough, the sky no longer seems overcast...
 GOLEMS: FROM CLAY TO STONE by Castadon
-... Stone golems can be created from any hard rock. However, it is important to note that the enchantments require they be anthropomorphic in shape. Any other construct, or an incomplete one, will not be able to hold the creature together or permit locomotion.~
-Once the sufficient amount of stone has been gathered and placed roughly in the shape of a man, thou must cast the Vas Rel Ailem spell (see appendix QQ for spell description) to form the rock into a person. Needless to record, perhaps, the creature will barely resemble anything human, but will be able to function similarly.~
+... Stone golems can be created from any hard rock. However, it is important to note that the enchantments require they be anthropomorphic in shape. Any other construct, or an incomplete one, will not be able to hold the creature together or permit locomotion.
+Once the sufficient amount of stone has been gathered and placed roughly in the shape of a man, thou must cast the Vas Rel Ailem spell (see appendix QQ for spell description) to form the rock into a person. Needless to record, perhaps, the creature will barely resemble anything human, but will be able to function similarly.
 The next enchantment is Kal Mani (appendix QQ). This will "breathe life" into the newly created golems, or rather, breathe animation into them. Once created, each golem will have enough rudimentary intelligence to obey and respond to three single-word commands, or one extensive request of any length.
-Appendix K~ The Stone of Castambre
+Appendix K The Stone of Castambre
 This mythological rock has legendary powers that permits one to shape and enchant stone -- and only stone -- to create golems by following only a single, short ritual instead of the lengthy and time-consuming process described in previous chapters. Though the Stone's existence has never been confirmed, there are also other purported powers that could make a risky investigation quite worth while. For additional information, see "The Stone of Castambre," by MacCuth.
 THE STONE OF CASTAMBRE by MacCuth
-Legendary rock? Perhaps. Powerful relic? Definitely.~The Stone Of Castambre -- named for the mage who is rumored to have enchanted and placed it -- is said to be located on the Isle of Fire, also the location of the Shrines of the Three Principles. Of course, since knowledge of the Isle has long since disappeared, knowledge of the infamous Stone is equally mysterious. However, through research and study of Castambre's diary I have brought to light a few clues to the Stone's whereabouts.
+Legendary rock? Perhaps. Powerful relic? Definitely. The Stone Of Castambre -- named for the mage who is rumored to have enchanted and placed it -- is said to be located on the Isle of Fire, also the location of the Shrines of the Three Principles. Of course, since knowledge of the Isle has long since disappeared, knowledge of the infamous Stone is equally mysterious. However, through research and study of Castambre's diary I have brought to light a few clues to the Stone's whereabouts.
 The major purpose of the Stone's power is to animate inanimate objects: statues, golems, tools, etc. In addition, shouldst the desired object be one already imbued with the power of conversation, the Stone will enhance such powers, giving the object, or rather, creature, independent thought. Historians claim that it is with this stone that Castambre concocted creatures of such deep personalities that, from behind a curtain, it was impossible to differentiated between a person and one of his creations.
 But how do I capture this ability, I hear thee ask. First, assuming thou hast already discovered the Isle of Fire (no mean feat, I assure thee), thou must then search for the "pentacle of rocks" -- five boulders arranged as though they were vertices in a pentagram. In the center thou shouldst notice a sixth rock, from which grows a large, healthy tree -- the Tree of Life. This sixth rock is Castambre's Stone.
 However, finding the Stone is only half the battle, for now thou must perform magicks beyonds the abilities of normal men. With a ... thou must..........
@@ -14219,28 +14219,28 @@ Energy courses from [...] into you, restoring your magical reserves, "It is done
 "I can see that thou art not yet ready to take such a courageous step in thy thinking and in thy life. But do remember what we spoke of today, my friend! Perhaps in time thou wilt become ready."
 "Ah, but first things first. I recommend that thou takest our Examination to determine if thou art truly in need of The Fellowship's teachings. Dost thou want to take the test?"
 "Perhaps another time, then."
-"These questions are all hypothetical. Do not let them confuse or upset thee. "Question One: Thou art feeling depressed right now. Is it more likely because -~A: Thou hast disappointed a friend, or~B: A friend has disappointed thee?"
+"These questions are all hypothetical. Do not let them confuse or upset thee. "Question One: Thou art feeling depressed right now. Is it more likely because - A: Thou hast disappointed a friend, or B: A friend has disappointed thee?"
 "I can tell from thine answer that thou art a person who takes their responsibilities to others very seriously, and perhaps tends to put too much pressure on oneself to please others." Batlin smiles and nods.
 "I can tell from thine answer thou art a person who tends to trust people and is often willing to give people another chance - even after ample demonstration that they are not worthy of one." Batlin smiles and nods.
-"Question Two: Thou art at a feast hosted by a very high-ranking local official. Thou dost believe the food he has ordered to be served is little more than swill, and thou dost notice that the other guests certainly think so. When thine host asks if thou dost like the food, dost thou~A: tell the truth, or~B: lie to him?"
+"Question Two: Thou art at a feast hosted by a very high-ranking local official. Thou dost believe the food he has ordered to be served is little more than swill, and thou dost notice that the other guests certainly think so. When thine host asks if thou dost like the food, dost thou A: tell the truth, or B: lie to him?"
 "Thy response shows thou art a bluntly honest person, who mayest occasionally say things that people may not like hearing, but thine intentions are noble ones." Batlin makes a sweeping gesture with his hand.
 "Thy response shows thou art a person who is deeply concerned with the feelings of others, a person to whom manners and graciousness are of the highest import." Batlin makes a sweeping gesture with his hand.
-"Question Three: Thou hast taken the last room available at an inn. Upon entering it thou dost find that it is filthy. It is the middle of the night, there is no one to clean it and there is nowhere else to stay. Dost thou~A: clean up the room thyself, at least somewhat, before reposing in it, or~B: dost thou just go to sleep, letting the room remain as thou hast found it?"
+"Question Three: Thou hast taken the last room available at an inn. Upon entering it thou dost find that it is filthy. It is the middle of the night, there is no one to clean it and there is nowhere else to stay. Dost thou A: clean up the room thyself, at least somewhat, before reposing in it, or B: dost thou just go to sleep, letting the room remain as thou hast found it?"
 "Thou hast revealed that thou art a person who instinctively believes they are responsible for anything that goes wrong and that it falls to thee to put the whole world right." Batlin sighs.
 "Thou hast revealed that thou art a person who tends to accept their fate complacently whenever life appears to be unfair. Thou dost naturally assume that life will be unkind as a protection against when it is." Batlin sighs.
-"Question Four: At a festive gathering thou dost tell a humorous anecdote, and thou dost tell it very well, creating much amusement. Didst thou tell this comedic story because~A: thou didst enjoy the response that thou didst receive from thine audience, or~B: because thou didst want to please thy friends?"
+"Question Four: At a festive gathering thou dost tell a humorous anecdote, and thou dost tell it very well, creating much amusement. Didst thou tell this comedic story because A: thou didst enjoy the response that thou didst receive from thine audience, or B: because thou didst want to please thy friends?"
 "Thine answer shows thou art a person who instinctively sees friends as tools to be used for thine own gratification." Batlin frowns slightly.
 "Thine answer shows thou art a person who instinctively feels unworthy of having friends. Thou must continuously buy their attentions by amusing them." Batlin frowns slightly.
-"Question Five: If thou wert to become a person of leisure, one who had amassed a fantastic fortune of wealth, would it most likely be because~A: thou hadst discovered an infallible method of stealing the money of others, or~B: thou hadst discovered an infallible method of illicitly duplicating the coin of the realm?"
+"Question Five: If thou wert to become a person of leisure, one who had amassed a fantastic fortune of wealth, would it most likely be because A: thou hadst discovered an infallible method of stealing the money of others, or B: thou hadst discovered an infallible method of illicitly duplicating the coin of the realm?"
 "From Question Five we learn that thou art a person who instinctively believes that they are incapable of achieving success, someone who feels that they can only profit through the exploitation of others." Batlin slowly shakes his head.
 "From Question Five we learn that thou art a person who instinctively believes that they are incapable of achieving success, at best only presenting the illusion of success." Batlin slowly shakes his head.
-"Question Six: While travelling thou dost find a man in terrible pain. His arm has been grievously injured. A healer tending to him tells thee that the man's arm will have to be removed and that he will require thine assistance to do it. The man says he will recover from his injury and asks thee not to let the healer amputate his arm. Dost thou~A: heed the words of the healer, or~B: respect the wishes of the injured man?"
+"Question Six: While travelling thou dost find a man in terrible pain. His arm has been grievously injured. A healer tending to him tells thee that the man's arm will have to be removed and that he will require thine assistance to do it. The man says he will recover from his injury and asks thee not to let the healer amputate his arm. Dost thou A: heed the words of the healer, or B: respect the wishes of the injured man?"
 "By thine answer thou art a person who believes in mercy even when it is not an easy thing, and a person who tries to have the courage of thy convictions." Batlin gives thee a knowing look.
 "By thine answer thou art a person who deeply believes in the value of human life and who has a strong sense of faith in the possibilities that life continuously gives us." Batlin gives thee a knowing look.
-"Question Seven: Thou hast just killed a small dog by throwing a rock at it. Is it more likely that thou hast done this because~A: the dog was going to attack thee, or~B: the dog was going to attack someone else?"
+"Question Seven: Thou hast just killed a small dog by throwing a rock at it. Is it more likely that thou hast done this because A: the dog was going to attack thee, or B: the dog was going to attack someone else?"
 "This question tells us that thou art an overly defensive person. Thou dost need to stop assuming that the world around thee exists only to bring thee potential harm." Batlin strokes his chin thoughtfully.
 "This question tells is that thou art an overly aggressive person. Thou dost need to stop trying to solve all of thy problems through violence." Batlin strokes his chin thoughtfully.
-"Question Eight: Thou art in a boat with thy betrothed and thy mother. The boat capsizes. In the choppy waters thou canst only save thyself and one other person. Who dost thou save from drowning,~A: thy betrothed, or~B: thy mother?"
+"Question Eight: Thou art in a boat with thy betrothed and thy mother. The boat capsizes. In the choppy waters thou canst only save thyself and one other person. Who dost thou save from drowning, A: thy betrothed, or B: thy mother?"
 "While risking thy life to save the life of thy betrothed is admirable, I cannot help but wonder what suppressed hostility thou dost have towards thy mother as thou wouldst simply let her drown." Batlin shrugs.
 "While risking thy life to save the life of thy mother is admirable, I cannot help but wonder if thou mightest have a problem getting along with the opposite gender as thou wouldst simply let thy betrothed drown." Batlin shrugs.
 "Thou art a person of strong character, Avatar, but one who is troubled by deep personal problems that prevent thee from achieving thy true potential for greatness. In short, thou art precisely the type of person for which The Fellowship was created.
@@ -14486,21 +14486,21 @@ Denby hands [...] a chart with runes printed on it. "Study these runes and memor
 "It would appear thou dost not have enough gold for that!"
 "Wouldst thou care to buy something else?"
 "I shall tell thee the story of the only unhappy person in Cove -- Nastassia. She is the only person in town without a lover. Not that she does not have suitors -- she is quite beautiful! All she thinks about is the Shrine of Compassion, which is where thou wouldst probably find her at this moment." De Maria strums his lute and sings:
-"There once was a maid Ariana~ Who held the shrine so dear.~ She asked that her offspring do likewise~ And keep it so year after year.
-"Her son Mikhail became mayor~ With a goal to keep in fashion~ The towne's old, belov'd reputation~ As the city of love and passion!
-"Mikhail's oldest child was Magda;~ She built Lovers' Walk, a fine park,~ Where Cove's lovers, both young and old,~ Could court outdoors in the dark!
-Ah, but the clouds of misfortune do hide~ Where the sun's brightness seemeth most fair.~ And poor Nadia, Magda's daughter,~ Of misfortune had more than her share!
-"It began when Nadia did wed one day~ To Julius, a not-so-wealthy young lad.~ He left her with child and went far away.~ As for Nadia's poor heart, 'twas sad.
-"One day from Yew the fateful news came~ That Julius by a beast was killed;~ The child came early, 'twas a difficult birth;~ And Nadia's soul became chilled.
-"With dagger in hand and child in arm~ To the Shrine did Nadia run.~ She plunged the dagger into her own breast;~ Never again would she see the sun.
-"Nastassia grew up an orphan, you see,~ Unloved and unwanted by all;~ Today she walks cloaked in solitude~ Awaiting her destiny's call.
+"There once was a maid Ariana Who held the shrine so dear. She asked that her offspring do likewise And keep it so year after year.
+"Her son Mikhail became mayor With a goal to keep in fashion The towne's old, belov'd reputation As the city of love and passion!
+"Mikhail's oldest child was Magda; She built Lovers' Walk, a fine park, Where Cove's lovers, both young and old, Could court outdoors in the dark!
+Ah, but the clouds of misfortune do hide Where the sun's brightness seemeth most fair. And poor Nadia, Magda's daughter, Of misfortune had more than her share!
+"It began when Nadia did wed one day To Julius, a not-so-wealthy young lad. He left her with child and went far away. As for Nadia's poor heart, 'twas sad.
+"One day from Yew the fateful news came That Julius by a beast was killed; The child came early, 'twas a difficult birth; And Nadia's soul became chilled.
+"With dagger in hand and child in arm To the Shrine did Nadia run. She plunged the dagger into her own breast; Never again would she see the sun.
+"Nastassia grew up an orphan, you see, Unloved and unwanted by all; Today she walks cloaked in solitude Awaiting her destiny's call.
 "And that is poor Nastassia's tale. Perhaps thou canst cheer her. Find her, I beseech thee!"
 "Thou dost not have enough practical experience to study fighting with me at this time!" he scoffs.
 You gather your gold and count it, finding that you have [...] gold altogether.
 "Hmmm... it appears thou art without the necessary amount of gold. When thy coffers are more full, I might be able to help thee." He smirks.
 "Thou art already close in skill to me! Thou hast peaked in thine own potential. There is nothing further I can do for thee."
 You pay [...] gold, and the training session begins.
-The session, which consists of various techniques involving sleight of hand and strike feints, takes a fairly short amount of time.~ De Snel straightens suddenly and sheathes his blade. "That is all for now. If thou dost wish more training, thou couldst most assuredly benefit from mine experience." He looks [...] up and down insolently. "Thou seemest to be an apt pupil. Thou mayest return at a later time and advance thy training."
+The session, which consists of various techniques involving sleight of hand and strike feints, takes a fairly short amount of time. De Snel straightens suddenly and sheathes his blade. "That is all for now. If thou dost wish more training, thou couldst most assuredly benefit from mine experience." He looks [...] up and down insolently. "Thou seemest to be an apt pupil. Thou mayest return at a later time and advance thy training."
 "Art thou in need of healing, curing, or resurrection?"
 "Which of my services dost thou have need of?"
 "Whom dost thou wish to have [...]?"
@@ -14626,18 +14626,18 @@ Gargan coughs, wheezes, and then lights his pipe. On inhaling, he has a coughing
 "Wouldst thou like something else?"
 
 Don't know
-He kneels over the body and inspects the other golem. As his fingers trace around the gaping hole in Bollux's chest, an expression of understanding fills his visage.~"H-his heart is gone!"~ He stares down at his own chest. "He sacrificed himself by giving me his heart... the fool!" His words are insulting but his tone is affectionate.
+He kneels over the body and inspects the other golem. As his fingers trace around the gaping hole in Bollux's chest, an expression of understanding fills his visage. "H-his heart is gone!" He stares down at his own chest. "He sacrificed himself by giving me his heart... the fool!" His words are insulting but his tone is affectionate.
 "I must help him, as he helped me! Wilt thou assist?"
 "Very good," he says, noticeably relieved. "I thank thee in advance."
 "Then I must go this one myself," he says angrily. "'Tis no more than one friend would do for another... no more than Bollux did for me!"
-He looks at you carefully. His stoney features do nothing to hide the suspicion on his face, or in his voice.~"It is quite obvious to me thou art but a lost traveler and certainly not the Avatar for whom I mistook thee."
+He looks at you carefully. His stoney features do nothing to hide the suspicion on his face, or in his voice. "It is quite obvious to me thou art but a lost traveler and certainly not the Avatar for whom I mistook thee."
 
 sacrificed
-You quickly relate the details of Bollux's death as he pulled the object from his chest and placed it in the other golem's.~"He sacrificed himself by giving me his heart... the fool!" His words are insulting but his tone is affectionate.
+You quickly relate the details of Bollux's death as he pulled the object from his chest and placed it in the other golem's. "He sacrificed himself by giving me his heart... the fool!" His words are insulting but his tone is affectionate.
 "I must help him, as he helped me! Wilt thou assist?"
 "Very good," he says, notably relieved. "I thank thee in advance."
 "Then I must go this one myself," he says angrily. "'Tis no more than one friend would do for another... no more than Bollux did for me!"
-He looks at you carefully. His stoney features do nothing to hide the suspicion on his face, or in his voice.~"It is quite obvious to me thou art but a lost traveler and certainly not the Avatar for whom I mistook thee."
+He looks at you carefully. His stoney features do nothing to hide the suspicion on his face, or in his voice. "It is quite obvious to me thou art but a lost traveler and certainly not the Avatar for whom I mistook thee."
 
 name
 "I am the golem called Adjhar, at thy service."
@@ -14651,7 +14651,7 @@ Shrines
 wall
 "I do not remember the incident clearly. However, I will relate what I can recall. Bollux and I were standing guard in the Shrine Room of the Principles when we detected an intrusion into the the castle. I remember nothing more than being aware of great heat, and then part of the wall crumbling atop me, crushing my legs. I suppose Bollux was more forunate. Was it he who carried me here?"
 "Then it is imperative that we find a way to bring him back! If nothing else, I owe him my gratitude."
-"Strange," he says, puzzled. "I am at a loss then to explain my arrival here.~Regardless, I -must- find a way to restore life to him!"
+"Strange," he says, puzzled. "I am at a loss then to explain my arrival here. Regardless, I -must- find a way to restore life to him!"
 
 Bollux
 "Hast thou not already met him? He is my older brother, and my friend."
@@ -14675,7 +14675,7 @@ His eyes reveal his hope. As he takes the book from you, it almost appears as if
 
 bye
 "I can offer nothing more for thine assistance than my deepest appreciation. Please journey in peace."
-"'Tis as I suspected. Bollux thought he must sacrifice his own heart to return my life."~If you were to believe it possible, you would feel positive you had just seen a drop of water fall from the golem's right eye.~"The poor fool gave his life for mine. I can only hope I would have done the same.~"Doing so now, however, would help nothing, for once I was gone Bollux would simply repeat his act." You hear a sigh come from the golem.
+"'Tis as I suspected. Bollux thought he must sacrifice his own heart to return my life." If you were to believe it possible, you would feel positive you had just seen a drop of water fall from the golem's right eye. "The poor fool gave his life for mine. I can only hope I would have done the same. "Doing so now, however, would help nothing, for once I was gone Bollux would simply repeat his act." You hear a sigh come from the golem.
 "However," smiles Adjhar, "'tis not necessary, for had Bollux known what is covered by this smudge, he could have told thee that a new heart may be cut from the Tree of Life. Look here," he says, pointing to a line in the tome smeared with dried mud. "I remember this from before. Thou canst take the very same pick with which thou didst collect the blood and procure a `heart' for Bollux. Of course, after thou dost place the heart upon Bollux's body, thou must again perform the same ritual of blood."
 Adjhar appears to have resumed the stance of a more traditional golem guardian -- staunch and unmoving. However, it is impossible to miss the glimmer of intelligence in his eyes.
 
@@ -14687,8 +14687,8 @@ job
 
 Talisman
 "Dost thou want the Talisman of Love?"
-"I was put here to protect the Shrines and prevent any from acquiring the Talisman. Any except the Avatar who demonstrated knowledge and understanding of Love. The Talisman is thine, Avatar."~He brings his stone hand to his heart and opens a panel on the front of his chest. Reaching inside with his other hand, he brings forth a beautiful yellow talisman.
-He places the Talisman in your palm. ~"Thou hast earned this and the honors and powers associated with it. Thou art truly an Avatar."
+"I was put here to protect the Shrines and prevent any from acquiring the Talisman. Any except the Avatar who demonstrated knowledge and understanding of Love. The Talisman is thine, Avatar." He brings his stone hand to his heart and opens a panel on the front of his chest. Reaching inside with his other hand, he brings forth a beautiful yellow talisman.
+He places the Talisman in your palm. "Thou hast earned this and the honors and powers associated with it. Thou art truly an Avatar."
 "I am sorry, but thou must be less burdened to receive this one of three greatest of all blessings."
 "Thou art truly deserving of such an artifact. But if thou dost not wish to utilize the Shrines, I must respect thy wishes."
 
@@ -14713,7 +14713,7 @@ Slowly, as if with great effort, it raises it head.
 "In what way may I assist thee?"
 
 name
-He tilts his head and stares at you quizzicaly.~ "I apologize. Did I not already tell thee my master called me Bollux?"
+He tilts his head and stares at you quizzicaly. "I apologize. Did I not already tell thee my master called me Bollux?"
 "My master named me Bollux.
 
 job
@@ -14732,19 +14732,19 @@ stone
 "We were... fashioned... out of the rock from the quarry on this small island."
 
 made
-"I know nothing about the process, but Astelleron once told me he used something called... magic to give us life and... animation." The golem pauses, obviously conscious of his next thought.~"He did not like his... solitude. He said he was... lonely."
+"I know nothing about the process, but Astelleron once told me he used something called... magic to give us life and... animation." The golem pauses, obviously conscious of his next thought. "He did not like his... solitude. He said he was... lonely."
 
 magic
 "I do not know what... it is, but there are many books in his house. Perhaps... there is something there about... magic."
 
 books
 "I have a book here that Adjhar said told about... our... creation. This might help bring Adjhar back."
-He hands to you a very old tome. It is evident the book has seen much use, for the leather covering is wearing away to reveal the wood beneath and the pages are quite dog-earred.~"I already put rocks down," he adds, "just like the... book said to."
+He hands to you a very old tome. It is evident the book has seen much use, for the leather covering is wearing away to reveal the wood beneath and the pages are quite dog-earred. "I already put rocks down," he adds, "just like the... book said to."
 Thou art... carrying too much. Put something down and I can give this to you."
 "There are several... more books lying about the house. I do not... know what they are about. Adjhar read them."
 
 lonely
-"Astelleron said it was how... a person feels when no one is around. He told us how... happy he felt after we were... born.~ He called me... a son."
+"Astelleron said it was how... a person feels when no one is around. He told us how... happy he felt after we were... born. He called me... a son."
 
 help
 "My companion... Adjhar... He is dying. Thou must help repair him. Please, I beg... thee."
@@ -14762,10 +14762,10 @@ bye
 "Good... bye."
 Bollux stares ahead, almost vacantly. Despite his features and lack of motion, it is apparent by his expression that some of Castambre's magic still resides within.
 "Bollux turns to see Adjar standing nearby, quite alive. Instantly, Bollux's expression changes detectably.
-Adjhar simply smiles.~"Greetings, brother."
+Adjhar simply smiles. "Greetings, brother."
 
 name
-He tilts his head and stares at you quizzicaly.~ "I apologize. Did I not already tell thee my master called me Bollux?"
+He tilts his head and stares at you quizzicaly. "I apologize. Did I not already tell thee my master called me Bollux?"
 "My master named me Bollux.
 
 job
@@ -14776,7 +14776,7 @@ bye
 The golem seems to have regained his staid composure. However, life is still evident within his gem-like eyes.
 
 name
-He tilts his head and stares at you quizzicaly.~ "I apologize. Did I not already tell thee my master called me Bollux?"
+He tilts his head and stares at you quizzicaly. "I apologize. Did I not already tell thee my master called me Bollux?"
 "My master named me Bollux.
 
 job
@@ -14969,7 +14969,7 @@ It is apparent that the meeting will be continuing for some time... You decide y
 "I thank thee, [...]. That dark spirit had suppressed my will for so long that I was not sure I had one left. Thou hast done a great deed for Skara Brae, for myself and, indeed, all of Britannia, but then I suppose this is merely a matter of course for one such as thee. My gratitude is thine." He bows deeply to you.
 "But now, I fear that all is still not right with the world. The ether stirs chaotically outside of this Dark Tower. Were it not for some property within the walls, I fear my mind would suffer the ravages of its force."
 "It is good to see thee again, [...].[...]"
-"Now, [...]. I must ask this favor of thee. The Well of Souls, at the bottom of this tower, holds many tormented souls within it and binds the spirits of Skara Brae to this island. It must be destroyed." Horance looks at you intently.~ "I can only hope that thou wilt try to free them."
+"Now, [...]. I must ask this favor of thee. The Well of Souls, at the bottom of this tower, holds many tormented souls within it and binds the spirits of Skara Brae to this island. It must be destroyed." Horance looks at you intently. "I can only hope that thou wilt try to free them."
 "Well, wilt thou?" He looks at you expectantly.
 Horance thinks for a moment then, "When the well is destroyed, the souls within will be released to float aimlessly upon the ether for a time. I have badly wronged the Lady Rowena and her husband, I would see this wrong mended. Please, lead her out of this dark place and see that she is reunited with Trent. That way they will remain together when they are released. I will know when you've accomplished this task, and then we can continue with the destruction of the well."
 "But please, [...], I beg thee make haste. Take Rowena to Trent! Time is short! Talk to her and take her to her husband! The souls in the well are constantly in pain, and some become so drained that they are snuffed out of existence like the flame of a candle." He looks as if he feels the pain himself.
@@ -14987,7 +14987,7 @@ Before you is the vile form of a liche. It remains motionless and its eyes stare
 The Liche remains motionless and seemingly unaware of your presence.
 "Once again, Avatar, thou hast proven that thou art ever the defender of Britannia and the innocent. I cannot adequately express my gratitude; however, please take this small token of my thanks. I hope it will help thee in thy quest."
 He hands you his personal staff. It appears to be magical.
-He places his personal staff on the ground. It appears to be magical.~"I have something for thee, Avatar, but I see that thou canst not carry it now. I will set it here upon the floor for thee."
+He places his personal staff on the ground. It appears to be magical. "I have something for thee, Avatar, but I see that thou canst not carry it now. I will set it here upon the floor for thee."
 For a moment Horance looks downcast. "I feel that some of the responsibility for what happened in this town is upon my shoulders. For, in my search to uncover the truths of the universe, I unwittingly released that foul spirit which destroyed this town. I will spend the rest of my days in the attempt to restore this once lovely town. "I will make it into a shining example of Spirituality, a shrine where people of good heart may live in peace and harmony. And again, I thank thee for giving me this chance. Goodbye, [...]."
 Horance looks at you curiously, "Thy task is done here in Skara Brae. Thou hast my respect and lifelong gratitude."
 But...," he hesitates here as if unsure how to proceed, "...shouldst thou not return to the quest which brought thee here?"
@@ -15152,7 +15152,7 @@ Horance the Liche
 "He is the blasted liche I was trying to destroy when the fire happened. Horance the mage apparently decided one day that mortality was not something for him. So, he began to research ways to avoid death. Finally, he came upon the formula required to make himself an undead -- an immortal undead -- liche. Unfortunately, this transformation, compounded with his already obsessive behavior, changed him into the evil thing he is today! "And 'tis his evil, Black Service that commands us all!"
 
 Dark Tower
-"The Dark Tower lies on the northwestern point of Skara Brae. There is something odd about its construction, for I find it very hard to penetrate with my magical senses.~Within it," she says, "thou wilt find the Well of Souls."
+"The Dark Tower lies on the northwestern point of Skara Brae. There is something odd about its construction, for I find it very hard to penetrate with my magical senses. Within it," she says, "thou wilt find the Well of Souls."
 
 Well of Souls
 "The Well of Souls is a powerful artifact, located at the back of the Dark Tower, from which the Liche draws his power. The souls of the dead are incarcerated there, doomed to the torment of Horance's all-consuming appetite." An expression of pain shows in her features.
@@ -15212,31 +15212,31 @@ no one
 As the actors take their places and don masks, you settle down to watch the action.
 Spark whispers to you, "I wish there was a confectioner that sold candied apples!"
 The music starts the play, as Paul takes center stage and addresses the audience.
-"Welcome to Our Tale, ~A tale so true to life. ~'Tis a tale of tragedy ~A man has lost his wife.
-"But the story need not be sad ~When The Fellowship is here. ~The Triad of Inner Strength ~Gives one no cause to fear."
+"Welcome to Our Tale, A tale so true to life. 'Tis a tale of tragedy A man has lost his wife.
+"But the story need not be sad When The Fellowship is here. The Triad of Inner Strength Gives one no cause to fear."
 Dustin takes the stage as Paul moves away. Meryl lies on the ground in front of him and assumes a death-like pose.
-"'Tis doom! 'Tis despair! 'Tis death! ~My beloved wife is gone! ~Disease has taken her away ~And left me with but a song."
+"'Tis doom! 'Tis despair! 'Tis death! My beloved wife is gone! Disease has taken her away And left me with but a song."
 Dustin puts his head in his hands and mimes sobbing. As he sobs, Meryl rises from her "death" in a ghost-like fashion, then addresses Dustin.
-"Mine husband, my love! ~Do not despair! 'Tis not doom! ~Thou shalt rise above ~All this melancholy and gloom!"
-"Who doth speak to me? ~Could it be she? ~Or have I indeed gone mad? ~But who else -could- it be?"
-"Mine husband, thou must listen. ~Thou hast thy comfort within thy grip. ~Thou must only seek them out -- ~Those that can help -- The Fellowship!"
+"Mine husband, my love! Do not despair! 'Tis not doom! Thou shalt rise above All this melancholy and gloom!"
+"Who doth speak to me? Could it be she? Or have I indeed gone mad? But who else -could- it be?"
+"Mine husband, thou must listen. Thou hast thy comfort within thy grip. Thou must only seek them out -- Those that can help -- The Fellowship!"
 Meryl drifts off stage, leaving Dustin alone.
-"The Fellowship, she said? ~But what do I need with it? ~I have mine eight virtues and mine healers ~With these nothing else will fit!"
+"The Fellowship, she said? But what do I need with it? I have mine eight virtues and mine healers With these nothing else will fit!"
 Paul enters the stage with Meryl, who now wears a different mask.
-"But that is where thou art wrong! ~The Fellowship exists to help thee! ~The Triad of Inner Strength is here ~To give thee a sense of unity!"
-"Join us now and thou wilt see. ~Join thy brothers and our plan ~To promote the tenets of our group -- ~Thou wilt be a better man."
+"But that is where thou art wrong! The Fellowship exists to help thee! The Triad of Inner Strength is here To give thee a sense of unity!"
+"Join us now and thou wilt see. Join thy brothers and our plan To promote the tenets of our group -- Thou wilt be a better man."
 At this point, an elaborate mimed sequence reveals how Dustin joins The Fellowship, receives his medallion from a "branch leader", portrayed by Paul, and receives congratulations from Meryl.
-"Strive for Unity at all times, ~And Trust Thy Brother through all ill, ~For Worthiness Precedes thine own Reward ~Hark to our words -- it surely will!"
-"I shall give half my wealth to thee! ~I shall do thy bidding and then wait. ~My reward shall come one day ~And free me from mine awful fate."
+"Strive for Unity at all times, And Trust Thy Brother through all ill, For Worthiness Precedes thine own Reward Hark to our words -- it surely will!"
+"I shall give half my wealth to thee! I shall do thy bidding and then wait. My reward shall come one day And free me from mine awful fate."
 Dustin mimes giving Paul some money. Paul exits, then Dustin lies down on the stage and mimes going to sleep. After a moment, Meryl enters the stage, dances around Dustin's body, sprinkling some kind of sparkling dust on him.
 Iolo whispers to you. "I am particularly enjoying the visual effects. The script is a little weak, dost thou not think?"
 Meryl leaves the stage and Dustin 'wakes up'. Lo and behold, he finds a bag near his place of sleep. Upon opening it, he finds a bundle of gold!
-"By Lord British I declare! ~'Tis my reward! From the air! ~The voice I heard at night was right ~About my wretched life I will not care!
-"The voice came to me in a dream ~'Twas mine 'inner' voice, so fair. ~I now have a companion and provider, ~And a master about whom I care."
+"By Lord British I declare! 'Tis my reward! From the air! The voice I heard at night was right About my wretched life I will not care!
+"The voice came to me in a dream 'Twas mine 'inner' voice, so fair. I now have a companion and provider, And a master about whom I care."
 You are jarred by the actor's choice of words -- 'companion', 'provider', and 'master'. You realize you have heard them before.
 "This is really awful."
 Paul and Meryl join Dustin on stage and they all hold hands.
-"The Fellowship can give thee purpose ~To join is thine only choice ~Commit thyself to our just cause ~And find thine inner voice."
+"The Fellowship can give thee purpose To join is thine only choice Commit thyself to our just cause And find thine inner voice."
 At that point, the actors bow, and you realize it is the end. You give them polite applause.
 "What do they mean about the voice? I am not sure I understand. 'Twas a confusing play. I did not like it at all. We have wasted our time and money! That is the last time that I let thee decide how best we entertain ourselves!"
 "I am sorry, but thou hast overextended thy muscles. If thou couldst return at a later date, I would be quite willing to train thee."
@@ -15458,11 +15458,11 @@ It does.
 "Thou art already as proficient as I! I am afraid that thou cannot be trained further by me!"
 "On guard!" Sentri cries as he draws his sword. ^[...] [...] forced to respond with the most easily readied weapon [...] [...]. Without a word, Sentri advances upon [...], swinging his blade in a seemingly wild, yet entirely controlled manner. ^[...] [...] forced to block his blows to the best of [...] ability. Luckily, Sentri stops just short of striking [...], which he is often able to do. Slowly but surely, over the course of the training session, [...] blocking improves and [...] [...] to get in a few thrusts of [...] own. ^[...] agility improves, and the improvement is tangibly perceptible.
 "I enjoyed that!" Sentri exclaims after it is all over.
-"Hubert the Lion was haughty and vain ~And especially proud of his elegant mane. ~But conceit of this sort isn't proper at all ~And Hubert the Lion was due for a fall.
-One day as he sharpened his claws on a rock ~He received a most horrible, terrible shock. ~A flaming hot spark flew up into the air, ~Came down on his head and ignited his hair.
-With a roar of surprise he took off like a streak, ~Away through the jungle to Zamboozi Creek. ~He leaped in kersplash! with a shower of bubbles, ~And came bobbing up with a head full of stubbles.
-At first he just stared with a wide-open mouth ~At the cloud of black smoke drifting off to the south. ~Then he felt with his paws just in back of his ears ~And he suddenly realized the worst of his fears.
-'I'm ruined,' he shouted, 'oh what'll I do! ~I'd rather be dead or go live in a zoo! ~And if anyone sees me, oh what a disgrace, ~So I'd better discover a good hiding place!'
+"Hubert the Lion was haughty and vain And especially proud of his elegant mane. But conceit of this sort isn't proper at all And Hubert the Lion was due for a fall.
+One day as he sharpened his claws on a rock He received a most horrible, terrible shock. A flaming hot spark flew up into the air, Came down on his head and ignited his hair.
+With a roar of surprise he took off like a streak, Away through the jungle to Zamboozi Creek. He leaped in kersplash! with a shower of bubbles, And came bobbing up with a head full of stubbles.
+At first he just stared with a wide-open mouth At the cloud of black smoke drifting off to the south. Then he felt with his paws just in back of his ears And he suddenly realized the worst of his fears.
+'I'm ruined,' he shouted, 'oh what'll I do! I'd rather be dead or go live in a zoo! And if anyone sees me, oh what a disgrace, So I'd better discover a good hiding place!'
 The ape-like creature slowly and cautiously walks up to you. He, or she, sniffs for a moment, and then points to the honey you are carrying.
 
 Want honey?
