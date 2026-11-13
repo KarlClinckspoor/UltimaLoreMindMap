@@ -1,0 +1,814 @@
+# Ultima VI: every NPC that speaks, seeded by src/seed_entities.py.
+# All are `character`s scoped to their game. Curate by hand: reclassify places and
+# groups, merge people who appear in several games (list the games on one entity),
+# add aliases, and add the places and concepts the dialogue talks about.
+# Format: see core.toml.
+
+[gideon]
+name = "Gideon"
+type = "character"
+games = ["u6"]
+
+[yorl]
+name = "Yorl"
+type = "character"
+games = ["u6"]
+
+[homer]
+name = "Homer"
+type = "character"
+games = ["u6"]
+
+[dr-cat]
+name = "Dr  Cat"
+type = "character"
+aliases = ["Cat"]
+games = ["u6"]
+
+[arturos]
+name = "Arturos"
+type = "character"
+games = ["u6"]
+
+[marney]
+name = "Marney"
+type = "character"
+games = ["u6"]
+
+[zoltan]
+name = "Zoltan"
+type = "character"
+games = ["u6"]
+
+[andreas]
+name = "Andreas"
+type = "character"
+games = ["u6"]
+
+[naxatilor]
+name = "Naxatilor"
+type = "character"
+games = ["u6"]
+
+[ephemerides]
+name = "Ephemerides"
+type = "character"
+games = ["u6"]
+
+[captain-john]
+name = "Captain John"
+type = "character"
+aliases = ["John"]
+games = ["u6"]
+
+[anya]
+name = "Anya"
+type = "character"
+games = ["u6"]
+
+[horance]
+name = "Horance"
+type = "character"
+games = ["u6"]
+
+[dezana]
+name = "Dezana"
+type = "character"
+games = ["u6"]
+
+[valkadesh]
+name = "Valkadesh"
+type = "character"
+games = ["u6"]
+
+[gwenneth]
+name = "Gwenneth"
+type = "character"
+games = ["u6"]
+
+[glen]
+name = "Glen"
+type = "character"
+games = ["u6"]
+
+[budo]
+name = "Budo"
+type = "character"
+games = ["u6"]
+
+[beh-lem]
+name = "Beh Lem"
+type = "character"
+games = ["u6"]
+
+[kytyn]
+name = "Kytyn"
+type = "character"
+games = ["u6"]
+
+[selganor]
+name = "Selganor"
+type = "character"
+games = ["u6"]
+
+[terri]
+name = "Terri"
+type = "character"
+games = ["u6"]
+
+[penumbra]
+name = "Penumbra"
+type = "character"
+games = ["u6"]
+
+[trenton]
+name = "Trenton"
+type = "character"
+games = ["u6"]
+
+[elad]
+name = "Elad"
+type = "character"
+games = ["u6"]
+
+[michelle-u6]
+name = "Michelle"
+type = "character"
+games = ["u6"]
+
+[finn]
+name = "Finn"
+type = "character"
+games = ["u6"]
+
+[culham]
+name = "Culham"
+type = "character"
+games = ["u6"]
+
+[stivius]
+name = "Stivius"
+type = "character"
+games = ["u6"]
+
+[andrea]
+name = "Andrea"
+type = "character"
+games = ["u6"]
+
+[sionnach]
+name = "Sionnach"
+type = "character"
+games = ["u6"]
+
+[nomaan]
+name = "Nomaan"
+type = "character"
+games = ["u6"]
+
+[koranada]
+name = "Koranada"
+type = "character"
+games = ["u6"]
+
+[wanda]
+name = "Wanda"
+type = "character"
+games = ["u6"]
+
+[seggallion]
+name = "Seggallion"
+type = "character"
+games = ["u6"]
+
+[lenora]
+name = "Lenora"
+type = "character"
+games = ["u6"]
+
+[mole]
+name = "Mole"
+type = "character"
+games = ["u6"]
+
+[leodon]
+name = "Leodon"
+type = "character"
+games = ["u6"]
+
+[stephanie]
+name = "Stephanie"
+type = "character"
+games = ["u6"]
+
+[blaine]
+name = "Blaine"
+type = "character"
+games = ["u6"]
+
+[arbeth]
+name = "Arbeth"
+type = "character"
+games = ["u6"]
+
+[tobatha]
+name = "Tobatha"
+type = "character"
+games = ["u6"]
+
+[marissa]
+name = "Marissa"
+type = "character"
+games = ["u6"]
+
+[boskin]
+name = "Boskin"
+type = "character"
+games = ["u6"]
+
+[maldric]
+name = "Maldric"
+type = "character"
+games = ["u6"]
+
+[bonn]
+name = "Bonn"
+type = "character"
+games = ["u6"]
+
+[ariana]
+name = "Ariana"
+type = "character"
+games = ["u6"]
+
+[sasha]
+name = "Sasha"
+type = "character"
+games = ["u6"]
+
+[foodmaker]
+name = "Foodmaker"
+type = "character"
+games = ["u6"]
+
+[sutek-u6]
+name = "Sutek"
+type = "character"
+games = ["u6"]
+
+[xiao]
+name = "Xiao"
+type = "character"
+games = ["u6"]
+
+[nema]
+name = "Nema"
+type = "character"
+games = ["u6"]
+
+[ahrmaand]
+name = "Ahrmaand"
+type = "character"
+games = ["u6"]
+
+[thariand]
+name = "Thariand"
+type = "character"
+games = ["u6"]
+
+[patrick]
+name = "Patrick"
+type = "character"
+games = ["u6"]
+
+[dargoth]
+name = "Dargoth"
+type = "character"
+games = ["u6"]
+
+[utomo]
+name = "Utomo"
+type = "character"
+games = ["u6"]
+
+[van-kellian]
+name = "Van Kellian"
+type = "character"
+games = ["u6"]
+
+[whitsaber]
+name = "Whitsaber"
+type = "character"
+games = ["u6"]
+
+[farmer-krill]
+name = "Farmer Krill"
+type = "character"
+games = ["u6"]
+
+[isabella]
+name = "Isabella"
+type = "character"
+games = ["u6"]
+
+[thindle]
+name = "Thindle"
+type = "character"
+games = ["u6"]
+
+[tiberius]
+name = "Tiberius"
+type = "character"
+games = ["u6"]
+
+[loubet]
+name = "Loubet"
+type = "character"
+games = ["u6"]
+
+[nicodemus]
+name = "Nicodemus"
+type = "character"
+games = ["u6"]
+
+[fyodor]
+name = "Fyodor"
+type = "character"
+games = ["u6"]
+
+[charlotte-u6]
+name = "Charlotte"
+type = "character"
+games = ["u6"]
+
+[sinvraal-u6]
+name = "Sin'Vraal"
+type = "character"
+games = ["u6"]
+
+[tara]
+name = "Tara"
+type = "character"
+games = ["u6"]
+
+[draxinusom]
+name = "Draxinusom"
+type = "character"
+games = ["u6"]
+
+[ben]
+name = "Ben"
+type = "character"
+games = ["u6"]
+
+[leonna]
+name = "Leonna"
+type = "character"
+games = ["u6"]
+
+[sylaina]
+name = "Sylaina"
+type = "character"
+games = ["u6"]
+
+[gherick]
+name = "Gherick"
+type = "character"
+games = ["u6"]
+
+[lazeena]
+name = "Lazeena"
+type = "character"
+games = ["u6"]
+
+[taynith]
+name = "Taynith"
+type = "character"
+games = ["u6"]
+
+[daver]
+name = "Daver"
+type = "character"
+games = ["u6"]
+
+[pridgarm]
+name = "Pridgarm"
+type = "character"
+games = ["u6"]
+
+[michael]
+name = "Michael"
+type = "character"
+games = ["u6"]
+
+[smith-u6]
+name = "Smith"
+type = "character"
+games = ["u6"]
+
+[stelnar]
+name = "Stelnar"
+type = "character"
+games = ["u6"]
+
+[cullen]
+name = "Cullen"
+type = "character"
+games = ["u6"]
+
+[sandy]
+name = "Sandy"
+type = "character"
+games = ["u6"]
+
+[zeke]
+name = "Zeke"
+type = "character"
+games = ["u6"]
+
+[dorin]
+name = "Dorin"
+type = "character"
+games = ["u6"]
+
+[heftimus]
+name = "Heftimus"
+type = "character"
+games = ["u6"]
+
+[bolesh]
+name = "Bolesh"
+type = "character"
+games = ["u6"]
+
+[conor]
+name = "Conor"
+type = "character"
+games = ["u6"]
+
+[zellivan]
+name = "Zellivan"
+type = "character"
+games = ["u6"]
+
+[pushme-pullyu]
+name = "Pushme Pullyu"
+type = "character"
+aliases = ["Pushme"]
+games = ["u6"]
+
+[grison]
+name = "Grison"
+type = "character"
+games = ["u6"]
+
+[ybarra]
+name = "Ybarra"
+type = "character"
+games = ["u6"]
+
+[brandon]
+name = "Brandon"
+type = "character"
+games = ["u6"]
+
+[arty]
+name = "Arty"
+type = "character"
+games = ["u6"]
+
+[karina]
+name = "Karina"
+type = "character"
+games = ["u6"]
+
+[aurendir]
+name = "Aurendir"
+type = "character"
+games = ["u6"]
+
+[dale]
+name = "Dale"
+type = "character"
+games = ["u6"]
+
+[manrel]
+name = "Manrel"
+type = "character"
+games = ["u6"]
+
+[lyssandra]
+name = "Lyssandra"
+type = "character"
+games = ["u6"]
+
+[shubin]
+name = "Shubin"
+type = "character"
+games = ["u6"]
+
+[sherry]
+name = "Sherry"
+type = "character"
+games = ["u6"]
+
+[antonio]
+name = "Antonio"
+type = "character"
+games = ["u6"]
+
+[aganar]
+name = "Aganar"
+type = "character"
+games = ["u6"]
+
+[daros]
+name = "Daros"
+type = "character"
+games = ["u6"]
+
+[dunbar]
+name = "Dunbar"
+type = "character"
+games = ["u6"]
+
+[morchella]
+name = "Morchella"
+type = "character"
+games = ["u6"]
+
+[rudyom]
+name = "Rudyom"
+type = "character"
+games = ["u6"]
+
+[kenneth]
+name = "Kenneth"
+type = "character"
+games = ["u6"]
+
+[tholden]
+name = "Tholden"
+type = "character"
+games = ["u6"]
+
+[doris]
+name = "Doris"
+type = "character"
+games = ["u6"]
+
+[farmer-nash]
+name = "Farmer Nash"
+type = "character"
+games = ["u6"]
+
+[johann]
+name = "Johann"
+type = "character"
+games = ["u6"]
+
+[captain-fox]
+name = "Captain Fox"
+type = "character"
+aliases = ["Fox"]
+games = ["u6"]
+
+[eckhart]
+name = "Eckhart"
+type = "character"
+games = ["u6"]
+
+[caradon]
+name = "Caradon"
+type = "character"
+games = ["u6"]
+
+[faren]
+name = "Faren"
+type = "character"
+games = ["u6"]
+
+[amanda]
+name = "Amanda"
+type = "character"
+games = ["u6"]
+
+[enrik]
+name = "Enrik"
+type = "character"
+games = ["u6"]
+
+[shawn-u6]
+name = "Shawn"
+type = "character"
+games = ["u6"]
+
+[fentrissa]
+name = "Fentrissa"
+type = "character"
+games = ["u6"]
+
+[max-u6]
+name = "Max"
+type = "character"
+games = ["u6"]
+
+[jerris]
+name = "Jerris"
+type = "character"
+games = ["u6"]
+
+[james]
+name = "James"
+type = "character"
+games = ["u6"]
+
+[arvin]
+name = "Arvin"
+type = "character"
+games = ["u6"]
+
+[lenard]
+name = "Le'nard"
+type = "character"
+games = ["u6"]
+
+[immanuelle]
+name = "Immanuelle"
+type = "character"
+games = ["u6"]
+
+[mortude]
+name = "Mortude"
+type = "character"
+games = ["u6"]
+
+[gorn-u6]
+name = "Gorn"
+type = "character"
+games = ["u6"]
+
+[lynn]
+name = "Lynn"
+type = "character"
+games = ["u6"]
+
+[troy]
+name = "Troy"
+type = "character"
+games = ["u6"]
+
+[gertan]
+name = "Gertan"
+type = "character"
+games = ["u6"]
+
+[kador]
+name = "Kador"
+type = "character"
+games = ["u6"]
+
+[efram]
+name = "Efram"
+type = "character"
+games = ["u6"]
+
+[hendle]
+name = "Hendle"
+type = "character"
+games = ["u6"]
+
+[quenton]
+name = "Quenton"
+type = "character"
+games = ["u6"]
+
+[nan]
+name = "Nan"
+type = "character"
+games = ["u6"]
+
+[myles]
+name = "Myles"
+type = "character"
+games = ["u6"]
+
+[derydlus]
+name = "Derydlus"
+type = "character"
+games = ["u6"]
+
+[timothy]
+name = "Timothy"
+type = "character"
+games = ["u6"]
+
+[marta]
+name = "Marta"
+type = "character"
+games = ["u6"]
+
+[lawrence]
+name = "Lawrence"
+type = "character"
+games = ["u6"]
+
+[trebor]
+name = "Trebor"
+type = "character"
+games = ["u6"]
+
+[tessa]
+name = "Tessa"
+type = "character"
+games = ["u6"]
+
+[merideth]
+name = "Merideth"
+type = "character"
+games = ["u6"]
+
+[aaron]
+name = "Aaron"
+type = "character"
+games = ["u6"]
+
+[wilbur]
+name = "Wilbur"
+type = "character"
+games = ["u6"]
+
+[sinjen]
+name = "Sinjen"
+type = "character"
+games = ["u6"]
+
+[simon]
+name = "Simon"
+type = "character"
+games = ["u6"]
+
+[ubermon]
+name = "Ubermon"
+type = "character"
+games = ["u6"]
+
+[william]
+name = "William"
+type = "character"
+games = ["u6"]
+
+[linda-u6]
+name = "Linda"
+type = "character"
+games = ["u6"]
+
+[rufus]
+name = "Rufus"
+type = "character"
+games = ["u6"]
+
+[martin]
+name = "Martin"
+type = "character"
+games = ["u6"]
+
+[papa]
+name = "Papa"
+type = "character"
+games = ["u6"]
+
+[peyton]
+name = "Peyton"
+type = "character"
+games = ["u6"]
+
+[petroph]
+name = "Petroph"
+type = "character"
+games = ["u6"]
+
+[mama]
+name = "Mama"
+type = "character"
+games = ["u6"]
+
+[matt]
+name = "Matt"
+type = "character"
+games = ["u6"]
+
+[harold]
+name = "Harold"
+type = "character"
+games = ["u6"]
+
+[artegal]
+name = "Artegal"
+type = "character"
+games = ["u6"]
+
+[gilron]
+name = "Gilron"
+type = "character"
+games = ["u6"]

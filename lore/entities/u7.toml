@@ -1,0 +1,1188 @@
+# Ultima VII: every NPC that speaks, seeded by src/seed_entities.py.
+# All are `character`s scoped to their game. Curate by hand: reclassify places and
+# groups, merge people who appear in several games (list the games on one entity),
+# add aliases, and add the places and concepts the dialogue talks about.
+# Format: see core.toml.
+
+[caroline]
+name = "Caroline"
+type = "character"
+games = ["u7"]
+
+[catherine]
+name = "Catherine"
+type = "character"
+games = ["u7"]
+
+[owen]
+name = "Owen"
+type = "character"
+games = ["u7"]
+
+[elynor]
+name = "Elynor"
+type = "character"
+games = ["u7"]
+
+[owings]
+name = "Owings"
+type = "character"
+games = ["u7"]
+
+[quenton-u7]
+name = "Quenton"
+type = "character"
+games = ["u7"]
+
+[lasher-alias-the-unicorn]
+name = "Lasher (Alias The Unicorn)"
+type = "character"
+games = ["u7"]
+
+[feridwyn]
+name = "Feridwyn"
+type = "character"
+games = ["u7"]
+
+[sprellic]
+name = "Sprellic"
+type = "character"
+games = ["u7"]
+
+[forsythe]
+name = "Forsythe"
+type = "character"
+games = ["u7"]
+
+[caine]
+name = "Caine"
+type = "character"
+games = ["u7"]
+
+[finnigan]
+name = "Finnigan"
+type = "character"
+games = ["u7"]
+
+[lord-britishs-evil-twin]
+name = "Lord British's Evil Twin"
+type = "character"
+aliases = ["British's Evil Twin"]
+games = ["u7"]
+
+[morfin]
+name = "Morfin"
+type = "character"
+games = ["u7"]
+
+[molloy]
+name = "Molloy"
+type = "character"
+games = ["u7"]
+
+[danag]
+name = "Danag"
+type = "character"
+games = ["u7"]
+
+[gorn-u7]
+name = "Gorn"
+type = "character"
+games = ["u7"]
+
+[markham]
+name = "Markham"
+type = "character"
+games = ["u7"]
+
+[carrocio]
+name = "Carrocio"
+type = "character"
+games = ["u7"]
+
+[ophelia]
+name = "Ophelia"
+type = "character"
+games = ["u7"]
+
+[robin]
+name = "Robin"
+type = "character"
+games = ["u7"]
+
+[penumbra-u7]
+name = "Penumbra"
+type = "character"
+games = ["u7"]
+
+[patterson]
+name = "Patterson"
+type = "character"
+games = ["u7"]
+
+[nicodemus-u7]
+name = "Nicodemus"
+type = "character"
+games = ["u7"]
+
+[mandy]
+name = "Mandy"
+type = "character"
+games = ["u7"]
+
+[snaz]
+name = "Snaz"
+type = "character"
+games = ["u7"]
+
+[beverlea]
+name = "Beverlea"
+type = "character"
+games = ["u7"]
+
+[teregus]
+name = "Teregus"
+type = "character"
+games = ["u7"]
+
+[brion]
+name = "Brion"
+type = "character"
+games = ["u7"]
+
+[iskander]
+name = "Iskander"
+type = "character"
+games = ["u7"]
+
+[willy]
+name = "Willy"
+type = "character"
+games = ["u7"]
+
+[martingo-alias-the-sultan-of-spektran]
+name = "Martingo (Alias The Sultan Of Spektran)"
+type = "character"
+games = ["u7"]
+
+[rankin]
+name = "Rankin"
+type = "character"
+games = ["u7"]
+
+[mack]
+name = "Mack"
+type = "character"
+games = ["u7"]
+
+[sam]
+name = "Sam"
+type = "character"
+games = ["u7"]
+
+[joseph-u7]
+name = "Joseph"
+type = "character"
+games = ["u7"]
+
+[boris-u7]
+name = "Boris"
+type = "character"
+games = ["u7"]
+
+[trent]
+name = "Trent"
+type = "character"
+games = ["u7"]
+
+[weston]
+name = "Weston"
+type = "character"
+games = ["u7"]
+
+[horance-u7]
+name = "Horance"
+type = "character"
+games = ["u7"]
+
+[draxinusom-u7]
+name = "Draxinusom"
+type = "character"
+games = ["u7"]
+
+[sir-denton]
+name = "Sir Denton"
+type = "character"
+aliases = ["Denton"]
+games = ["u7"]
+
+[nelson]
+name = "Nelson"
+type = "character"
+games = ["u7"]
+
+[burnside]
+name = "Burnside"
+type = "character"
+games = ["u7"]
+
+[balayna]
+name = "Balayna"
+type = "character"
+games = ["u7"]
+
+[zelda]
+name = "Zelda"
+type = "character"
+games = ["u7"]
+
+[nastassia]
+name = "Nastassia"
+type = "character"
+games = ["u7"]
+
+[garritt]
+name = "Garritt"
+type = "character"
+games = ["u7"]
+
+[gladstone]
+name = "Gladstone"
+type = "character"
+games = ["u7"]
+
+[tobias]
+name = "Tobias"
+type = "character"
+games = ["u7"]
+
+[figg]
+name = "Figg"
+type = "character"
+games = ["u7"]
+
+[kliftin]
+name = "Kliftin"
+type = "character"
+games = ["u7"]
+
+[lord-john-paul]
+name = "Lord John-Paul"
+type = "character"
+aliases = ["John Paul"]
+games = ["u7"]
+
+[paulette]
+name = "Paulette"
+type = "character"
+games = ["u7"]
+
+[alagner]
+name = "Alagner"
+type = "character"
+games = ["u7"]
+
+[kessler]
+name = "Kessler"
+type = "character"
+games = ["u7"]
+
+[phearcy]
+name = "Phearcy"
+type = "character"
+games = ["u7"]
+
+[lady-tory]
+name = "Lady Tory"
+type = "character"
+aliases = ["Tory"]
+games = ["u7"]
+
+[cynthia]
+name = "Cynthia"
+type = "character"
+games = ["u7"]
+
+[james-u7]
+name = "James"
+type = "character"
+games = ["u7"]
+
+[constance]
+name = "Constance"
+type = "character"
+games = ["u7"]
+
+[sullivan]
+name = "Sullivan"
+type = "character"
+games = ["u7"]
+
+[de-snel]
+name = "De Snel"
+type = "character"
+games = ["u7"]
+
+[karl]
+name = "Karl"
+type = "character"
+games = ["u7"]
+
+[garok-al-mat]
+name = "Garok Al-Mat"
+type = "character"
+games = ["u7"]
+
+[rutherford]
+name = "Rutherford"
+type = "character"
+games = ["u7"]
+
+[raymundo]
+name = "Raymundo"
+type = "character"
+games = ["u7"]
+
+[reyna]
+name = "Reyna"
+type = "character"
+games = ["u7"]
+
+[jakher]
+name = "Jakher"
+type = "character"
+games = ["u7"]
+
+[candice]
+name = "Candice"
+type = "character"
+games = ["u7"]
+
+[leavell]
+name = "Leavell"
+type = "character"
+games = ["u7"]
+
+[camille]
+name = "Camille"
+type = "character"
+games = ["u7"]
+
+[brita]
+name = "Brita"
+type = "character"
+games = ["u7"]
+
+[mole-u7]
+name = "Mole"
+type = "character"
+games = ["u7"]
+
+[taylor]
+name = "Taylor"
+type = "character"
+games = ["u7"]
+
+[margareta]
+name = "Margareta"
+type = "character"
+games = ["u7"]
+
+[budo-u7]
+name = "Budo"
+type = "character"
+games = ["u7"]
+
+[greg]
+name = "Greg"
+type = "character"
+games = ["u7"]
+
+[daphne]
+name = "Daphne"
+type = "character"
+games = ["u7"]
+
+[kissme]
+name = "Kissme"
+type = "character"
+games = ["u7"]
+
+[yvella]
+name = "Yvella"
+type = "character"
+games = ["u7"]
+
+[lady-jehanne]
+name = "Lady Jehanne"
+type = "character"
+aliases = ["Jehanne"]
+games = ["u7"]
+
+[thurston]
+name = "Thurston"
+type = "character"
+games = ["u7"]
+
+[glenno]
+name = "Glenno"
+type = "character"
+games = ["u7"]
+
+[shandu-shanda-and-shando-the-three-headed-hydra]
+name = "Shandu, Shanda And Shando, The Three-Headed Hydra"
+type = "character"
+games = ["u7"]
+
+[sir-richter]
+name = "Sir Richter"
+type = "character"
+aliases = ["Richter"]
+games = ["u7"]
+
+[magenta]
+name = "Magenta"
+type = "character"
+games = ["u7"]
+
+[vokes]
+name = "Vokes"
+type = "character"
+games = ["u7"]
+
+[quan]
+name = "Quan"
+type = "character"
+games = ["u7"]
+
+[russell]
+name = "Russell"
+type = "character"
+games = ["u7"]
+
+[seara]
+name = "Seara"
+type = "character"
+games = ["u7"]
+
+[roberto]
+name = "Roberto"
+type = "character"
+games = ["u7"]
+
+[gordy]
+name = "Gordy"
+type = "character"
+games = ["u7"]
+
+[martine]
+name = "Martine"
+type = "character"
+games = ["u7"]
+
+[blacktooth]
+name = "Blacktooth"
+type = "character"
+games = ["u7"]
+
+[trellek]
+name = "Trellek"
+type = "character"
+games = ["u7"]
+
+[amanda-u7]
+name = "Amanda"
+type = "character"
+games = ["u7"]
+
+[zorn]
+name = "Zorn"
+type = "character"
+games = ["u7"]
+
+[auston]
+name = "Auston"
+type = "character"
+games = ["u7"]
+
+[murray-alias-papa]
+name = "Murray (Alias Papa)"
+type = "character"
+games = ["u7"]
+
+[forbrak]
+name = "Forbrak"
+type = "character"
+games = ["u7"]
+
+[naana]
+name = "Naana"
+type = "character"
+games = ["u7"]
+
+[sean]
+name = "Sean"
+type = "character"
+games = ["u7"]
+
+[csil]
+name = "Csil"
+type = "character"
+games = ["u7"]
+
+[elad-u7]
+name = "Elad"
+type = "character"
+games = ["u7"]
+
+[anton]
+name = "Anton"
+type = "character"
+games = ["u7"]
+
+[syria]
+name = "Syria"
+type = "character"
+games = ["u7"]
+
+[gordon]
+name = "Gordon"
+type = "character"
+games = ["u7"]
+
+[sherry-u7]
+name = "Sherry"
+type = "character"
+games = ["u7"]
+
+[cubolt]
+name = "Cubolt"
+type = "character"
+games = ["u7"]
+
+[coop]
+name = "Coop"
+type = "character"
+games = ["u7"]
+
+[ferryman]
+name = "Ferryman"
+type = "character"
+games = ["u7"]
+
+[miranda]
+name = "Miranda"
+type = "character"
+games = ["u7"]
+
+[gargan]
+name = "Gargan"
+type = "character"
+games = ["u7"]
+
+[klog]
+name = "Klog"
+type = "character"
+games = ["u7"]
+
+[fenn]
+name = "Fenn"
+type = "character"
+games = ["u7"]
+
+[jergi]
+name = "Jergi"
+type = "character"
+games = ["u7"]
+
+[brownie]
+name = "Brownie"
+type = "character"
+games = ["u7"]
+
+[effram]
+name = "Effram"
+type = "character"
+games = ["u7"]
+
+[de-maria]
+name = "De Maria"
+type = "character"
+games = ["u7"]
+
+[rudyom-u7]
+name = "Rudyom"
+type = "character"
+games = ["u7"]
+
+[henry]
+name = "Henry"
+type = "character"
+games = ["u7"]
+
+[millie]
+name = "Millie"
+type = "character"
+games = ["u7"]
+
+[salamon]
+name = "Salamon"
+type = "character"
+games = ["u7"]
+
+[xanthia]
+name = "Xanthia"
+type = "character"
+games = ["u7"]
+
+[karenna]
+name = "Karenna"
+type = "character"
+games = ["u7"]
+
+[tolemac]
+name = "Tolemac"
+type = "character"
+games = ["u7"]
+
+[ian]
+name = "Ian"
+type = "character"
+games = ["u7"]
+
+[lord-heather]
+name = "Lord Heather"
+type = "character"
+aliases = ["Heather"]
+games = ["u7"]
+
+[smith-u7]
+name = "Smith"
+type = "character"
+games = ["u7"]
+
+[clint]
+name = "Clint"
+type = "character"
+games = ["u7"]
+
+[liana]
+name = "Liana"
+type = "character"
+games = ["u7"]
+
+[gregor]
+name = "Gregor"
+type = "character"
+games = ["u7"]
+
+[gaye]
+name = "Gaye"
+type = "character"
+games = ["u7"]
+
+[quaeven]
+name = "Quaeven"
+type = "character"
+games = ["u7"]
+
+[yongi]
+name = "Yongi"
+type = "character"
+games = ["u7"]
+
+[andrew]
+name = "Andrew"
+type = "character"
+games = ["u7"]
+
+[addom]
+name = "Addom"
+type = "character"
+games = ["u7"]
+
+[charles]
+name = "Charles"
+type = "character"
+games = ["u7"]
+
+[grod]
+name = "Grod"
+type = "character"
+games = ["u7"]
+
+[kelly]
+name = "Kelly"
+type = "character"
+games = ["u7"]
+
+[frank-the-fox]
+name = "Frank The Fox"
+type = "character"
+games = ["u7"]
+
+[wayne]
+name = "Wayne"
+type = "character"
+games = ["u7"]
+
+[william-u7]
+name = "William"
+type = "character"
+games = ["u7"]
+
+[aimi]
+name = "Aimi"
+type = "character"
+games = ["u7"]
+
+[kreg]
+name = "Kreg"
+type = "character"
+games = ["u7"]
+
+[merrick]
+name = "Merrick"
+type = "character"
+games = ["u7"]
+
+[timmons]
+name = "Timmons"
+type = "character"
+games = ["u7"]
+
+[komor]
+name = "Komor"
+type = "character"
+games = ["u7"]
+
+[betra]
+name = "Betra"
+type = "character"
+games = ["u7"]
+
+[petre]
+name = "Petre"
+type = "character"
+games = ["u7"]
+
+[ben-u7]
+name = "Ben"
+type = "character"
+games = ["u7"]
+
+[sintag]
+name = "Sintag"
+type = "character"
+games = ["u7"]
+
+[penni]
+name = "Penni"
+type = "character"
+games = ["u7"]
+
+[grayson]
+name = "Grayson"
+type = "character"
+games = ["u7"]
+
+[alina]
+name = "Alina"
+type = "character"
+games = ["u7"]
+
+[lucy]
+name = "Lucy"
+type = "character"
+games = ["u7"]
+
+[diane-u7]
+name = "Diane"
+type = "character"
+games = ["u7"]
+
+[lady-leigh]
+name = "Lady Leigh"
+type = "character"
+aliases = ["Leigh"]
+games = ["u7"]
+
+[inwisloklem]
+name = "Inwisloklem"
+type = "character"
+games = ["u7"]
+
+[eldroth]
+name = "Eldroth"
+type = "character"
+games = ["u7"]
+
+[sir-pendaran]
+name = "Sir Pendaran"
+type = "character"
+aliases = ["Pendaran"]
+games = ["u7"]
+
+[gilberto]
+name = "Gilberto"
+type = "character"
+games = ["u7"]
+
+[jesse]
+name = "Jesse"
+type = "character"
+games = ["u7"]
+
+[cador]
+name = "Cador"
+type = "character"
+games = ["u7"]
+
+[tiery]
+name = "Tiery"
+type = "character"
+games = ["u7"]
+
+[mikos]
+name = "Mikos"
+type = "character"
+games = ["u7"]
+
+[eiko]
+name = "Eiko"
+type = "character"
+games = ["u7"]
+
+[judith]
+name = "Judith"
+type = "character"
+games = ["u7"]
+
+[lap-lem]
+name = "Lap-Lem"
+type = "character"
+games = ["u7"]
+
+[saralek]
+name = "Saralek"
+type = "character"
+games = ["u7"]
+
+[zaksam]
+name = "Zaksam"
+type = "character"
+games = ["u7"]
+
+[jeanette]
+name = "Jeanette"
+type = "character"
+games = ["u7"]
+
+[bradman]
+name = "Bradman"
+type = "character"
+games = ["u7"]
+
+[thad]
+name = "Thad"
+type = "character"
+games = ["u7"]
+
+[nell]
+name = "Nell"
+type = "character"
+games = ["u7"]
+
+[apollonia]
+name = "Apollonia"
+type = "character"
+games = ["u7"]
+
+[drel]
+name = "D'rel"
+type = "character"
+games = ["u7"]
+
+[sir-jordan]
+name = "Sir Jordan"
+type = "character"
+aliases = ["Jordan"]
+games = ["u7"]
+
+[carlyn]
+name = "Carlyn"
+type = "character"
+games = ["u7"]
+
+[cosmo]
+name = "Cosmo"
+type = "character"
+games = ["u7"]
+
+[tavenor]
+name = "Tavenor"
+type = "character"
+games = ["u7"]
+
+[goth]
+name = "Goth"
+type = "character"
+games = ["u7"]
+
+[perrin]
+name = "Perrin"
+type = "character"
+games = ["u7"]
+
+[sarpling]
+name = "Sarpling"
+type = "character"
+games = ["u7"]
+
+[polly]
+name = "Polly"
+type = "character"
+games = ["u7"]
+
+[blorn]
+name = "Blorn"
+type = "character"
+games = ["u7"]
+
+[mara]
+name = "Mara"
+type = "character"
+games = ["u7"]
+
+[zella]
+name = "Zella"
+type = "character"
+games = ["u7"]
+
+[cairbre]
+name = "Cairbre"
+type = "character"
+games = ["u7"]
+
+[kallibrus]
+name = "Kallibrus"
+type = "character"
+games = ["u7"]
+
+[dell]
+name = "Dell"
+type = "character"
+games = ["u7"]
+
+[stuart]
+name = "Stuart"
+type = "character"
+games = ["u7"]
+
+[neno]
+name = "Neno"
+type = "character"
+games = ["u7"]
+
+[inmanilem]
+name = "Inmanilem"
+type = "character"
+games = ["u7"]
+
+[menion]
+name = "Menion"
+type = "character"
+games = ["u7"]
+
+[rowena]
+name = "Rowena"
+type = "character"
+games = ["u7"]
+
+[sir-horffe]
+name = "Sir Horffe"
+type = "character"
+aliases = ["Horffe"]
+games = ["u7"]
+
+[johnson]
+name = "Johnson"
+type = "character"
+games = ["u7"]
+
+[fred]
+name = "Fred"
+type = "character"
+games = ["u7"]
+
+[bennie]
+name = "Bennie"
+type = "character"
+games = ["u7"]
+
+[denby]
+name = "Denby"
+type = "character"
+games = ["u7"]
+
+[wislem]
+name = "Wislem"
+type = "character"
+games = ["u7"]
+
+[myrtle-alias-mama]
+name = "Myrtle (Alias Mama)"
+type = "character"
+games = ["u7"]
+
+[chad]
+name = "Chad"
+type = "character"
+games = ["u7"]
+
+[sasha-u7]
+name = "Sasha"
+type = "character"
+games = ["u7"]
+
+[shrine-of-love]
+name = "Shrine Of Love"
+type = "character"
+games = ["u7"]
+
+[shrine-of-truth]
+name = "Shrine Of Truth"
+type = "character"
+games = ["u7"]
+
+[sir-jeff]
+name = "Sir Jeff"
+type = "character"
+aliases = ["Jeff"]
+games = ["u7"]
+
+[shrine-of-courage]
+name = "Shrine Of Courage"
+type = "character"
+games = ["u7"]
+
+[rayburt]
+name = "Rayburt"
+type = "character"
+games = ["u7"]
+
+[iriale-silvermist]
+name = "Iriale Silvermist"
+type = "character"
+games = ["u7"]
+
+[max-u7]
+name = "Max"
+type = "character"
+games = ["u7"]
+
+[ellen]
+name = "Ellen"
+type = "character"
+games = ["u7"]
+
+[inforlem]
+name = "Inforlem"
+type = "character"
+games = ["u7"]
+
+[zinaida]
+name = "Zinaida"
+type = "character"
+games = ["u7"]
+
+[paul-u7]
+name = "Paul"
+type = "character"
+games = ["u7"]
+
+[chantu]
+name = "Chantu"
+type = "character"
+games = ["u7"]
+
+[morz]
+name = "Morz"
+type = "character"
+games = ["u7"]
+
+[jillian]
+name = "Jillian"
+type = "character"
+games = ["u7"]
+
+[nicholas]
+name = "Nicholas"
+type = "character"
+games = ["u7"]
+
+[pamela]
+name = "Pamela"
+type = "character"
+games = ["u7"]
+
+[gharl]
+name = "Gharl"
+type = "character"
+games = ["u7"]
+
+[kristy]
+name = "Kristy"
+type = "character"
+games = ["u7"]
+
+[emps-various]
+name = "Emps, Various"
+type = "character"
+aliases = ["Emps"]
+games = ["u7"]
+
+[silamo]
+name = "Silamo"
+type = "character"
+games = ["u7"]
+
+[runeb]
+name = "Runeb"
+type = "character"
+games = ["u7"]
+
+[fodus]
+name = "Fodus"
+type = "character"
+games = ["u7"]
+
+[markus]
+name = "Markus"
+type = "character"
+games = ["u7"]
+
+[dark-core-of-exodus]
+name = "Dark Core Of Exodus"
+type = "character"
+games = ["u7"]
+
+[trinsic-guard]
+name = "Trinsic Guard"
+type = "character"
+games = ["u7"]
+
+[palace-guard]
+name = "Palace Guard"
+type = "character"
+games = ["u7"]
+
+[meryl]
+name = "Meryl"
+type = "character"
+games = ["u7"]
+
+[dustin]
+name = "Dustin"
+type = "character"
+games = ["u7"]

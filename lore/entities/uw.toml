@@ -1,0 +1,644 @@
+# Ultima Underworld I and II: every NPC that speaks, seeded by src/seed_entities.py.
+# All are `character`s scoped to their game. Curate by hand: reclassify places and
+# groups, merge people who appear in several games (list the games on one entity),
+# add aliases, and add the places and concepts the dialogue talks about.
+# Format: see core.toml.
+
+[dorna-ironfist]
+name = "Dorna Ironfist"
+type = "character"
+aliases = ["Dorna"]
+games = ["uw1"]
+
+[shanklick]
+name = "Shanklick"
+type = "character"
+games = ["uw1"]
+
+[shak]
+name = "Shak"
+type = "character"
+games = ["uw1"]
+
+[feznor]
+name = "Feznor"
+type = "character"
+games = ["uw1"]
+
+[goldthirst]
+name = "Goldthirst"
+type = "character"
+games = ["uw1"]
+
+[trisch]
+name = "Trisch"
+type = "character"
+games = ["uw1"]
+
+[biden]
+name = "Biden"
+type = "character"
+games = ["uw1"]
+
+[oradinar]
+name = "Oradinar"
+type = "character"
+games = ["uw1"]
+
+[anjor]
+name = "Anjor"
+type = "character"
+games = ["uw1"]
+
+[vernix]
+name = "Vernix"
+type = "character"
+games = ["uw1"]
+
+[morlock]
+name = "Morlock"
+type = "character"
+games = ["uw1"]
+
+[garamon]
+name = "Garamon"
+type = "character"
+games = ["uw1"]
+
+[bragit]
+name = "Bragit"
+type = "character"
+games = ["uw1"]
+
+[linnet]
+name = "Linnet"
+type = "character"
+games = ["uw1"]
+
+[judy]
+name = "Judy"
+type = "character"
+games = ["uw1"]
+
+[gulik]
+name = "Gulik"
+type = "character"
+games = ["uw1"]
+
+[doris-uw1]
+name = "Doris"
+type = "character"
+games = ["uw1"]
+
+[kyle]
+name = "Kyle"
+type = "character"
+games = ["uw1"]
+
+[cecil]
+name = "Cecil"
+type = "character"
+games = ["uw1"]
+
+[meredith]
+name = "Meredith"
+type = "character"
+games = ["uw1"]
+
+[dr-owl]
+name = "Dr. Owl"
+type = "character"
+aliases = ["Owl", "Dr Owl"]
+games = ["uw1"]
+
+[kallistan]
+name = "Kallistan"
+type = "character"
+games = ["uw1"]
+
+[illomo]
+name = "Illomo"
+type = "character"
+games = ["uw1"]
+
+[ironwit]
+name = "Ironwit"
+type = "character"
+games = ["uw1"]
+
+[carasso]
+name = "Carasso"
+type = "character"
+games = ["uw1"]
+
+[dantes]
+name = "Dantes"
+type = "character"
+games = ["uw1"]
+
+[hagbard]
+name = "Hagbard"
+type = "character"
+games = ["uw1"]
+
+[eyesnack]
+name = "Eyesnack"
+type = "character"
+games = ["uw1"]
+
+[ketchaval]
+name = "Ketchaval"
+type = "character"
+games = ["uw1"]
+
+[ranthru]
+name = "Ranthru"
+type = "character"
+games = ["uw1"]
+
+[ishtass]
+name = "Ishtass"
+type = "character"
+games = ["uw1"]
+
+[dominus]
+name = "Dominus"
+type = "character"
+games = ["uw1"]
+
+[shenilor]
+name = "Shenilor"
+type = "character"
+games = ["uw1"]
+
+[marrowsuck]
+name = "Marrowsuck"
+type = "character"
+games = ["uw1"]
+
+[hewstone]
+name = "Hewstone"
+type = "character"
+games = ["uw1"]
+
+[griffle]
+name = "Griffle"
+type = "character"
+games = ["uw1"]
+
+[celaven]
+name = "Celaven"
+type = "character"
+games = ["uw1"]
+
+[kneenibble]
+name = "Kneenibble"
+type = "character"
+games = ["uw1"]
+
+[zak]
+name = "Zak"
+type = "character"
+games = ["uw1"]
+
+[naruto]
+name = "Naruto"
+type = "character"
+games = ["uw1"]
+
+[corby]
+name = "Corby"
+type = "character"
+games = ["uw1"]
+
+[cardon]
+name = "Cardon"
+type = "character"
+games = ["uw1"]
+
+[sseetharee]
+name = "Sseetharee"
+type = "character"
+games = ["uw1"]
+
+[smonden]
+name = "Smonden"
+type = "character"
+games = ["uw1"]
+
+[lanugo]
+name = "Lanugo"
+type = "character"
+games = ["uw1"]
+
+[derek]
+name = "Derek"
+type = "character"
+games = ["uw1"]
+
+[bolinard]
+name = "Bolinard"
+type = "character"
+games = ["uw1"]
+
+[gralwart]
+name = "Gralwart"
+type = "character"
+games = ["uw1"]
+
+[gurstang]
+name = "Gurstang"
+type = "character"
+games = ["uw1"]
+
+[brawnclan]
+name = "Brawnclan"
+type = "character"
+games = ["uw1"]
+
+[louvnon]
+name = "Louvnon"
+type = "character"
+games = ["uw1"]
+
+[sethar-strongarm]
+name = "Sethar Strongarm"
+type = "character"
+aliases = ["Sethar"]
+games = ["uw1"]
+
+[nilpont]
+name = "Nilpont"
+type = "character"
+games = ["uw1"]
+
+[lakshi-longtooth]
+name = "Lakshi Longtooth"
+type = "character"
+games = ["uw1"]
+
+[bronus]
+name = "Bronus"
+type = "character"
+games = ["uw1"]
+
+[rawstag]
+name = "Rawstag"
+type = "character"
+games = ["uw1"]
+
+[folina]
+name = "Folina"
+type = "character"
+games = ["uw1"]
+
+[jaacar]
+name = "Jaacar"
+type = "character"
+games = ["uw1"]
+
+[delanrey]
+name = "Delanrey"
+type = "character"
+games = ["uw1"]
+
+[fintor]
+name = "Fintor"
+type = "character"
+games = ["uw1"]
+
+[fyrgen]
+name = "Fyrgen"
+type = "character"
+games = ["uw1"]
+
+[thorlson]
+name = "Thorlson"
+type = "character"
+games = ["uw1"]
+
+[tyball]
+name = "Tyball"
+type = "character"
+games = ["uw1"]
+
+[rodrick]
+name = "Rodrick"
+type = "character"
+games = ["uw1"]
+
+[issleek]
+name = "Iss'leek"
+type = "character"
+games = ["uw1"]
+
+[retichall]
+name = "Retichall"
+type = "character"
+games = ["uw1"]
+
+[steeltoe]
+name = "Steeltoe"
+type = "character"
+games = ["uw1"]
+
+[drog]
+name = "Drog"
+type = "character"
+games = ["uw1"]
+
+[altara]
+name = "Altara"
+type = "character"
+games = ["uw2"]
+
+[mokpo]
+name = "Mokpo"
+type = "character"
+games = ["uw2"]
+
+[blog]
+name = "Blog"
+type = "character"
+games = ["uw2"]
+
+[nanna]
+name = "Nanna"
+type = "character"
+games = ["uw2"]
+
+[zoranthus]
+name = "Zoranthus"
+type = "character"
+games = ["uw2"]
+
+[merzan]
+name = "Merzan"
+type = "character"
+games = ["uw2"]
+
+[lobar]
+name = "Lobar"
+type = "character"
+games = ["uw2"]
+
+[charles-uw2]
+name = "Charles"
+type = "character"
+games = ["uw2"]
+
+[fissif]
+name = "Fissif"
+type = "character"
+games = ["uw2"]
+
+[nelson-uw2]
+name = "Nelson"
+type = "character"
+games = ["uw2"]
+
+[mystell]
+name = "Mystell"
+type = "character"
+games = ["uw2"]
+
+[elster]
+name = "Elster"
+type = "character"
+games = ["uw2"]
+
+[miranda-uw2]
+name = "Miranda"
+type = "character"
+games = ["uw2"]
+
+[felix]
+name = "Felix"
+type = "character"
+games = ["uw2"]
+
+[syria-uw2]
+name = "Syria"
+type = "character"
+games = ["uw2"]
+
+[borne]
+name = "Borne"
+type = "character"
+games = ["uw2"]
+
+[patterson-uw2]
+name = "Patterson"
+type = "character"
+games = ["uw2"]
+
+[bishop]
+name = "Bishop"
+type = "character"
+games = ["uw2"]
+
+[krilner]
+name = "Krilner"
+type = "character"
+games = ["uw2"]
+
+[lady-tory-uw2]
+name = "Lady Tory"
+type = "character"
+aliases = ["Tory"]
+games = ["uw2"]
+
+[nell-uw2]
+name = "Nell"
+type = "character"
+games = ["uw2"]
+
+[zogith]
+name = "Zogith"
+type = "character"
+games = ["uw2"]
+
+[ogri]
+name = "Ogri"
+type = "character"
+games = ["uw2"]
+
+[mors-gotha]
+name = "Mors Gotha"
+type = "character"
+aliases = ["Mors"]
+games = ["uw2"]
+
+[helena]
+name = "Helena"
+type = "character"
+games = ["uw2"]
+
+[feridwyn-uw2]
+name = "Feridwyn"
+type = "character"
+games = ["uw2"]
+
+[jospur]
+name = "Jospur"
+type = "character"
+games = ["uw2"]
+
+[beatrice]
+name = "Beatrice"
+type = "character"
+games = ["uw2"]
+
+[dorstag]
+name = "Dorstag"
+type = "character"
+games = ["uw2"]
+
+[zaria]
+name = "Zaria"
+type = "character"
+games = ["uw2"]
+
+[garg]
+name = "Garg"
+type = "character"
+games = ["uw2"]
+
+[silanus]
+name = "Silanus"
+type = "character"
+games = ["uw2"]
+
+[janar]
+name = "Janar"
+type = "character"
+games = ["uw2"]
+
+[bliy-skup-ductosnore]
+name = "Bliy Skup Ductosnore"
+type = "character"
+games = ["uw2"]
+
+[praecor-loth]
+name = "Praecor Loth"
+type = "character"
+aliases = ["Loth"]
+games = ["uw2"]
+
+[kintara]
+name = "Kintara"
+type = "character"
+games = ["uw2"]
+
+[lord-thibris]
+name = "Lord Thibris"
+type = "character"
+aliases = ["Thibris"]
+games = ["uw2"]
+
+[morphius]
+name = "Morphius"
+type = "character"
+games = ["uw2"]
+
+[blackie]
+name = "Blackie"
+type = "character"
+games = ["uw2"]
+
+[rogwump]
+name = "Rogwump"
+type = "character"
+games = ["uw2"]
+
+[relk]
+name = "Relk"
+type = "character"
+games = ["uw2"]
+
+[trystero]
+name = "Trystero"
+type = "character"
+games = ["uw2"]
+
+[freemis]
+name = "Freemis"
+type = "character"
+games = ["uw2"]
+
+[lethe]
+name = "Lethe"
+type = "character"
+games = ["uw2"]
+
+[milenus]
+name = "Milenus"
+type = "character"
+games = ["uw2"]
+
+[lord-umbria]
+name = "Lord Umbria"
+type = "character"
+aliases = ["Umbria"]
+games = ["uw2"]
+
+[josie]
+name = "Josie"
+type = "character"
+games = ["uw2"]
+
+[bishay]
+name = "Bishay"
+type = "character"
+games = ["uw2"]
+
+[molloy-uw2]
+name = "Molloy"
+type = "character"
+games = ["uw2"]
+
+[aron]
+name = "Aron"
+type = "character"
+games = ["uw2"]
+
+[vorz-ductosnore]
+name = "Vorz Ductosnore"
+type = "character"
+aliases = ["Vorz"]
+games = ["uw2"]
+
+[chirl]
+name = "Chirl"
+type = "character"
+games = ["uw2"]
+
+[the-dripper]
+name = "The Dripper"
+type = "character"
+games = ["uw2"]
+
+[prinx]
+name = "Prinx"
+type = "character"
+games = ["uw2"]
+
+[rawstag-uw2]
+name = "Rawstag"
+type = "character"
+games = ["uw2"]
+
+[jerry-the-rat]
+name = "Jerry the Rat"
+type = "character"
+games = ["uw2"]
+
+[reef]
+name = "Reef"
+type = "character"
+games = ["uw2"]
+
+[marcus-uw2]
+name = "Marcus"
+type = "character"
+games = ["uw2"]

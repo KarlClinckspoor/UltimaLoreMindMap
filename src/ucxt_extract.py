@@ -122,8 +122,16 @@ def main() -> None:
         blocks = convert_function(lines)
         if not blocks:
             continue
+        if npc not in names and npc >= 256:
+            # Functions 0x500+ are mostly not NPCs (book dispatchers, cutscenes, debug code).
+            # Keep only those that hold a topic conversation (trial witnesses, mirror spirits).
+            if not any(t for t, _ in blocks):
+                continue
+            label = f"Usecode {0x400 + npc:#05x}"
+        else:
+            label = names.get(npc, f"NPC {npc}")
         n_npc += 1
-        parts.append(f"### {names.get(npc, f'NPC {npc}')}\n")
+        parts.append(f"### {label}\n")
         for topic, boxes in blocks:
             n_blocks += 1
             body = "\n".join(boxes)

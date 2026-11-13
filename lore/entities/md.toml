@@ -1,0 +1,333 @@
+# Martian Dreams: every NPC that speaks, seeded by src/seed_entities.py.
+# All are `character`s scoped to their game. Curate by hand: reclassify places and
+# groups, merge people who appear in several games (list the games on one entity),
+# add aliases, and add the places and concepts the dialogue talks about.
+# Format: see core.toml.
+
+[segal]
+name = "Segal"
+type = "character"
+games = ["md"]
+
+[tesla]
+name = "Tesla"
+type = "character"
+games = ["md"]
+
+[dibbs]
+name = "Dibbs"
+type = "character"
+games = ["md"]
+
+[cooter]
+name = "Cooter"
+type = "character"
+games = ["md"]
+
+[lowell]
+name = "Lowell"
+type = "character"
+games = ["md"]
+
+[roosevelt]
+name = "Roosevelt"
+type = "character"
+games = ["md"]
+
+[chsheket]
+name = "Chsheket"
+type = "character"
+games = ["md"]
+
+[spector-md]
+name = "Spector"
+type = "character"
+games = ["md"]
+
+[prektesh]
+name = "Prektesh"
+type = "character"
+games = ["md"]
+
+[edison]
+name = "Edison"
+type = "character"
+games = ["md"]
+
+[lenin]
+name = "Lenin"
+type = "character"
+games = ["md"]
+
+[hearst]
+name = "Hearst"
+type = "character"
+games = ["md"]
+
+[calamity-jane]
+name = "Calamity Jane"
+type = "character"
+aliases = ["Calamity"]
+games = ["md"]
+
+[tekapesh]
+name = "Tekapesh"
+type = "character"
+games = ["md"]
+
+[marcus]
+name = "Marcus"
+type = "character"
+games = ["md"]
+
+[sherman]
+name = "Sherman"
+type = "character"
+games = ["md"]
+
+[peary]
+name = "Peary"
+type = "character"
+games = ["md"]
+
+[nellie-bly]
+name = "Nellie Bly"
+type = "character"
+aliases = ["Nellie"]
+games = ["md"]
+
+[carver]
+name = "Carver"
+type = "character"
+games = ["md"]
+
+[carnegie]
+name = "Carnegie"
+type = "character"
+games = ["md"]
+
+[buffalo-bill]
+name = "Buffalo Bill"
+type = "character"
+aliases = ["Buffalo"]
+games = ["md"]
+
+[rasputin]
+name = "Rasputin"
+type = "character"
+games = ["md"]
+
+[nathaniel]
+name = "Nathaniel"
+type = "character"
+games = ["md"]
+
+[melies]
+name = "Melies"
+type = "character"
+games = ["md"]
+
+[curie]
+name = "Curie"
+type = "character"
+games = ["md"]
+
+[bernhardt]
+name = "Bernhardt"
+type = "character"
+games = ["md"]
+
+[clemens]
+name = "Clemens"
+type = "character"
+games = ["md"]
+
+[goldman]
+name = "Goldman"
+type = "character"
+games = ["md"]
+
+[trippet]
+name = "Trippet"
+type = "character"
+games = ["md"]
+
+[tiffany]
+name = "Tiffany"
+type = "character"
+games = ["md"]
+
+[chaktsaf]
+name = "Chaktsaf"
+type = "character"
+games = ["md"]
+
+[pashesh]
+name = "Pashesh"
+type = "character"
+games = ["md"]
+
+[freud]
+name = "Freud"
+type = "character"
+games = ["md"]
+
+[yellin]
+name = "Yellin"
+type = "character"
+games = ["md"]
+
+[faulinei]
+name = "Faulinei"
+type = "character"
+games = ["md"]
+
+[bikchiz]
+name = "Bikchiz"
+type = "character"
+games = ["md"]
+
+[cheshef]
+name = "Cheshef"
+type = "character"
+games = ["md"]
+
+[astaroth]
+name = "Astaroth"
+type = "character"
+games = ["md"]
+
+[earp]
+name = "Earp"
+type = "character"
+games = ["md"]
+
+[legrande]
+name = "Legrande"
+type = "character"
+games = ["md"]
+
+[smith-md]
+name = "Smith"
+type = "character"
+games = ["md"]
+
+[plashef]
+name = "Plashef"
+type = "character"
+games = ["md"]
+
+[nosfentor]
+name = "Nosfentor"
+type = "character"
+games = ["md"]
+
+[garrett]
+name = "Garrett"
+type = "character"
+games = ["md"]
+
+[xichak]
+name = "Xichak"
+type = "character"
+games = ["md"]
+
+[shartek]
+name = "Shartek"
+type = "character"
+games = ["md"]
+
+[raxachk]
+name = "Raxachk"
+type = "character"
+games = ["md"]
+
+[xaktsesh]
+name = "Xaktsesh"
+type = "character"
+games = ["md"]
+
+[fazek]
+name = "Fazek"
+type = "character"
+games = ["md"]
+
+[sisik]
+name = "Sisik"
+type = "character"
+games = ["md"]
+
+[duprey]
+name = "Duprey"
+type = "character"
+games = ["md"]
+
+[tarpch]
+name = "Tarpch"
+type = "character"
+games = ["md"]
+
+[stoker]
+name = "Stoker"
+type = "character"
+games = ["md"]
+
+[pukchep]
+name = "Pukchep"
+type = "character"
+games = ["md"]
+
+[marshall]
+name = "Marshall"
+type = "character"
+games = ["md"]
+
+[diver]
+name = "Diver"
+type = "character"
+games = ["md"]
+
+[gordo]
+name = "Gordo"
+type = "character"
+games = ["md"]
+
+[clanton]
+name = "Clanton"
+type = "character"
+games = ["md"]
+
+[maurice]
+name = "Maurice"
+type = "character"
+games = ["md"]
+
+[fenton]
+name = "Fenton"
+type = "character"
+games = ["md"]
+
+[jean]
+name = "Jean"
+type = "character"
+games = ["md"]
+
+[ironbabe]
+name = "Ironbabe"
+type = "character"
+games = ["md"]
+
+[basichk]
+name = "Basichk"
+type = "character"
+games = ["md"]
+
+[coker]
+name = "Coker"
+type = "character"
+games = ["md"]
+
+[shikach]
+name = "Shikach"
+type = "character"
+games = ["md"]

@@ -51,8 +51,12 @@ What's in it: 4,058 passages from 18 sources, of which 2,830 mention at least on
   as "NPC n"). U7's copy is a cross-check only: 85-87% of sentences match Notable Ultima.
   Gotcha: ucxt's `-o` flag crashes (use-after-free in `main()`, Windows build and git head);
   redirect stdout instead, and write to a Linux path under WSL, as /mnt/c is very slow.
-- **Next**: tag rates are low where there are no entities yet (U6 24%, SE 16%, MD 9%, UW1
-  21%). Add `lore/entities/u6.toml`, `se.toml`, `md.toml`, `uw.toml`.
+- **Entities seeded** for U4, U5, U6, U7, SI, SE, MD, UW (`src/seed_entities.py`, one-shot): every
+  speaking NPC becomes a `character` scoped to its game; roles (Guard) and ordinary words (Water)
+  are skipped. 1,053 new entities, ~180 of them never mentioned in text. Tag rates are now
+  90%+ for dialogue, but most of that is the speaker tag. **Next**: curate (places, groups,
+  merge the same person across games) and add places and concepts the dialogue talks about.
+  Codex U6/SE/MD town headings are a ready list of places.
 
 ## Rules for adding anything
 

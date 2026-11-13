@@ -1,0 +1,335 @@
+# Savage Empire: every NPC that speaks, seeded by src/seed_entities.py.
+# All are `character`s scoped to their game. Curate by hand: reclassify places and
+# groups, merge people who appear in several games (list the games on one entity),
+# add aliases, and add the places and concepts the dialogue talks about.
+# Format: see core.toml.
+
+[rafkin]
+name = "Rafkin"
+type = "character"
+games = ["se"]
+
+[jimmy-se]
+name = "Jimmy"
+type = "character"
+games = ["se"]
+
+[aiela]
+name = "Aiela"
+type = "character"
+games = ["se"]
+
+[chafblum]
+name = "Chafblum"
+type = "character"
+games = ["se"]
+
+[spector]
+name = "Spector"
+type = "character"
+games = ["se"]
+
+[balakai]
+name = "Balakai"
+type = "character"
+games = ["se"]
+
+[wamap]
+name = "Wamap"
+type = "character"
+games = ["se"]
+
+[zipactriotl]
+name = "Zipactriotl"
+type = "character"
+games = ["se"]
+
+[oaxtepac]
+name = "Oaxtepac"
+type = "character"
+games = ["se"]
+
+[intanya]
+name = "Intanya"
+type = "character"
+games = ["se"]
+
+[urali]
+name = "Urali"
+type = "group"
+games = ["se"]
+
+[aloron]
+name = "Aloron"
+type = "character"
+games = ["se"]
+
+[sysskarr]
+name = "Sysskarr"
+type = "character"
+games = ["se"]
+
+[moctapotl]
+name = "Moctapotl"
+type = "character"
+games = ["se"]
+
+[sahree]
+name = "Sahree"
+type = "character"
+games = ["se"]
+
+[katalkotl]
+name = "Katalkotl"
+type = "character"
+games = ["se"]
+
+[apaton]
+name = "Apaton"
+type = "character"
+games = ["se"]
+
+[yunapotli]
+name = "Yunapotli"
+type = "character"
+games = ["se"]
+
+[tristia]
+name = "Tristia"
+type = "character"
+games = ["se"]
+
+[tuomaxx]
+name = "Tuomaxx"
+type = "character"
+games = ["se"]
+
+[triolo]
+name = "Triolo"
+type = "character"
+games = ["se"]
+
+[fritz]
+name = "Fritz"
+type = "character"
+games = ["se"]
+
+[dokray]
+name = "Dokray"
+type = "character"
+games = ["se"]
+
+[johann-se]
+name = "Johann"
+type = "character"
+games = ["se"]
+
+[kunawo]
+name = "Kunawo"
+type = "character"
+games = ["se"]
+
+[ugyuk]
+name = "Ugyuk"
+type = "character"
+games = ["se"]
+
+[jumu]
+name = "Jumu"
+type = "character"
+games = ["se"]
+
+[kurak]
+name = "Kurak"
+type = "group"
+games = ["se"]
+
+[nawl]
+name = "Nawl"
+type = "character"
+games = ["se"]
+
+[nahuatla]
+name = "Nahuatla"
+type = "group"
+games = ["se"]
+
+[atlipacta]
+name = "Atlipacta"
+type = "character"
+games = ["se"]
+
+[halawa]
+name = "Halawa"
+type = "character"
+games = ["se"]
+
+[grugorr]
+name = "Grugorr"
+type = "character"
+games = ["se"]
+
+[guoblum]
+name = "Guoblum"
+type = "character"
+games = ["se"]
+
+[tlapatla]
+name = "Tlapatla"
+type = "character"
+games = ["se"]
+
+[paxaptamac]
+name = "Paxaptamac"
+type = "character"
+games = ["se"]
+
+[yolaru]
+name = "Yolaru"
+type = "group"
+games = ["se"]
+
+[nakai]
+name = "Nakai"
+type = "character"
+games = ["se"]
+
+[denys]
+name = "Denys"
+type = "character"
+games = ["se"]
+
+[inara]
+name = "Inara"
+type = "character"
+games = ["se"]
+
+[kipotli]
+name = "Kipotli"
+type = "character"
+games = ["se"]
+
+[barrab]
+name = "Barrab"
+type = "group"
+games = ["se"]
+
+[barako]
+name = "Barako"
+type = "group"
+games = ["se"]
+
+[shamuru]
+name = "Shamuru"
+type = "character"
+games = ["se"]
+
+[cleese]
+name = "Cleese"
+type = "character"
+games = ["se"]
+
+[disquiqui]
+name = "Disquiqui"
+type = "group"
+games = ["se"]
+
+[fabozz]
+name = "Fabozz"
+type = "character"
+games = ["se"]
+
+[larrifin]
+name = "Larrifin"
+type = "character"
+games = ["se"]
+
+[pever]
+name = "Pever"
+type = "character"
+games = ["se"]
+
+[topuru]
+name = "Topuru"
+type = "character"
+games = ["se"]
+
+[ksssindra]
+name = "Ksssindra"
+type = "character"
+games = ["se"]
+
+[kysstaa]
+name = "Kysstaa"
+type = "character"
+games = ["se"]
+
+[halisa]
+name = "Halisa"
+type = "character"
+games = ["se"]
+
+[huitlapacti]
+name = "Huitlapacti"
+type = "character"
+games = ["se"]
+
+[seggalion]
+name = "Seggalion"
+type = "character"
+games = ["se"]
+
+[lerei]
+name = "Lerei"
+type = "character"
+games = ["se"]
+
+[jukari]
+name = "Jukari"
+type = "group"
+games = ["se"]
+
+[mosagann]
+name = "Mosagann"
+type = "character"
+games = ["se"]
+
+[pindiro]
+name = "Pindiro"
+type = "group"
+games = ["se"]
+
+[sakkhra]
+name = "Sakkhra"
+type = "group"
+games = ["se"]
+
+[uraguard]
+name = "Uraguard"
+type = "character"
+games = ["se"]
+
+[haakur]
+name = "Haakur"
+type = "group"
+games = ["se"]
+
+[chizzztl]
+name = "Chizzztl"
+type = "character"
+games = ["se"]
+
+[xyxxxtl]
+name = "Xyxxxtl"
+type = "character"
+games = ["se"]
+
+[darden]
+name = "Darden"
+type = "character"
+games = ["se"]
+
+[naguard]
+name = "Naguard"
+type = "character"
+games = ["se"]

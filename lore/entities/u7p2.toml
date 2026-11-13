@@ -1,0 +1,541 @@
+# Serpent Isle: every NPC that speaks, seeded by src/seed_entities.py.
+# All are `character`s scoped to their game. Curate by hand: reclassify places and
+# groups, merge people who appear in several games (list the games on one entity),
+# add aliases, and add the places and concepts the dialogue talks about.
+# Format: see core.toml.
+
+[olon]
+name = "Olon"
+type = "character"
+games = ["u7p2"]
+
+[flindo]
+name = "Flindo"
+type = "character"
+games = ["u7p2"]
+
+[harnna]
+name = "Harnna"
+type = "character"
+games = ["u7p2"]
+
+[jendon]
+name = "Jendon"
+type = "character"
+games = ["u7p2"]
+
+[pothos]
+name = "Pothos"
+type = "character"
+games = ["u7p2"]
+
+[marsten]
+name = "Marsten"
+type = "character"
+games = ["u7p2"]
+
+[alyssand]
+name = "Alyssand"
+type = "character"
+games = ["u7p2"]
+
+[ensorcio]
+name = "Ensorcio"
+type = "character"
+games = ["u7p2"]
+
+[bucia]
+name = "Bucia"
+type = "character"
+games = ["u7p2"]
+
+[fedabiblio]
+name = "Fedabiblio"
+type = "character"
+games = ["u7p2"]
+
+[jorvin]
+name = "Jorvin"
+type = "character"
+games = ["u7p2"]
+
+[caladin]
+name = "Caladin"
+type = "character"
+games = ["u7p2"]
+
+[stefano]
+name = "Stefano"
+type = "character"
+games = ["u7p2"]
+
+[karnax]
+name = "Karnax"
+type = "character"
+games = ["u7p2"]
+
+[selina]
+name = "Selina"
+type = "character"
+games = ["u7p2"]
+
+[erstam]
+name = "Erstam"
+type = "character"
+games = ["u7p2"]
+
+[delin]
+name = "Delin"
+type = "character"
+games = ["u7p2"]
+
+[torrissio]
+name = "Torrissio"
+type = "character"
+games = ["u7p2"]
+
+[morghrim]
+name = "Morghrim"
+type = "character"
+games = ["u7p2"]
+
+[ruggs]
+name = "Ruggs"
+type = "character"
+games = ["u7p2"]
+
+[argus]
+name = "Argus"
+type = "character"
+games = ["u7p2"]
+
+[brendann]
+name = "Brendann"
+type = "character"
+games = ["u7p2"]
+
+[siranush]
+name = "Siranush"
+type = "character"
+games = ["u7p2"]
+
+[zhelkas]
+name = "Zhelkas"
+type = "character"
+games = ["u7p2"]
+
+[melino]
+name = "Melino"
+type = "character"
+games = ["u7p2"]
+
+[templar]
+name = "Templar"
+type = "character"
+games = ["u7p2"]
+
+[delphynia]
+name = "Delphynia"
+type = "character"
+games = ["u7p2"]
+
+[kane]
+name = "Kane"
+type = "character"
+games = ["u7p2"]
+
+[devra]
+name = "Devra"
+type = "character"
+games = ["u7p2"]
+
+[voldin]
+name = "Voldin"
+type = "character"
+games = ["u7p2"]
+
+[garth]
+name = "Garth"
+type = "character"
+games = ["u7p2"]
+
+[topo]
+name = "Topo"
+type = "character"
+games = ["u7p2"]
+
+[mortegro]
+name = "Mortegro"
+type = "character"
+games = ["u7p2"]
+
+[rocco]
+name = "Rocco"
+type = "character"
+games = ["u7p2"]
+
+[lucilla]
+name = "Lucilla"
+type = "character"
+games = ["u7p2"]
+
+[byrin]
+name = "Byrin"
+type = "character"
+games = ["u7p2"]
+
+[kylista]
+name = "Kylista"
+type = "character"
+games = ["u7p2"]
+
+[filbercio]
+name = "Filbercio"
+type = "character"
+games = ["u7p2"]
+
+[leon]
+name = "Leon"
+type = "character"
+games = ["u7p2"]
+
+[krayg]
+name = "Krayg"
+type = "character"
+games = ["u7p2"]
+
+[ducio]
+name = "Ducio"
+type = "character"
+games = ["u7p2"]
+
+[d-byrin]
+name = "D Byrin"
+type = "character"
+games = ["u7p2"]
+
+[zulith]
+name = "Zulith"
+type = "character"
+games = ["u7p2"]
+
+[hawk]
+name = "Hawk"
+type = "character"
+games = ["u7p2"]
+
+[petra]
+name = "Petra"
+type = "character"
+games = ["u7p2"]
+
+[spektor]
+name = "Spektor"
+type = "character"
+games = ["u7p2"]
+
+[scots]
+name = "Scots"
+type = "character"
+games = ["u7p2"]
+
+[joth]
+name = "Joth"
+type = "character"
+games = ["u7p2"]
+
+[flicken]
+name = "Flicken"
+type = "character"
+games = ["u7p2"]
+
+[luther]
+name = "Luther"
+type = "character"
+games = ["u7p2"]
+
+[miggim]
+name = "Miggim"
+type = "character"
+games = ["u7p2"]
+
+[andrio]
+name = "Andrio"
+type = "character"
+games = ["u7p2"]
+
+[simon-u7p2]
+name = "Simon"
+type = "character"
+games = ["u7p2"]
+
+[wilfred]
+name = "Wilfred"
+type = "character"
+games = ["u7p2"]
+
+[xenka]
+name = "Xenka"
+type = "character"
+games = ["u7p2"]
+
+[beryl]
+name = "Beryl"
+type = "character"
+games = ["u7p2"]
+
+[andral]
+name = "Andral"
+type = "character"
+games = ["u7p2"]
+
+[renfry]
+name = "Renfry"
+type = "character"
+games = ["u7p2"]
+
+[lydia]
+name = "Lydia"
+type = "character"
+games = ["u7p2"]
+
+[draxta]
+name = "Draxta"
+type = "character"
+games = ["u7p2"]
+
+[thoxa]
+name = "Thoxa"
+type = "character"
+games = ["u7p2"]
+
+[gustacio]
+name = "Gustacio"
+type = "character"
+games = ["u7p2"]
+
+[mosh]
+name = "Mosh"
+type = "character"
+games = ["u7p2"]
+
+[yelinda]
+name = "Yelinda"
+type = "character"
+games = ["u7p2"]
+
+[columna]
+name = "Columna"
+type = "character"
+games = ["u7p2"]
+
+[vasel]
+name = "Vasel"
+type = "character"
+games = ["u7p2"]
+
+[boydon]
+name = "Boydon"
+type = "character"
+games = ["u7p2"]
+
+[sethys]
+name = "Sethys"
+type = "character"
+games = ["u7p2"]
+
+[edrin]
+name = "Edrin"
+type = "character"
+games = ["u7p2"]
+
+[shazzana]
+name = "Shazzana"
+type = "character"
+games = ["u7p2"]
+
+[draygan]
+name = "Draygan"
+type = "character"
+games = ["u7p2"]
+
+[braccus]
+name = "Braccus"
+type = "character"
+games = ["u7p2"]
+
+[cantra]
+name = "Cantra"
+type = "character"
+games = ["u7p2"]
+
+[freli]
+name = "Freli"
+type = "character"
+games = ["u7p2"]
+
+[eth-automaton]
+name = "Eth Automaton"
+type = "character"
+games = ["u7p2"]
+
+[clone-iolo]
+name = "Clone Iolo"
+type = "character"
+games = ["u7p2"]
+
+[clone-dupre]
+name = "Clone Dupre"
+type = "character"
+games = ["u7p2"]
+
+[yenani]
+name = "Yenani"
+type = "character"
+games = ["u7p2"]
+
+[metal-man]
+name = "Metal Man"
+type = "character"
+games = ["u7p2"]
+
+[cellia]
+name = "Cellia"
+type = "character"
+games = ["u7p2"]
+
+[baiyanda]
+name = "Baiyanda"
+type = "character"
+games = ["u7p2"]
+
+[rotoluncia]
+name = "Rotoluncia"
+type = "character"
+games = ["u7p2"]
+
+[vasculio]
+name = "Vasculio"
+type = "character"
+games = ["u7p2"]
+
+[frigidazzi]
+name = "Frigidazzi"
+type = "character"
+games = ["u7p2"]
+
+[myauri]
+name = "Myauri"
+type = "character"
+games = ["u7p2"]
+
+[clone-shamino]
+name = "Clone Shamino"
+type = "character"
+games = ["u7p2"]
+
+[shmed]
+name = "Shmed"
+type = "character"
+games = ["u7p2"]
+
+[g-simon]
+name = "G Simon"
+type = "character"
+games = ["u7p2"]
+
+[standarr]
+name = "Standarr"
+type = "character"
+games = ["u7p2"]
+
+[butler]
+name = "Butler"
+type = "character"
+games = ["u7p2"]
+
+[auto-messenger]
+name = "Auto Messenger"
+type = "character"
+games = ["u7p2"]
+
+[rabindrinath]
+name = "Rabindrinath"
+type = "character"
+games = ["u7p2"]
+
+[neyobi]
+name = "Neyobi"
+type = "character"
+games = ["u7p2"]
+
+[kapyundi]
+name = "Kapyundi"
+type = "character"
+games = ["u7p2"]
+
+[d-ensorcio]
+name = "D Ensorcio"
+type = "character"
+games = ["u7p2"]
+
+[mwaerno]
+name = "Mwaerno"
+type = "character"
+games = ["u7p2"]
+
+[bwundiai]
+name = "Bwundiai"
+type = "character"
+games = ["u7p2"]
+
+[d-cantra]
+name = "D Cantra"
+type = "character"
+games = ["u7p2"]
+
+[gilwoyai]
+name = "Gilwoyai"
+type = "character"
+games = ["u7p2"]
+
+[d-stefano]
+name = "D Stefano"
+type = "character"
+games = ["u7p2"]
+
+[palos]
+name = "Palos"
+type = "character"
+games = ["u7p2"]
+
+[brunt]
+name = "Brunt"
+type = "character"
+games = ["u7p2"]
+
+[deadeye]
+name = "Deadeye"
+type = "character"
+games = ["u7p2"]
+
+[lord-of-discipline]
+name = "Lord Of Discipline"
+type = "character"
+aliases = ["Of Discipline"]
+games = ["u7p2"]
+
+[acid-automaton]
+name = "Acid Automaton"
+type = "character"
+games = ["u7p2"]
+
+[anti-dupre]
+name = "Anti Dupre"
+type = "character"
+games = ["u7p2"]
+
+[anti-iolo]
+name = "Anti Iolo"
+type = "character"
+games = ["u7p2"]

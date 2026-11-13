@@ -1,0 +1,958 @@
+# Ultima IV: every NPC that speaks, seeded by src/seed_entities.py.
+# All are `character`s scoped to their game. Curate by hand: reclassify places and
+# groups, merge people who appear in several games (list the games on one entity),
+# add aliases, and add the places and concepts the dialogue talks about.
+# Format: see core.toml.
+
+[my-name-is-lord-british-sovereign-of-all-britannia]
+name = "My name is Lord British, Sovereign of all Britannia!"
+type = "character"
+games = ["u4"]
+
+[hawkwind-the-seer]
+name = "Hawkwind the Seer"
+type = "character"
+games = ["u4"]
+
+[talfourd]
+name = "Talfourd"
+type = "character"
+games = ["u4"]
+
+[lord-robert]
+name = "Lord Robert"
+type = "character"
+aliases = ["Robert"]
+games = ["u4"]
+
+[brother-zair]
+name = "Brother Zair"
+type = "character"
+aliases = ["Zair"]
+games = ["u4"]
+
+[jon]
+name = "Jon"
+type = "character"
+games = ["u4"]
+
+[joe]
+name = "Joe"
+type = "character"
+games = ["u4"]
+
+[jude]
+name = "Jude"
+type = "character"
+games = ["u4"]
+
+[zorin]
+name = "Zorin"
+type = "character"
+games = ["u4"]
+
+[scatu]
+name = "Scatu"
+type = "character"
+games = ["u4"]
+
+[dyka]
+name = "Dyka"
+type = "character"
+games = ["u4"]
+
+[thevel]
+name = "Thevel"
+type = "character"
+games = ["u4"]
+
+[max]
+name = "Max"
+type = "character"
+games = ["u4"]
+
+[tymus]
+name = "Tymus"
+type = "character"
+games = ["u4"]
+
+[dwp]
+name = "Dwp"
+type = "character"
+games = ["u4"]
+
+[paul]
+name = "Paul"
+type = "character"
+games = ["u4"]
+
+[merlin]
+name = "Merlin"
+type = "character"
+games = ["u4"]
+
+[seesha]
+name = "Seesha"
+type = "character"
+games = ["u4"]
+
+[palamar]
+name = "Palamar"
+type = "character"
+games = ["u4"]
+
+[shentis]
+name = "Shentis"
+type = "character"
+games = ["u4"]
+
+[inoo]
+name = "Inoo"
+type = "character"
+games = ["u4"]
+
+[rigmore]
+name = "Rigmore"
+type = "character"
+games = ["u4"]
+
+[joseph]
+name = "Joseph"
+type = "character"
+games = ["u4"]
+
+[julio]
+name = "Julio"
+type = "character"
+games = ["u4"]
+
+[sniflet]
+name = "Sniflet"
+type = "character"
+games = ["u4"]
+
+[suzanna]
+name = "Suzanna"
+type = "character"
+games = ["u4"]
+
+[deirdre]
+name = "Deirdre"
+type = "character"
+games = ["u4"]
+
+[thomas]
+name = "Thomas"
+type = "character"
+games = ["u4"]
+
+[demitry]
+name = "Demitry"
+type = "character"
+games = ["u4"]
+
+[alex]
+name = "Alex"
+type = "character"
+games = ["u4"]
+
+[tyrone]
+name = "Tyrone"
+type = "character"
+games = ["u4"]
+
+[roark]
+name = "Roark"
+type = "character"
+games = ["u4"]
+
+[noxum]
+name = "Noxum"
+type = "character"
+games = ["u4"]
+
+[emerson]
+name = "Emerson"
+type = "character"
+games = ["u4"]
+
+[frida]
+name = "Frida"
+type = "character"
+games = ["u4"]
+
+[sebastian]
+name = "Sebastian"
+type = "character"
+games = ["u4"]
+
+[allen]
+name = "Allen"
+type = "character"
+games = ["u4"]
+
+[mentorian]
+name = "Mentorian"
+type = "character"
+games = ["u4"]
+
+[bengrod]
+name = "Bengrod"
+type = "character"
+games = ["u4"]
+
+[senora]
+name = "Senora"
+type = "character"
+games = ["u4"]
+
+[joshua]
+name = "Joshua"
+type = "character"
+games = ["u4"]
+
+[juliet]
+name = "Juliet"
+type = "character"
+games = ["u4"]
+
+[sheila]
+name = "Sheila"
+type = "character"
+games = ["u4"]
+
+[estro]
+name = "Estro"
+type = "character"
+games = ["u4"]
+
+[shazom]
+name = "Shazom"
+type = "character"
+games = ["u4"]
+
+[jingles]
+name = "Jingles"
+type = "character"
+games = ["u4"]
+
+[sir-simon]
+name = "Sir Simon"
+type = "character"
+aliases = ["Simon"]
+games = ["u4"]
+
+[shyra]
+name = "Shyra"
+type = "character"
+games = ["u4"]
+
+[romasco]
+name = "Romasco"
+type = "character"
+games = ["u4"]
+
+[isaac]
+name = "Isaac"
+type = "character"
+games = ["u4"]
+
+[shapero]
+name = "Shapero"
+type = "character"
+games = ["u4"]
+
+[linda]
+name = "Linda"
+type = "character"
+games = ["u4"]
+
+[zajac]
+name = "Zajac"
+type = "character"
+games = ["u4"]
+
+[bulbous]
+name = "Bulbous"
+type = "character"
+games = ["u4"]
+
+[aristotle]
+name = "Aristotle"
+type = "character"
+games = ["u4"]
+
+[calumny]
+name = "Calumny"
+type = "character"
+games = ["u4"]
+
+[chinup]
+name = "Chinup"
+type = "character"
+games = ["u4"]
+
+[lastro]
+name = "Lastro"
+type = "character"
+games = ["u4"]
+
+[luke]
+name = "Luke"
+type = "character"
+games = ["u4"]
+
+[casperin]
+name = "Casperin"
+type = "character"
+games = ["u4"]
+
+[heywood]
+name = "Heywood"
+type = "character"
+games = ["u4"]
+
+[damsel]
+name = "Damsel"
+type = "character"
+games = ["u4"]
+
+[little-jon]
+name = "Little Jon"
+type = "character"
+games = ["u4"]
+
+[mitre]
+name = "Mitre"
+type = "character"
+games = ["u4"]
+
+[twin-gates]
+name = "Twin Gates"
+type = "character"
+games = ["u4"]
+
+[shalimar]
+name = "Shalimar"
+type = "character"
+games = ["u4"]
+
+[malchor]
+name = "Malchor"
+type = "character"
+games = ["u4"]
+
+[slithe]
+name = "Slithe"
+type = "character"
+games = ["u4"]
+
+[zircon]
+name = "Zircon"
+type = "character"
+games = ["u4"]
+
+[alkerion]
+name = "Alkerion"
+type = "character"
+games = ["u4"]
+
+[mike-ward]
+name = "Mike Ward"
+type = "character"
+aliases = ["Mike"]
+games = ["u4"]
+
+[wilmoore]
+name = "Wilmoore"
+type = "character"
+games = ["u4"]
+
+[michelle]
+name = "Michelle"
+type = "character"
+games = ["u4"]
+
+[dirgen]
+name = "Dirgen"
+type = "character"
+games = ["u4"]
+
+[seanna]
+name = "Seanna"
+type = "character"
+games = ["u4"]
+
+[diane]
+name = "Diane"
+type = "character"
+games = ["u4"]
+
+[sir-william]
+name = "Sir William"
+type = "character"
+aliases = ["William"]
+games = ["u4"]
+
+[sir-hrothgar]
+name = "Sir Hrothgar"
+type = "character"
+aliases = ["Hrothgar"]
+games = ["u4"]
+
+[nostro]
+name = "Nostro"
+type = "character"
+games = ["u4"]
+
+[merida]
+name = "Merida"
+type = "character"
+games = ["u4"]
+
+[cromwell]
+name = "Cromwell"
+type = "character"
+games = ["u4"]
+
+[roderick]
+name = "Roderick"
+type = "character"
+games = ["u4"]
+
+[carlyle]
+name = "Carlyle"
+type = "character"
+games = ["u4"]
+
+[benjamin]
+name = "Benjamin"
+type = "character"
+games = ["u4"]
+
+[father-antos]
+name = "Father Antos"
+type = "character"
+aliases = ["Antos"]
+games = ["u4"]
+
+[ruskin]
+name = "Ruskin"
+type = "character"
+games = ["u4"]
+
+[calabrini]
+name = "Calabrini"
+type = "character"
+games = ["u4"]
+
+[lady-tessa]
+name = "Lady Tessa"
+type = "character"
+aliases = ["Tessa"]
+games = ["u4"]
+
+[kline]
+name = "Kline"
+type = "character"
+games = ["u4"]
+
+[lexington]
+name = "Lexington"
+type = "character"
+games = ["u4"]
+
+[derek-the-bard]
+name = "Derek the Bard"
+type = "character"
+games = ["u4"]
+
+[shawn]
+name = "Shawn"
+type = "character"
+games = ["u4"]
+
+[francesca]
+name = "Francesca"
+type = "character"
+games = ["u4"]
+
+[zair-the-wise]
+name = "Zair the Wise"
+type = "character"
+games = ["u4"]
+
+[randal]
+name = "Randal"
+type = "character"
+games = ["u4"]
+
+[shazbot]
+name = "Shazbot"
+type = "character"
+games = ["u4"]
+
+[pinrod]
+name = "Pinrod"
+type = "character"
+games = ["u4"]
+
+[brother-antos]
+name = "Brother Antos"
+type = "character"
+games = ["u4"]
+
+[cosima]
+name = "Cosima"
+type = "character"
+games = ["u4"]
+
+[presto]
+name = "Presto"
+type = "character"
+games = ["u4"]
+
+[publius]
+name = "Publius"
+type = "character"
+games = ["u4"]
+
+[dergin]
+name = "Dergin"
+type = "character"
+games = ["u4"]
+
+[friday]
+name = "Friday"
+type = "character"
+games = ["u4"]
+
+[ragnar]
+name = "Ragnar"
+type = "character"
+games = ["u4"]
+
+[life]
+name = "Life."
+type = "character"
+games = ["u4"]
+
+[splot]
+name = "Splot"
+type = "character"
+games = ["u4"]
+
+[rebelias]
+name = "Rebelias"
+type = "character"
+games = ["u4"]
+
+[santayana]
+name = "Santayana"
+type = "character"
+games = ["u4"]
+
+[skitle]
+name = "Skitle"
+type = "character"
+games = ["u4"]
+
+[corkrin]
+name = "Corkrin"
+type = "character"
+games = ["u4"]
+
+[draconian]
+name = "Draconian"
+type = "character"
+games = ["u4"]
+
+[shylock-the-meek]
+name = "Shylock the Meek"
+type = "character"
+games = ["u4"]
+
+[shakespeare]
+name = "Shakespeare"
+type = "character"
+games = ["u4"]
+
+[lassorn]
+name = "Lassorn"
+type = "character"
+games = ["u4"]
+
+[skullface]
+name = "Skullface"
+type = "character"
+games = ["u4"]
+
+[boozer]
+name = "Boozer"
+type = "character"
+games = ["u4"]
+
+[bob-the-beggar]
+name = "Bob the Beggar"
+type = "character"
+games = ["u4"]
+
+[gimble]
+name = "Gimble"
+type = "character"
+games = ["u4"]
+
+[swindrik]
+name = "Swindrik"
+type = "character"
+games = ["u4"]
+
+[traveling-dan]
+name = "Traveling Dan"
+type = "character"
+games = ["u4"]
+
+[durham]
+name = "Durham"
+type = "character"
+games = ["u4"]
+
+[flatbush]
+name = "Flatbush"
+type = "character"
+games = ["u4"]
+
+[sloven]
+name = "Sloven"
+type = "character"
+games = ["u4"]
+
+[virtuebane]
+name = "Virtuebane"
+type = "character"
+games = ["u4"]
+
+[rabindranath-tagore]
+name = "Rabindranath tagore"
+type = "character"
+games = ["u4"]
+
+[humlock]
+name = "Humlock"
+type = "character"
+games = ["u4"]
+
+[robert-frasier]
+name = "Robert Frasier"
+type = "character"
+games = ["u4"]
+
+[nigel-at-thy-service]
+name = "Nigel, at thy service."
+type = "character"
+games = ["u4"]
+
+[sailor-sam]
+name = "Sailor Sam"
+type = "character"
+games = ["u4"]
+
+[marsor]
+name = "Marsor"
+type = "character"
+games = ["u4"]
+
+[landri]
+name = "Landri"
+type = "character"
+games = ["u4"]
+
+[damon]
+name = "Damon"
+type = "character"
+games = ["u4"]
+
+[frontis]
+name = "Frontis"
+type = "character"
+games = ["u4"]
+
+[jeremy-james-scirlock]
+name = "Jeremy James Scirlock"
+type = "character"
+games = ["u4"]
+
+[michaelangelo]
+name = "Michaelangelo"
+type = "character"
+games = ["u4"]
+
+[sir-hobie]
+name = "Sir Hobie"
+type = "character"
+aliases = ["Hobie"]
+games = ["u4"]
+
+[sister-antos]
+name = "Sister Antos"
+type = "character"
+games = ["u4"]
+
+[lord-terence]
+name = "Lord Terence"
+type = "character"
+aliases = ["Terence"]
+games = ["u4"]
+
+[faultless]
+name = "Faultless"
+type = "character"
+games = ["u4"]
+
+[timrod]
+name = "Timrod"
+type = "character"
+games = ["u4"]
+
+[patric-the-humble-shepherd]
+name = "Patric the Humble Shepherd"
+type = "character"
+games = ["u4"]
+
+[daranor]
+name = "Daranor"
+type = "character"
+games = ["u4"]
+
+[beth-frasier]
+name = "Beth Frasier"
+type = "character"
+aliases = ["Beth"]
+games = ["u4"]
+
+[short-round]
+name = "Short Round"
+type = "character"
+games = ["u4"]
+
+[gweno]
+name = "Gweno"
+type = "character"
+games = ["u4"]
+
+[lady-marcy]
+name = "Lady Marcy"
+type = "character"
+aliases = ["Marcy"]
+games = ["u4"]
+
+[garam]
+name = "Garam"
+type = "character"
+games = ["u4"]
+
+[ambule]
+name = "Ambule"
+type = "character"
+games = ["u4"]
+
+[starlight]
+name = "Starlight"
+type = "character"
+games = ["u4"]
+
+[blissful]
+name = "Blissful"
+type = "character"
+games = ["u4"]
+
+[virgil]
+name = "Virgil"
+type = "character"
+games = ["u4"]
+
+[circe]
+name = "Circe"
+type = "character"
+games = ["u4"]
+
+[silver-john]
+name = "Silver John"
+type = "character"
+games = ["u4"]
+
+[lady-donna]
+name = "Lady Donna"
+type = "character"
+aliases = ["Donna"]
+games = ["u4"]
+
+[browning]
+name = "Browning"
+type = "character"
+games = ["u4"]
+
+[nate]
+name = "Nate"
+type = "character"
+games = ["u4"]
+
+[linda-sue]
+name = "Linda Sue"
+type = "character"
+games = ["u4"]
+
+[dancek]
+name = "Dancek"
+type = "character"
+games = ["u4"]
+
+[jester-twin]
+name = "Jester Twin"
+type = "character"
+games = ["u4"]
+
+[dekker]
+name = "Dekker"
+type = "character"
+games = ["u4"]
+
+[boris]
+name = "Boris"
+type = "character"
+games = ["u4"]
+
+[ignap]
+name = "Ignap"
+type = "character"
+games = ["u4"]
+
+[wierdrum]
+name = "Wierdrum"
+type = "character"
+games = ["u4"]
+
+[winthrop]
+name = "Winthrop"
+type = "character"
+games = ["u4"]
+
+[balthasar]
+name = "Balthasar"
+type = "character"
+games = ["u4"]
+
+[terrin]
+name = "Terrin"
+type = "character"
+games = ["u4"]
+
+[quix]
+name = "Quix"
+type = "character"
+games = ["u4"]
+
+[buddha]
+name = "Buddha"
+type = "character"
+games = ["u4"]
+
+[green-beard]
+name = "Green Beard"
+type = "character"
+games = ["u4"]
+
+[tracie]
+name = "Tracie"
+type = "character"
+games = ["u4"]
+
+[sven]
+name = "Sven"
+type = "character"
+games = ["u4"]
+
+[asemly]
+name = "Asemly"
+type = "character"
+games = ["u4"]
+
+[christen]
+name = "Christen"
+type = "character"
+games = ["u4"]
+
+[slysam]
+name = "Slysam"
+type = "character"
+games = ["u4"]
+
+[rankbreath]
+name = "Rankbreath"
+type = "character"
+games = ["u4"]
+
+[catriona]
+name = "Catriona"
+type = "character"
+games = ["u4"]
+
+[gravnor]
+name = "Gravnor"
+type = "character"
+games = ["u4"]
+
+[singsong]
+name = "Singsong"
+type = "character"
+games = ["u4"]
+
+[roofus]
+name = "Roofus"
+type = "character"
+games = ["u4"]
+
+[samuel]
+name = "Samuel"
+type = "character"
+games = ["u4"]
+
+[cricket]
+name = "Cricket"
+type = "character"
+games = ["u4"]
+
+[lori]
+name = "Lori"
+type = "character"
+games = ["u4"]
+
+[vorpal]
+name = "Vorpal"
+type = "character"
+games = ["u4"]
+
+[azure]
+name = "Azure"
+type = "character"
+games = ["u4"]
+
+[wheatpin]
+name = "Wheatpin"
+type = "character"
+games = ["u4"]
+
+[brigant]
+name = "Brigant"
+type = "character"
+games = ["u4"]
+
+[pix]
+name = "Pix"
+type = "character"
+games = ["u4"]
+
+[smith]
+name = "Smith"
+type = "character"
+games = ["u4"]

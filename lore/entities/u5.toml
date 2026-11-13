@@ -1,0 +1,572 @@
+# Ultima V: every NPC that speaks, seeded by src/seed_entities.py.
+# All are `character`s scoped to their game. Curate by hand: reclassify places and
+# groups, merge people who appear in several games (list the games on one entity),
+# add aliases, and add the places and concepts the dialogue talks about.
+# Format: see core.toml.
+
+[thentis]
+name = "Thentis"
+type = "character"
+games = ["u5"]
+
+[judge-dryden]
+name = "Judge Dryden"
+type = "character"
+games = ["u5"]
+
+[saduj]
+name = "Saduj"
+type = "character"
+games = ["u5"]
+
+[flain]
+name = "Flain"
+type = "character"
+games = ["u5"]
+
+[delwyn]
+name = "Delwyn"
+type = "character"
+games = ["u5"]
+
+[landon]
+name = "Landon"
+type = "character"
+games = ["u5"]
+
+[drudgeworth]
+name = "Drudgeworth"
+type = "character"
+games = ["u5"]
+
+[fiona]
+name = "Fiona"
+type = "character"
+games = ["u5"]
+
+[jeremy]
+name = "Jeremy"
+type = "character"
+games = ["u5"]
+
+[gorn]
+name = "Gorn"
+type = "character"
+games = ["u5"]
+
+[wartow]
+name = "Wartow"
+type = "character"
+games = ["u5"]
+
+[bandaii]
+name = "Bandaii"
+type = "character"
+games = ["u5"]
+
+[chamfort]
+name = "Chamfort"
+type = "character"
+games = ["u5"]
+
+[camile]
+name = "Camile"
+type = "character"
+games = ["u5"]
+
+[smith-u5]
+name = "Smith"
+type = "character"
+games = ["u5"]
+
+[hassad]
+name = "Hassad"
+type = "character"
+games = ["u5"]
+
+[glinkie]
+name = "Glinkie"
+type = "character"
+games = ["u5"]
+
+[terrance]
+name = "Terrance"
+type = "character"
+games = ["u5"]
+
+[justin]
+name = "Justin"
+type = "character"
+games = ["u5"]
+
+[greymarch]
+name = "Greymarch"
+type = "character"
+games = ["u5"]
+
+[margaret]
+name = "Margaret"
+type = "character"
+games = ["u5"]
+
+[jimmy]
+name = "Jimmy"
+type = "character"
+games = ["u5"]
+
+[balinor]
+name = "Balinor"
+type = "character"
+games = ["u5"]
+
+[felespar]
+name = "Felespar"
+type = "character"
+games = ["u5"]
+
+[zachariah]
+name = "Zachariah"
+type = "character"
+games = ["u5"]
+
+[thorne]
+name = "Thorne"
+type = "character"
+games = ["u5"]
+
+[lord-seggallion]
+name = "Lord Seggallion"
+type = "character"
+aliases = ["Seggallion"]
+games = ["u5"]
+
+[thrud]
+name = "Thrud"
+type = "character"
+games = ["u5"]
+
+[kristi]
+name = "Kristi"
+type = "character"
+games = ["u5"]
+
+[lord-kenneth]
+name = "Lord Kenneth"
+type = "character"
+aliases = ["Kenneth"]
+games = ["u5"]
+
+[froed]
+name = "Froed"
+type = "character"
+games = ["u5"]
+
+[anthony]
+name = "Anthony"
+type = "character"
+games = ["u5"]
+
+[sutek]
+name = "Sutek"
+type = "character"
+games = ["u5"]
+
+[lord-shalineth]
+name = "Lord Shalineth"
+type = "character"
+aliases = ["Shalineth"]
+games = ["u5"]
+
+[annon]
+name = "Annon"
+type = "character"
+games = ["u5"]
+
+[david]
+name = "David"
+type = "character"
+games = ["u5"]
+
+[rew]
+name = "Rew"
+type = "character"
+games = ["u5"]
+
+[greyson]
+name = "Greyson"
+type = "character"
+games = ["u5"]
+
+[saul]
+name = "Saul"
+type = "character"
+games = ["u5"]
+
+[bullwier]
+name = "Bullwier"
+type = "character"
+games = ["u5"]
+
+[toede]
+name = "Toede"
+type = "character"
+games = ["u5"]
+
+[lady-tessa-u5]
+name = "Lady Tessa"
+type = "character"
+aliases = ["Tessa"]
+games = ["u5"]
+
+[ava]
+name = "Ava"
+type = "character"
+games = ["u5"]
+
+[kindor]
+name = "Kindor"
+type = "character"
+games = ["u5"]
+
+[lord-michael]
+name = "Lord Michael"
+type = "character"
+aliases = ["Michael"]
+games = ["u5"]
+
+[scally]
+name = "Scally"
+type = "character"
+games = ["u5"]
+
+[tactus]
+name = "Tactus"
+type = "character"
+games = ["u5"]
+
+[sir-sean]
+name = "Sir Sean"
+type = "character"
+aliases = ["Sean"]
+games = ["u5"]
+
+[fenelon]
+name = "Fenelon"
+type = "character"
+games = ["u5"]
+
+[charlotte]
+name = "Charlotte"
+type = "character"
+games = ["u5"]
+
+[johne-captain-johne]
+name = "Johne, Captain Johne."
+type = "character"
+games = ["u5"]
+
+[cory]
+name = "Cory"
+type = "character"
+games = ["u5"]
+
+[jerone]
+name = "Jerone"
+type = "character"
+games = ["u5"]
+
+[shirita]
+name = "Shirita"
+type = "character"
+games = ["u5"]
+
+[tim]
+name = "Tim"
+type = "character"
+games = ["u5"]
+
+[malifora]
+name = "Malifora"
+type = "character"
+games = ["u5"]
+
+[jotham]
+name = "Jotham"
+type = "character"
+games = ["u5"]
+
+[grendel]
+name = "Grendel"
+type = "character"
+games = ["u5"]
+
+[ambrose]
+name = "Ambrose"
+type = "character"
+games = ["u5"]
+
+[barbra]
+name = "Barbra"
+type = "character"
+games = ["u5"]
+
+[bidney]
+name = "Bidney"
+type = "character"
+games = ["u5"]
+
+[temme]
+name = "Temme"
+type = "character"
+games = ["u5"]
+
+[telila]
+name = "Telila"
+type = "character"
+games = ["u5"]
+
+[elistaria]
+name = "Elistaria"
+type = "character"
+games = ["u5"]
+
+[tierra]
+name = "Tierra"
+type = "character"
+games = ["u5"]
+
+[leof]
+name = "Leof"
+type = "character"
+games = ["u5"]
+
+[foulwell]
+name = "Foulwell"
+type = "character"
+games = ["u5"]
+
+[sinvraal]
+name = "Sin'Vraal"
+type = "character"
+games = ["u5"]
+
+[windmire]
+name = "Windmire"
+type = "character"
+games = ["u5"]
+
+[monsieur-loubet]
+name = "Monsieur Loubet"
+type = "character"
+aliases = ["Monsieur"]
+games = ["u5"]
+
+[lady-janell]
+name = "Lady Janell"
+type = "character"
+aliases = ["Janell"]
+games = ["u5"]
+
+[donn-piatt]
+name = "Donn Piatt"
+type = "character"
+games = ["u5"]
+
+[kaiko]
+name = "Kaiko"
+type = "character"
+games = ["u5"]
+
+[lady-hayden]
+name = "Lady Hayden."
+type = "character"
+aliases = ["Hayden"]
+games = ["u5"]
+
+[leona]
+name = "Leona"
+type = "character"
+games = ["u5"]
+
+[gardner]
+name = "Gardner"
+type = "character"
+games = ["u5"]
+
+[mario]
+name = "Mario"
+type = "character"
+games = ["u5"]
+
+[sir-adam-the-torch]
+name = "Sir Adam the Torch"
+type = "character"
+aliases = ["Adam the Torch"]
+games = ["u5"]
+
+[squire-jimmy]
+name = "Squire Jimmy"
+type = "character"
+aliases = ["Squire"]
+games = ["u5"]
+
+[lord-malone]
+name = "Lord Malone"
+type = "character"
+aliases = ["Malone"]
+games = ["u5"]
+
+[lord-dalgrin]
+name = "Lord Dalgrin"
+type = "character"
+aliases = ["Dalgrin"]
+games = ["u5"]
+
+[sir-simon-u5]
+name = "Sir Simon"
+type = "character"
+aliases = ["Simon"]
+games = ["u5"]
+
+[rollo]
+name = "Rollo"
+type = "character"
+games = ["u5"]
+
+[sir-arbuthnot]
+name = "Sir Arbuthnot"
+type = "character"
+aliases = ["Arbuthnot"]
+games = ["u5"]
+
+[weblock]
+name = "Weblock"
+type = "character"
+games = ["u5"]
+
+[hardluck]
+name = "Hardluck"
+type = "character"
+games = ["u5"]
+
+[dufus]
+name = "Dufus"
+type = "character"
+games = ["u5"]
+
+[quintin]
+name = "Quintin"
+type = "character"
+games = ["u5"]
+
+[christopher]
+name = "Christopher"
+type = "character"
+games = ["u5"]
+
+[kurt]
+name = "Kurt"
+type = "character"
+games = ["u5"]
+
+[sven-u5]
+name = "Sven"
+type = "character"
+games = ["u5"]
+
+[thorkin]
+name = "Thorkin"
+type = "character"
+games = ["u5"]
+
+[toshi]
+name = "Toshi"
+type = "character"
+games = ["u5"]
+
+[maxwell]
+name = "Maxwell"
+type = "character"
+games = ["u5"]
+
+[emilly]
+name = "Emilly"
+type = "character"
+games = ["u5"]
+
+[lady-sahra]
+name = "Lady Sahra"
+type = "character"
+aliases = ["Sahra"]
+games = ["u5"]
+
+[desiree]
+name = "Desiree"
+type = "character"
+games = ["u5"]
+
+[stephen]
+name = "Stephen"
+type = "character"
+games = ["u5"]
+
+[alistair-the-bard]
+name = "Alistair the Bard"
+type = "character"
+games = ["u5"]
+
+[tomoka]
+name = "Tomoka"
+type = "character"
+games = ["u5"]
+
+[lord-rhien]
+name = "Lord R'hien"
+type = "character"
+aliases = ["R'hien"]
+games = ["u5"]
+
+[gallrot]
+name = "Gallrot"
+type = "character"
+games = ["u5"]
+
+[stillwelt]
+name = "Stillwelt"
+type = "character"
+games = ["u5"]
+
+[fumiko]
+name = "Fumiko"
+type = "character"
+games = ["u5"]
+
+[jennifer]
+name = "Jennifer"
+type = "character"
+games = ["u5"]
+
+[gregory]
+name = "Gregory"
+type = "character"
+games = ["u5"]
+
+[phillip]
+name = "Phillip"
+type = "character"
+games = ["u5"]
+
+[aleyn]
+name = "Aleyn"
+type = "character"
+games = ["u5"]
+
+[sindar-pause-i-think]
+name = "Sindar...//{pause} ...I think."
+type = "character"
+games = ["u5"]
+
+[jacqueline]
+name = "Jacqueline"
+type = "character"
+games = ["u5"]
