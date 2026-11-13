@@ -45,8 +45,12 @@ What's in it: 4,058 passages from 18 sources, of which 2,830 mention at least on
 - U8 provenance recorded: dialogue from Pentagram tools + English translation; Prima and
   Lost Vale from GOG. The Prima guide and cluebook are local only (see `.gitignore`).
 - `.github/workflows/pages.yml` publishes `dist/` on every push to `master`.
-- **Not done**: U7 / Serpent Isle usecode. `ucxt.exe` 2.x from the Exult install segfaults
-  while loading its intrinsics table, for both games and every output format.
+- **U7 / Serpent Isle** decompiled with Exult's `ucxt -fs -a` (`src/ucxt_extract.py` turns the
+  dump into `Original/U7/usecode_dialogue.md` and `Original/U7P2/usecode_dialogue.md`). Serpent
+  Isle is loaded (1,120 passages; 130 of 183 NPCs named from Exult's `si_npcs.uc`, the rest show
+  as "NPC n"). U7's copy is a cross-check only: 85-87% of sentences match Notable Ultima.
+  Gotcha: ucxt's `-o` flag crashes (use-after-free in `main()`, Windows build and git head);
+  redirect stdout instead, and write to a Linux path under WSL, as /mnt/c is very slow.
 - **Next**: tag rates are low where there are no entities yet (U6 24%, SE 16%, MD 9%, UW1
   21%). Add `lore/entities/u6.toml`, `se.toml`, `md.toml`, `uw.toml`.
 

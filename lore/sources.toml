@@ -167,6 +167,21 @@ title = "Ultima VII books"
 origin = "Notable Ultima, The Literal Ultima (Underworld Dragon)"
 url = "http://www.notableultima.com/literal/Books_U7.html"
 
+# Serpent Isle had no dialogue source before. Decompiled from the user's GOG copy with Exult's
+# ucxt (see src/ucxt_extract.py); 130 of 183 NPCs are named from Exult's si_npcs.uc, the rest
+# show as "NPC <number>". U7 has the same extraction in Original/U7/usecode_dialogue.md, kept as
+# a cross-check (85-87% of sentences match Notable Ultima's transcript) and not loaded.
+[[source]]
+id = "u7p2-dialogue"
+game = "u7p2"
+type = "dialogue"
+canon = "primary"
+parser = "u7_npcs"
+path = "Original/U7P2/usecode_dialogue.md"
+title = "Serpent Isle dialogue"
+origin = "USECODE from the user's GOG copy of Serpent Isle, decompiled with Exult's ucxt (-fs -a); NPC names from Exult's si_npcs.uc"
+url = ""
+
 [[source]]
 id = "u7p2-books"
 game = "u7p2"
