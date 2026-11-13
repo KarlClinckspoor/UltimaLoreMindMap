@@ -1,0 +1,47 @@
+# Builds the lore map and publishes dist/ to GitHub Pages.
+# One-time setup: repo Settings > Pages > Build and deployment > Source = "GitHub Actions".
+#
+# The build only uses the Python standard library. Local-only texts (the Prima guide and the
+# U8 cluebook, see .gitignore) are absent here, so the published map is built without them.
+name: Publish lore map
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Build
+        run: python src/lore_build.py
+      - name: Check the build produced the page
+        run: test -s dist/index.html
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

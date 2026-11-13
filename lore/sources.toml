@@ -108,16 +108,19 @@ origin = "Notable Ultima, The Literal Ultima (Underworld Dragon)"
 url = "http://www.notableultima.com/literal/Signs_U5.html"
 
 # ---------------------------------------------------------------- Ultima VI
+# Replaces the Notable Ultima transcript (Original/U6/dialogue.md, 106 of 200 NPCs). The JSON
+# is a dump of the game's own conversation scripts and covers all 200; 92% of its sentences
+# also appear in the Codex transcript (Original/U6/codex_transcript.md, kept as a cross-check).
 [[source]]
 id = "u6-dialogue"
 game = "u6"
 type = "dialogue"
 canon = "primary"
-parser = "u6_npcs"
-path = "Original/U6/dialogue.md"
-title = "Ultima VI dialogue (partial: 106 of 202 NPCs)"
-origin = "Notable Ultima, The Literal Ultima (Underworld Dragon)"
-url = "http://www.notableultima.com/literal/Transcript_U6.zip"
+parser = "u6_engine_json"
+path = "Original/U6/dialogue.json"
+title = "Ultima VI dialogue (all 200 NPCs)"
+origin = "Conversation scripts extracted from the user's copy of Ultima VI (CONVERSE.A/B) to JSON"
+url = ""
 
 [[source]]
 id = "u6-books"
@@ -195,7 +198,7 @@ canon = "primary"
 parser = "line_chunks"
 glob = "Original/U8/dialogue/*.txt"
 title = "Ultima VIII dialogue (per-NPC string dumps)"
-origin = "UNKNOWN: not on Notable Ultima (its U8 transcript was never posted). Record where this dump came from."
+origin = "Extracted from the game files by the repo owner with the Pentagram project's tools and the English translation (not on Notable Ultima). Raw string dumps, one NPC per file."
 url = ""
 
 [[source]]
@@ -217,7 +220,7 @@ canon = "official"
 parser = "prose"
 path = "Original/U8/cluebook.txt"
 title = "Pagan Cluebook (Pentology)"
-origin = "OCR scan; original scan location not recorded yet"
+origin = "OCR scan; original scan location not recorded yet. LOCAL ONLY: not committed to the repo; the build skips it when absent."
 url = ""
 
 [[source]]
@@ -229,7 +232,7 @@ parser = "prose"
 path = "Original/U8/prima.txt"
 strip = ['(?im)^.*Pagan:.{0,25}(Strat|Guide|VIII|VITI).*$', '(?im)^.*(Citimate|Cltimate|Ultimate) Strat.*$']
 title = "Prima: The Ultimate Strategy Guide"
-origin = "OCR scan; original scan location not recorded yet"
+origin = "Text from the GOG release of Ultima VIII (bundled guide). LOCAL ONLY: not committed to the repo; the build skips it when absent."
 url = ""
 
 [[source]]
@@ -240,5 +243,63 @@ canon = "developer"
 parser = "prose"
 path = "Original/U8/lostvale.txt"
 title = "The Lost Vale (cancelled expansion) design documents"
-origin = "OCR scan; original scan location not recorded yet"
+origin = "Text from the GOG release of Ultima VIII (bundled Lost Vale material)"
+url = ""
+
+# ---------------------------------------------------------------- Ultima IX
+[[source]]
+id = "u9-transcript"
+game = "u9"
+type = "dialogue"
+canon = "primary"
+parser = "codex_u9"
+path = "Original/U9/codex_transcript.md"
+title = "Ultima IX transcript"
+origin = "The Codex of Ultima Wisdom, produced by the Forgotten World team; HTML converted to Markdown with src/codex_html.py (script logic dropped on parsing)"
+url = "https://wiki.ultimacodex.com/wiki/Ultima_IX_transcript"
+
+# ---------------------------------------------------------------- Savage Empire, Martian Dreams
+[[source]]
+id = "se-dialogue"
+game = "se"
+type = "dialogue"
+canon = "primary"
+parser = "u6_engine_json"
+path = "Original/SE/dialogue.json"
+title = "Savage Empire dialogue"
+origin = "Conversation scripts extracted from the user's copy of Savage Empire to JSON; 85% of sentences match the Codex transcript (Original/SE/codex_transcript.md, a cross-check, not loaded)"
+url = ""
+
+[[source]]
+id = "md-dialogue"
+game = "md"
+type = "dialogue"
+canon = "primary"
+parser = "u6_engine_json"
+path = "Original/MD/dialogue.json"
+title = "Martian Dreams dialogue"
+origin = "Conversation scripts extracted from the user's copy of Martian Dreams to JSON; 92% of sentences match the Codex transcript (Original/MD/codex_transcript.md, a cross-check, not loaded)"
+url = ""
+
+# ---------------------------------------------------------------- Ultima Underworld I, II
+[[source]]
+id = "uw1-strings"
+game = "uw1"
+type = "dialogue"
+canon = "primary"
+parser = "uw_strings"
+path = "Original/UW1/STRINGS.json"
+title = "Underworld I strings (conversations, books, writings, cutscenes)"
+origin = "STRINGS.PAK from the user's copy of Ultima Underworld, dumped to JSON by block; menus and item names skipped on parsing"
+url = ""
+
+[[source]]
+id = "uw2-strings"
+game = "uw2"
+type = "dialogue"
+canon = "primary"
+parser = "uw_strings"
+path = "Original/UW2/UW2-strings.json"
+title = "Underworld II strings (conversations, books, writings, cutscenes)"
+origin = "STRINGS.PAK from the user's copy of Ultima Underworld II, dumped to JSON by block; menus and item names skipped on parsing"
 url = ""

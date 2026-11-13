@@ -229,6 +229,120 @@ def _keyword_blocks(name: str, body: str) -> Iterator[dict]:
         yield _p(name, buf, speaker=name, topic=topic)
 
 
+# ------------------------------------------------------------ game-file extractions
+def _clean_game_text(t: str, npc: str = "") -> str:
+    """Tidy strings from the games' own conversation scripts (U6 engine)."""
+    t = t.replace("$P", "Avatar").replace("$N", npc or "you")
+    t = re.sub(r"\$[A-Za-z]", "", t)  # $G gender, $T time of day, $Z ...: runtime fill-ins
+    t = re.sub(r"(?m)^\*\s*$", "", t)  # lone '*' = "press a key" marker
+    t = t.replace("&", " ")
+    t = re.sub(r"@(\w)", r"\1", t)  # @word marks a keyword the player can ask about
+    t = re.sub(r"\s+", " ", t)
+    return t.strip()
+
+
+def u6_engine_json(text: str, title: str) -> Iterator[dict]:
+    """Conversations extracted from the U6-engine games (U6, Savage Empire, Martian Dreams).
+
+    Input is a JSON list of NPCs; each has a description and a script of text / keywords
+    items. A passage is one keyword answer (all the text said before the next keyword).
+    Text under an `if` is kept whatever the condition, so every alternative is shown.
+    """
+    import json
+
+    for npc in json.loads(text):
+        name = npc["name"].replace("_", " ").strip() or f"NPC {npc['npc']}"  # 'Calamity_Jane'
+        desc = _clean_game_text(" ".join(d.get("text", "") for d in npc.get("description", [])), name)
+        if desc:
+            yield _p(name, f"You see {desc}", speaker=name, topic="description")
+        topic, buf = "greeting", []
+
+        def flush(topic=None, buf=None):
+            body = re.sub(r"\s+", " ", " ".join(b for b in buf if b)).strip()
+            if len(body) >= 3:
+                for chunk in _split_long(body):
+                    yield _p(name, chunk, speaker=name, topic=topic)
+
+        for block in npc.get("code", []):
+            for it in block.get("items", []):
+                if "keywords" in it:
+                    yield from flush(topic, buf)
+                    topic, buf = "/".join(it["keywords"]), []
+                elif "text" in it:
+                    buf.append(_clean_game_text(it["text"], name))
+        yield from flush(topic, buf)
+
+
+def uw_strings(text: str, title: str) -> Iterator[dict]:
+    """Underworld I/II STRINGS.PAK dumped to JSON ({"blocks": [{block, description, strings}]}).
+
+    Keeps the lore-bearing blocks: conversations (one NPC per block), books and scrolls,
+    wall and grave writings, text traps and cutscenes. Menus, item names and spell effects
+    are skipped. Conversation strings are NPC lines and the player's menu choices mixed in
+    file order, with no script structure.
+    """
+    import json
+
+    for b in json.loads(text)["blocks"]:
+        desc, n = b.get("description", ""), b["block"]
+        strings = [x.strip() for x in b["strings"] if x and x.strip()]
+        if not strings:
+            continue
+        m = re.match(r"Conversation (\d+)(?: \((.+)\))?", desc)
+        if m:
+            speaker = m.group(2) if m.group(2) and not m.group(2).startswith("slot") else None
+            work = f"Conversation {m.group(1)}" + (f" ({speaker})" if speaker else "")
+            for i in range(0, len(strings), 10):
+                yield _p(work, "\n".join(strings[i : i + 10]), speaker=speaker)
+        elif desc.startswith("Conversation (slot"):
+            for i in range(0, len(strings), 10):
+                yield _p(desc, "\n".join(strings[i : i + 10]))
+        elif desc.startswith("Cutscene"):
+            yield from (_p(desc, c) for c in _split_long("\n".join(strings)))
+        elif n in (3, 8, 9):
+            kind = {3: "Scrolls and books", 8: "Writings", 9: "Text traps"}[n]
+            for x in strings:
+                if len(x) >= 25:
+                    yield _p(kind, x)
+
+
+def codex_u9(text: str, title: str) -> Iterator[dict]:
+    """Ultima IX transcript (Codex, Forgotten World team), converted by src/codex_html.py.
+
+    Sections are conversation nodes. Script logic (If / Set / Go to / End) is dropped; only
+    quoted speech is kept, one passage per section.
+    """
+    place, name, buf = None, None, []
+
+    def flush(place, name, buf):
+        lines, open_quote = [], False
+        for raw in buf:
+            line = re.sub(r"^\s*-\s*", "", raw).strip()
+            if not line or ('"' not in line and not open_quote):
+                continue  # script logic (If / Set / Go to / End)
+            open_quote ^= line.count('"') % 2 == 1
+            lines.append(re.sub(r"\*\*([^*]+)\*\*\s*", "", line).strip())
+        if lines:
+            body = "\n".join(lines)
+            speakers = re.findall(r"^([A-Z][\w' .-]{1,30}):\s*\"", body, re.M)
+            who = max(set(speakers), key=speakers.count) if speakers else None
+            for chunk in _split_long(body):
+                yield _p(name or place or title, chunk, speaker=who, place=place)
+
+    for line in text.splitlines():
+        m = re.match(r"(#{2,6})\s+(.+)", line)
+        if m:
+            yield from flush(place, name, buf)
+            buf = []
+            if len(m.group(1)) == 2:
+                place, name = m.group(2).strip(), None
+            else:
+                name = m.group(2).strip()
+        else:
+            buf.append(line)
+    yield from flush(place, name, buf)
+
+
 PARSERS = {
     f.__name__: f
     for f in (
@@ -242,5 +356,8 @@ PARSERS = {
         u5_npcs,
         u6_npcs,
         u7_npcs,
+        u6_engine_json,
+        uw_strings,
+        codex_u9,
     )
 }

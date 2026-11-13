@@ -29,6 +29,27 @@ What's in it: 4,058 passages from 18 sources, of which 2,830 mention at least on
 | U8 | per-NPC string dumps (no structure) | 60 books | manual, cluebook, Prima guide, Lost Vale docs | dialogue structure; origin of the dumps and scans |
 | U9, UW1, UW2, SE, MD | **none** | **none** | — | everything |
 
+## Update, 13 Nov 2026
+
+12,642 passages from 23 sources, 5,094 tagged. New since the draft:
+
+- **Game-file extractions**: U6 (all 200 NPCs, replaces the partial Notable Ultima file),
+  Savage Empire, Martian Dreams (`u6_engine_json`) and Underworld I/II (`uw_strings`).
+  Cross-checked against the Codex transcripts: 92% / 85% / 92% of sentences match; the rest
+  are conditional variants and formatting.
+- **Codex transcripts** are converted to Markdown by `src/codex_html.py` (save the page,
+  convert, delete the HTML). U9 is loaded (`codex_u9`). U3, U4 (+ by subject), U5, U6, SE
+  and MD are kept as `Original/*/codex_*.md` cross-checks and are not loaded, to avoid
+  counting the same lines twice.
+- Notable Ultima downloads in `raw/` match `Original/` (only the page header differs).
+- U8 provenance recorded: dialogue from Pentagram tools + English translation; Prima and
+  Lost Vale from GOG. The Prima guide and cluebook are local only (see `.gitignore`).
+- `.github/workflows/pages.yml` publishes `dist/` on every push to `master`.
+- **Not done**: U7 / Serpent Isle usecode. `ucxt.exe` 2.x from the Exult install segfaults
+  while loading its intrinsics table, for both games and every output format.
+- **Next**: tag rates are low where there are no entities yet (U6 24%, SE 16%, MD 9%, UW1
+  21%). Add `lore/entities/u6.toml`, `se.toml`, `md.toml`, `uw.toml`.
+
 ## Rules for adding anything
 
 1. **Every source has a URL or a written origin.** Add `url` (and `origin`) in

@@ -5,3 +5,18 @@ build/
 dist/
 site/data/
 __pycache__/
+
+# Local only (copyrighted books; the build skips them when absent)
+Original/U8/prima.txt
+Original/U8/cluebook.txt
+Wikilinked/u8/prima.md
+Wikilinked/u8/cluebook.md
+
+# Downloaded cache and saved web pages (converted Markdown is what we keep)
+raw/
+Original/**/*.htm
+Original/**/*.html
+Original/**/*_files/
+
+# local python env
+.python-version
