@@ -68,7 +68,8 @@ What's in it: 4,058 passages from 18 sources, of which 2,830 mention at least on
   are not loaded and need re-OCR. Some headings are garbled or letter-spaced. Cluebooks,
   guides, design documents and maps have not been checked or loaded.
 - **Audio**: cassette side 1 is transcribed; the rest is being transcribed into
-  `toOCR/whisper/` with `tools/ocr/run_whisper.py`. No transcript is in the map yet.
+  `toOCR/whisper/` with `tools/ocr/run_whisper.py`. The Battle Vortex Ultima Online shows are
+  left out. No transcript is in the map yet.
 - **Pagan text in git history**: `prima.txt` and `cluebook.txt` were committed in 2024. They
   are removed from the branch tip but remain in the public history.
 - **U8 usecode**: `Original/U8/usecode.json` (u8edit disassembly, local only) could give the
