@@ -89,12 +89,22 @@ def line_chunks(text: str, title: str, lines_per: int = 8) -> Iterator[dict]:
 def prose(text: str, title: str) -> Iterator[dict]:
     """Manuals, cluebooks, guides, design docs (mostly OCR).
 
+    Markdown headings name the section of what follows.
+
     Blank-line paragraphs are reflowed; short ALL-CAPS lines become the section name.
     """
     section = title
     buf = ""
     for block in _blocks(text):
         first = block.splitlines()[0]
+        if block.startswith("#"):  # Markdown heading (from ocr_layout_md.py)
+            if len(buf) > len(section) + 2:  # not just the previous heading on its own
+                yield from (_p(section, c) for c in _split_long(buf))
+                buf = ""
+            section = block.lstrip("# ").strip()
+            # keep the heading in the text so the topic it names gets tagged
+            buf = f"{buf}\n\n{section}" if buf else section
+            continue
         if _is_caps_heading(first) and len(block.splitlines()) <= 2:
             if buf:
                 yield from (_p(section, c) for c in _split_long(buf))

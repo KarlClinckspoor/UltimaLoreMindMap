@@ -75,6 +75,19 @@ What's in it: 4,058 passages from 18 sources, of which 2,830 mention at least on
 - **U8 usecode**: `Original/U8/usecode.json` (u8edit disassembly, local only) could give the
   U8 dialogue its NPC and keyword structure (Phase 1).
 
+## Update, 22 Dec 2026
+
+- **Five more booklets** loaded: Ultimate Adventures (SE), Time Travel and Mysteries of the Red
+  Planet (MD), Memoirs of Cabirus (UW1), A Safe Passage Through Britannia (UW2).
+- **Structured manuals**: `src/ocr_layout_md.py` turns an OCR'd PDF into Markdown using the page
+  layout; the `prose` parser uses its headings as passage titles. The U4 spellbook and the U9
+  manual and spellbook stay as plain text (headings came out as noise). Spell tables are still
+  poor.
+- Where a scan's own text layer mixes columns (Ultimate Adventures), re-OCR it with
+  `ocrmypdf --force-ocr`.
+- Local layout: `toOCR/library/<game>/{pdf,ocr}`; `toOCR/import_manuals.py` rebuilds
+  `Original/*/manuals/` from it.
+
 ## Rules for adding anything
 
 1. **Every source has a URL or a written origin.** Add `url` (and `origin`) in

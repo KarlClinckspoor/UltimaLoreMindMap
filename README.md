@@ -41,10 +41,10 @@ Areas to contribute:
 | Ultima 7-2     | Loaded | Loaded                    | Manual*                                        | Partial         |
 | Ultima 8       | Loaded | Unstructured string dumps | Manual, Lost Vale docs; cluebook, Prima guide* | Partial         |
 | Ultima 9       | —      | Loaded                    | Manual, spellbook*                             | Partial         |
-| Underworld 1   | Loaded | Loaded                    | Manual*                                        | Mostly complete |
-| Underworld 2   | Loaded | Loaded                    | Manual*                                        | Mostly complete |
-| Martian Dreams | —      | Loaded                    | —                                              | Partial         |
-| Savage Empire  | —      | Loaded                    | —                                              | Partial         |
+| Underworld 1   | Loaded | Loaded                    | Manual, Memoirs of Cabirus*                    | Mostly complete |
+| Underworld 2   | Loaded | Loaded                    | Manual, A Safe Passage*                        | Mostly complete |
+| Martian Dreams | —      | Loaded                    | Time Travel, Mysteries of the Red Planet*      | Partial         |
+| Savage Empire  | —      | Loaded                    | Ultimate Adventures manual*                    | Partial         |
 
 \* Local only: copyrighted text that is not committed, so the published map is built without it.
 
