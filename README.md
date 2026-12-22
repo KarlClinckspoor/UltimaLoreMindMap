@@ -39,7 +39,7 @@ Areas to contribute:
 | Ultima 6       | Loaded | All 200 NPCs              | Signs; manual, compendium*                     | Mostly complete |
 | Ultima 7       | Loaded | Loaded                    | Manual*                                        | Partial         |
 | Ultima 7-2     | Loaded | Loaded                    | Manual*                                        | Partial         |
-| Ultima 8       | Loaded | Unstructured string dumps | Manual, Lost Vale docs; cluebook, Prima guide* | Partial         |
+| Ultima 8       | Loaded | From game scripts         | Manual, Lost Vale docs; cluebook, Prima guide* | Partial         |
 | Ultima 9       | —      | Loaded                    | Manual, spellbook*                             | Partial         |
 | Underworld 1   | Loaded | Loaded                    | Manual, Memoirs of Cabirus*                    | Mostly complete |
 | Underworld 2   | Loaded | Loaded                    | Manual, A Safe Passage*                        | Mostly complete |

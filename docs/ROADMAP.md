@@ -91,14 +91,10 @@ What's in it: 4,058 passages from 18 sources, of which 2,830 mention at least on
 Manuals, lore books and booklets are **published**: `Original/*/manuals/` is committed and each
 has a full-text page under `read/`. The U8 cluebook and Prima guide stay local.
 
-**Dialogue gaps** (measured 22 Dec against other transcripts and game dumps in the repo):
-
-- [ ] U8: about 770 of 4,200 lines in `usecode.json` are not loaded (Pyros, Vardion, the daemon
-      scenes, Bane's second script).
-- [ ] U7: about 200 lines shared by trainers, shopkeepers and healers are only in
-      `usecode_dialogue.md`.
-- [ ] U4: Lord British (in `codex_by_subject.md`), the gypsy's questions and the pubs (in
-      `codex_transcript.md`) are not loaded.
+**Dialogue gaps filled** 22 Dec with `src/extra_dialogue_extract.py`: U8 from the script dump
+(replaces the string dumps; adds plaques and graves), U7 shared trainer/merchant lines, U4 Lord
+British, Hawkwind, gypsy and pubs. Still unverified: Serpent Isle, U9 and the Underworlds have no
+second transcript to compare with; U4/U5 shop talk has not been checked.
 
 ## Rules for adding anything
 

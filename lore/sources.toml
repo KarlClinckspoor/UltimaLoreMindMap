@@ -84,6 +84,17 @@ title = "Ultima IV dialogue"
 origin = "Notable Ultima, The Literal Ultima (Underworld Dragon)"
 url = "http://www.notableultima.com/literal/Transcript_U4.html"
 
+[[source]]
+id = "u4-court"
+game = "u4"
+type = "dialogue"
+canon = "primary"
+parser = "speaker_sections"
+path = "Original/U4/lb_gypsy_pubs.md"
+title = "Lord British, Hawkwind, the gypsy and the pubs"
+origin = "The Codex of Ultima Wisdom's Ultima IV transcripts"
+url = "https://wiki.ultimacodex.com/wiki/Ultima_IV_transcript"
+
 # ---------------------------------------------------------------- Ultima V
 [[source]]
 id = "u5-dialogue"
@@ -167,6 +178,17 @@ title = "Ultima VII books"
 origin = "Notable Ultima, The Literal Ultima (Underworld Dragon)"
 url = "http://www.notableultima.com/literal/Books_U7.html"
 
+[[source]]
+id = "u7-shared"
+game = "u7"
+type = "dialogue"
+canon = "primary"
+parser = "speaker_sections"
+path = "Original/U7/shared_lines.md"
+title = "Ultima VII shared lines (trainers, merchants and others)"
+origin = "USECODE from the repo owner's copy, decompiled with Exult's ucxt; only the lines Notable Ultima lacks"
+url = ""
+
 # Serpent Isle had no dialogue source before. Decompiled from the user's GOG copy with Exult's
 # ucxt (see src/ucxt_extract.py); 130 of 183 NPCs are named from Exult's si_npcs.uc, the rest
 # show as "NPC <number>". U7 has the same extraction in Original/U7/usecode_dialogue.md, kept as
@@ -210,10 +232,21 @@ id = "u8-dialogue"
 game = "u8"
 type = "dialogue"
 canon = "primary"
-parser = "line_chunks"
-glob = "Original/U8/dialogue/*.txt"
-title = "Ultima VIII dialogue (per-NPC string dumps)"
-origin = "Extracted from the game files by the repo owner with the Pentagram project's tools and the English translation (not on Notable Ultima). Raw string dumps, one NPC per file."
+parser = "speaker_sections"
+path = "Original/U8/usecode_dialogue.md"
+title = "Ultima VIII dialogue"
+origin = "Script strings from the repo owner's copy of Ultima VIII (u8edit dump of eusecode.flx); '>' marks the player's reply choices. Replaces the per-NPC string dumps in Original/U8/dialogue/."
+url = ""
+
+[[source]]
+id = "u8-writings"
+game = "u8"
+type = "text"
+canon = "primary"
+parser = "lines"
+path = "Original/U8/usecode_signs.md"
+title = "Ultima VIII plaques, graves and writings"
+origin = "Script strings from the repo owner's copy of Ultima VIII (u8edit dump of eusecode.flx)."
 url = ""
 
 [[source]]

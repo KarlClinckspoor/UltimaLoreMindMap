@@ -239,6 +239,21 @@ def _keyword_blocks(name: str, body: str) -> Iterator[dict]:
         yield _p(name, buf, speaker=name, topic=topic)
 
 
+def speaker_sections(text: str, title: str) -> Iterator[dict]:
+    """'## Speaker' sections with one line per string (src/extra_dialogue_extract.py)."""
+    parts = re.split(r"^##\s+(.+)$", text, flags=re.M)
+    for name, body in zip(parts[1::2], parts[2::2]):
+        name = _title(re.sub(r"_(EW|NS)$", "", name.strip()))
+        buf = ""
+        for line in filter(None, (x.strip() for x in body.splitlines())):
+            if buf and len(buf) + len(line) > 600:
+                yield _p(name, buf, speaker=name)
+                buf = ""
+            buf = f"{buf}\n{line}" if buf else line
+        if buf:
+            yield _p(name, buf, speaker=name)
+
+
 # ------------------------------------------------------------ game-file extractions
 def _clean_game_text(t: str, npc: str = "") -> str:
     """Tidy strings from the games' own conversation scripts (U6 engine)."""
@@ -369,5 +384,6 @@ PARSERS = {
         u6_engine_json,
         uw_strings,
         codex_u9,
+        speaker_sections,
     )
 }
