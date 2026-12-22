@@ -21,8 +21,10 @@ from __future__ import annotations
 
 import argparse
 import collections
+import html as html_lib
 import json
 import re
+import shutil
 import sys
 import tomllib
 from pathlib import Path
@@ -99,6 +101,45 @@ def read_passages(sources: list[dict]) -> list[dict]:
                 p["game"] = s["game"]
                 out.append(p)
     return out
+
+
+# --------------------------------------------------------------------------- full text
+def reader_page(s: dict, game: str) -> str:
+    """A whole manual as one readable page (the map only shows passages that name a topic)."""
+    text = (ROOT / s["path"]).read_text(encoding="utf-8", errors="replace").replace("\r\n", "\n")
+    for rx in s.get("strip", []):
+        text = re.sub(rx, "", text)
+    body = []
+    for block in re.split(r"\n\s*\n", text):
+        block = " ".join(block.split())
+        m = re.match(r"(#{2,3}) (.*)", block)
+        if m:
+            body.append(f"<h{len(m[1])}>{html_lib.escape(m[2])}</h{len(m[1])}>")
+        elif block:
+            body.append(f"<p>{html_lib.escape(block)}</p>")
+    title = html_lib.escape(s["title"])
+    source = f' · <a href="{html_lib.escape(s["url"])}">original scan</a>' if s.get("url") else ""
+    return f"""<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title} · Ultima Lore Map</title>
+<style>body{{font:17px/1.6 Georgia,serif;max-width:42em;margin:0 auto;padding:16px;background:#1b1b19;color:#e8e4da}}
+a{{color:#d9b25f}}h1,h2,h3{{line-height:1.25}}h2{{border-bottom:1px solid #555;margin-top:2em}}small{{color:#aaa}}</style>
+<p><a href="../">← Lore map</a></p><h1>{title}</h1>
+<p><small>{html_lib.escape(game)} · text read from a scan by OCR, so expect errors{source}</small></p>
+{chr(10).join(body)}
+</html>
+"""
+
+
+def write_readers(data: dict, sources: list[dict]) -> None:
+    by_id = {s["id"]: s for s in sources}
+    for folder in (SITE / "read", DIST / "read"):
+        shutil.rmtree(folder, ignore_errors=True)
+        folder.mkdir(parents=True)
+        for s in data["sources"]:
+            if s.get("read"):
+                page = reader_page(by_id[s["id"]], data["games"][s["game"]]["name"])
+                (folder / f"{s['id']}.html").write_text(page, encoding="utf-8")
 
 
 # --------------------------------------------------------------------------- tagging
@@ -247,6 +288,7 @@ def build() -> dict:
         "sourceTypes": SOURCE_TYPES,
         "sources": [
             {k: s.get(k) for k in ("id", "game", "type", "canon", "title", "origin", "url")}
+            | {"read": s["type"] == "manual" and (ROOT / s["path"]).exists()}
             for s in sources
         ],
         "entities": [
@@ -291,6 +333,7 @@ def main() -> None:
     inline = payload.replace("</", "<\\/")
     html = html.replace("/*LORE_DATA*/null", inline, 1)
     (DIST / "index.html").write_text(html, encoding="utf-8")
+    write_readers(data, load_sources()[1])
     print(f"wrote site/data/lore.json ({len(payload) // 1024} KB) and dist/index.html")
     if args.serve:
         import functools

@@ -46,7 +46,8 @@ Areas to contribute:
 | Martian Dreams | —      | Loaded                    | Time Travel, Mysteries of the Red Planet*      | Partial         |
 | Savage Empire  | —      | Loaded                    | Ultimate Adventures manual*                    | Partial         |
 
-\* Local only: copyrighted text that is not committed, so the published map is built without it.
+\* Manuals and booklets are published in full. The U8 cluebook and Prima guide are local only,
+so the published map is built without them.
 
 
 * Running the tools to extract some word lists of the files, parsing through the word lists, removing and

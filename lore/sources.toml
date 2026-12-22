@@ -320,8 +320,7 @@ origin = "STRINGS.PAK from the user's copy of Ultima Underworld II, dumped to JS
 url = ""
 
 # ---------------------------------------------------------------- Manuals and lore books
-# OCR of the boxed documentation. LOCAL ONLY (Original/*/manuals/ is gitignored): the build
-# skips them when absent, so the published site does not include them. The Ultima III
+# OCR of the boxed documentation, published in full (decided 22 Dec 2026). The Ultima III
 # spellbooks are left out: the blackletter OCR is unreadable.
 
 [[source]]
@@ -332,7 +331,7 @@ canon = "official"
 parser = "prose"
 path = "Original/U1/manuals/manual.md"
 title = "Ultima I manual"
-origin = "OCR of the PDF in the repo owner's Ultima_123_manuals.zip; download location not recorded yet. LOCAL ONLY."
+origin = "OCR of the PDF in the repo owner's Ultima_123_manuals.zip; download location not recorded yet."
 url = ""
 
 [[source]]
@@ -343,7 +342,7 @@ canon = "official"
 parser = "prose"
 path = "Original/U2/manuals/manual.md"
 title = "Ultima II manual"
-origin = "OCR of the PDF in the repo owner's Ultima_123_manuals.zip; download location not recorded yet. LOCAL ONLY."
+origin = "OCR of the PDF in the repo owner's Ultima_123_manuals.zip; download location not recorded yet."
 url = ""
 
 [[source]]
@@ -354,7 +353,7 @@ canon = "official"
 parser = "prose"
 path = "Original/U3/manuals/manual.md"
 title = "Ultima III manual"
-origin = "OCR of the PDF in the repo owner's Ultima_123_manuals.zip; download location not recorded yet. LOCAL ONLY."
+origin = "OCR of the PDF in the repo owner's Ultima_123_manuals.zip; download location not recorded yet."
 url = ""
 
 [[source]]
@@ -365,7 +364,7 @@ canon = "official"
 parser = "prose"
 path = "Original/U4/manuals/history_of_britannia.md"
 title = "The History of Britannia"
-origin = "OCR of the PDF in the repo owner's ultima_456_lorebooks.zip; download location not recorded yet. LOCAL ONLY."
+origin = "OCR of the PDF in the repo owner's ultima_456_lorebooks.zip; download location not recorded yet."
 url = ""
 
 [[source]]
@@ -376,7 +375,7 @@ canon = "official"
 parser = "prose"
 path = "Original/U4/manuals/manual.md"
 title = "Ultima IV manual"
-origin = "OCR of the PDF in the repo owner's ultima_456_manuals.zip; download location not recorded yet. LOCAL ONLY."
+origin = "OCR of the PDF in the repo owner's ultima_456_manuals.zip; download location not recorded yet."
 url = ""
 
 [[source]]
@@ -388,7 +387,7 @@ parser = "prose"
 path = "Original/U4/manuals/spellbook.txt"
 strip = ['(?m)^\s*-?\s*\d+\s*-?\s*$']
 title = "The Book of Mystic Wisdom (spellbook)"
-origin = "OCR of the PDF in the repo owner's ultimat_456_spellbooks.zip; download location not recorded yet. LOCAL ONLY."
+origin = "OCR of the PDF in the repo owner's ultimat_456_spellbooks.zip; download location not recorded yet."
 url = ""
 
 [[source]]
@@ -399,7 +398,7 @@ canon = "official"
 parser = "prose"
 path = "Original/U5/manuals/book_of_lore.md"
 title = "The Book of Lore"
-origin = "OCR of the PDF in the repo owner's ultima_456_lorebooks.zip; download location not recorded yet. LOCAL ONLY."
+origin = "OCR of the PDF in the repo owner's ultima_456_lorebooks.zip; download location not recorded yet."
 url = ""
 
 [[source]]
@@ -410,7 +409,7 @@ canon = "official"
 parser = "prose"
 path = "Original/U5/manuals/manual.md"
 title = "Ultima V manual"
-origin = "OCR of the PDF in the repo owner's ultima_456_manuals.zip; download location not recorded yet. LOCAL ONLY."
+origin = "OCR of the PDF in the repo owner's ultima_456_manuals.zip; download location not recorded yet."
 url = ""
 
 [[source]]
@@ -421,7 +420,7 @@ canon = "official"
 parser = "prose"
 path = "Original/U5/manuals/spellbook.md"
 title = "Ultima V spellbook"
-origin = "OCR of the PDF in the repo owner's ultimat_456_spellbooks.zip; download location not recorded yet. LOCAL ONLY."
+origin = "OCR of the PDF in the repo owner's ultimat_456_spellbooks.zip; download location not recorded yet."
 url = ""
 
 [[source]]
@@ -432,7 +431,7 @@ canon = "official"
 parser = "prose"
 path = "Original/U6/manuals/compendium.md"
 title = "Compendium"
-origin = "OCR of the PDF in the repo owner's ultima_456_lorebooks.zip; download location not recorded yet. LOCAL ONLY."
+origin = "OCR of the PDF in the repo owner's ultima_456_lorebooks.zip; download location not recorded yet."
 url = ""
 
 [[source]]
@@ -443,7 +442,7 @@ canon = "official"
 parser = "prose"
 path = "Original/U6/manuals/manual.md"
 title = "Ultima VI manual"
-origin = "OCR of the PDF in the repo owner's ultima_456_manuals.zip; download location not recorded yet. LOCAL ONLY."
+origin = "OCR of the PDF in the repo owner's ultima_456_manuals.zip; download location not recorded yet."
 url = ""
 
 [[source]]
@@ -454,7 +453,7 @@ canon = "official"
 parser = "prose"
 path = "Original/U7/manuals/manual.md"
 title = "Ultima VII manual"
-origin = "OCR of the PDF in the repo owner's ultima_7_manuals.zip; download location not recorded yet. LOCAL ONLY."
+origin = "OCR of the PDF in the repo owner's ultima_7_manuals.zip; download location not recorded yet."
 url = ""
 
 [[source]]
@@ -465,7 +464,7 @@ canon = "official"
 parser = "prose"
 path = "Original/U7P2/manuals/manual.md"
 title = "Serpent Isle manual"
-origin = "OCR of the PDF in the repo owner's ultima_7_manuals.zip; download location not recorded yet. LOCAL ONLY."
+origin = "OCR of the PDF in the repo owner's ultima_7_manuals.zip; download location not recorded yet."
 url = ""
 
 [[source]]
@@ -477,7 +476,7 @@ parser = "prose"
 path = "Original/U9/manuals/manual.txt"
 strip = ['(?m)^\s*-?\s*\d+\s*-?\s*$', '(?im)^.{0,8}Journal[se]:?\s*$']
 title = "Ultima IX manual"
-origin = "OCR of the PDF in the repo owner's ultima_ix_manual.zip; download location not recorded yet. LOCAL ONLY."
+origin = "OCR of the PDF in the repo owner's ultima_ix_manual.zip; download location not recorded yet."
 url = ""
 
 [[source]]
@@ -489,7 +488,7 @@ parser = "prose"
 path = "Original/U9/manuals/spellbook.txt"
 strip = ['(?m)^\s*-?\s*\d+\s*-?\s*$', '(?m)^\s*G\d+\s*$']
 title = "Ultima IX spellbook"
-origin = "OCR of the PDF in the repo owner's ultima_ix_spellbook.zip; download location not recorded yet. LOCAL ONLY."
+origin = "OCR of the PDF in the repo owner's ultima_ix_spellbook.zip; download location not recorded yet."
 url = ""
 
 [[source]]
@@ -500,7 +499,7 @@ canon = "official"
 parser = "prose"
 path = "Original/UW1/manuals/manual.md"
 title = "Ultima Underworld manual"
-origin = "OCR of the PDF in the repo owner's Ultima_Underworld_1_2_manual.zip; download location not recorded yet. LOCAL ONLY."
+origin = "OCR of the PDF in the repo owner's Ultima_Underworld_1_2_manual.zip; download location not recorded yet."
 url = ""
 
 [[source]]
@@ -511,7 +510,7 @@ canon = "official"
 parser = "prose"
 path = "Original/UW2/manuals/manual.md"
 title = "Ultima Underworld II manual"
-origin = "OCR of the PDF in the repo owner's Ultima_Underworld_1_2_manual.zip; download location not recorded yet. LOCAL ONLY."
+origin = "OCR of the PDF in the repo owner's Ultima_Underworld_1_2_manual.zip; download location not recorded yet."
 url = ""
 
 [[source]]
@@ -522,7 +521,7 @@ canon = "official"
 parser = "prose"
 path = "Original/SE/manuals/ultimate_adventures.md"
 title = "Ultimate Adventures (manual)"
-origin = "OCR of the Museum of Computer Adventure Game History (mocagh.org) scan. LOCAL ONLY."
+origin = "OCR of the Museum of Computer Adventure Game History (mocagh.org) scan."
 url = "https://mocagh.org/origin/ultimase-manual.pdf"
 
 [[source]]
@@ -533,7 +532,7 @@ canon = "official"
 parser = "prose"
 path = "Original/MD/manuals/time_travel.md"
 title = "Time Travel"
-origin = "OCR of the Museum of Computer Adventure Game History (mocagh.org) scan. LOCAL ONLY."
+origin = "OCR of the Museum of Computer Adventure Game History (mocagh.org) scan."
 url = "https://mocagh.org/origin/ultimamd-timetravel.pdf"
 
 [[source]]
@@ -544,7 +543,7 @@ canon = "official"
 parser = "prose"
 path = "Original/MD/manuals/mysteries.md"
 title = "Mysteries of the Red Planet"
-origin = "OCR of the Museum of Computer Adventure Game History (mocagh.org) scan. LOCAL ONLY."
+origin = "OCR of the Museum of Computer Adventure Game History (mocagh.org) scan."
 url = "https://mocagh.org/origin/ultimamd-mysteries.pdf"
 
 [[source]]
@@ -555,7 +554,7 @@ canon = "official"
 parser = "prose"
 path = "Original/UW1/manuals/memoirs_of_cabirus.md"
 title = "Memoirs of Cabirus"
-origin = "OCR of the PDF in the repo owner's collection; download location not recorded yet. LOCAL ONLY."
+origin = "OCR of the PDF in the repo owner's collection; download location not recorded yet."
 url = ""
 
 [[source]]
@@ -566,5 +565,5 @@ canon = "official"
 parser = "prose"
 path = "Original/UW2/manuals/safe_passage.md"
 title = "A Safe Passage Through Britannia"
-origin = "OCR of the PDF in the repo owner's collection; download location not recorded yet. LOCAL ONLY."
+origin = "OCR of the PDF in the repo owner's collection; download location not recorded yet."
 url = ""

@@ -503,7 +503,8 @@ function card(pi) {
   if (p.tp) parts.push(`topic: ${esc(p.tp)}`);
   if (s.canon !== "primary") parts.push(`<i>${CANON_LABEL[s.canon]}</i>`);
   const link = s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener" title="${esc(s.origin || "")}">source ↗</a>` : `<span class="nourl" title="${esc(s.origin || "")}">source location not recorded</span>`;
-  return `<div class="card"><div class="src">${parts.join(" · ")}${link}</div>
+  const full = s.read ? `<a href="read/${s.id}.html" target="_blank">full text</a> · ` : "";
+  return `<div class="card"><div class="src">${parts.join(" · ")}<span>${full}${link}</span></div>
     <div class="txt clamp">${highlight(p.t, p.e)}</div>
     <div class="pid">${esc(p.id)}</div></div>`;
 }
@@ -553,7 +554,7 @@ document.getElementById("abtn").onclick = () => {
   passages.forEach(p => cnt.set(p.s, (cnt.get(p.s) || 0) + 1));
   document.getElementById("about-body").innerHTML = `<p style="color:var(--text-2)">Every passage links back to the source it was taken from. Fan-written material is marked and hidden by default (Filters → Canon).</p>
     <table><thead><tr><th>Game</th><th>Source</th><th>Kind</th><th>Canon</th><th class="num">Passages</th><th>Origin</th></tr></thead><tbody>` +
-    srcs.map((s, i) => `<tr><td>${esc(D.games[s.game]?.name ?? s.game)}</td><td>${esc(s.title || s.id)}</td><td>${STYPE_LABEL[s.type]}</td><td>${CANON_LABEL[s.canon]}</td><td class="num">${cnt.get(i) || 0}</td><td>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.origin || s.url)}</a>` : `<span style="color:#b07b5a">${esc(s.origin || "not recorded")}</span>`}</td></tr>`).join("") +
+    srcs.map((s, i) => `<tr><td>${esc(D.games[s.game]?.name ?? s.game)}</td><td>${esc(s.title || s.id)}${s.read ? ` · <a href="read/${s.id}.html" target="_blank">read</a>` : ""}</td><td>${STYPE_LABEL[s.type]}</td><td>${CANON_LABEL[s.canon]}</td><td class="num">${cnt.get(i) || 0}</td><td>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.origin || s.url)}</a>` : `<span style="color:#b07b5a">${esc(s.origin || "not recorded")}</span>`}</td></tr>`).join("") +
     `</tbody></table>`;
   about.showModal();
 };

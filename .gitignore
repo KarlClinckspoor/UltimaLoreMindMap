@@ -4,6 +4,7 @@
 build/
 dist/
 site/data/
+site/read/
 __pycache__/
 
 # Local only (copyrighted books; the build skips them when absent)
@@ -25,6 +26,3 @@ tools/
 
 # u8edit disassembly of the whole U8 usecode (14 MB); nothing in the build reads it
 Original/U8/usecode.json
-
-# OCR of manuals and lore books: local only, like the Prima guide above
-Original/*/manuals/
