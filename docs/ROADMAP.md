@@ -58,6 +58,22 @@ What's in it: 4,058 passages from 18 sources, of which 2,830 mention at least on
   merge the same person across games) and add places and concepts the dialogue talks about.
   Codex U6/SE/MD town headings are a ready list of places.
 
+## Update, 21 Dec 2026
+
+- **Manuals and lore books** for U1–U7, Serpent Isle, U9 and UW1/2 are loaded from OCR (17
+  sources), as local-only files in `Original/*/manuals/` (gitignored). The published site does
+  not include them.
+- **OCR quality**: manuals and lore books are 94–99% dictionary words, and spot checks against
+  page images match. The exception is the two U3 spellbooks (blackletter, unreadable), which
+  are not loaded and need re-OCR. Some headings are garbled or letter-spaced. Cluebooks,
+  guides, design documents and maps have not been checked or loaded.
+- **Audio**: cassette side 1 is transcribed; the rest is being transcribed into
+  `toOCR/whisper/` with `tools/ocr/run_whisper.py`. No transcript is in the map yet.
+- **Pagan text in git history**: `prima.txt` and `cluebook.txt` were committed in 2024. They
+  are removed from the branch tip but remain in the public history.
+- **U8 usecode**: `Original/U8/usecode.json` (u8edit disassembly, local only) could give the
+  U8 dialogue its NPC and keyword structure (Phase 1).
+
 ## Rules for adding anything
 
 1. **Every source has a URL or a written origin.** Add `url` (and `origin`) in
@@ -85,14 +101,14 @@ What's in it: 4,058 passages from 18 sources, of which 2,830 mention at least on
 
 - [ ] Write down where these came from: `Original/U8/dialogue/*` (Notable Ultima never posted
       a U8 transcript), `chronicles.txt`, `cluebook.txt`, `prima.txt`, `lostvale.txt`.
-- [ ] Run `python src/fetch_sources.py --only nu-` on your machine (this cloud workspace
+- [x] Run `python src/fetch_sources.py --only nu-` on your machine (this cloud workspace
       can't reach notableultima.com) and diff `raw/notableultima/` against `Original/`. Then
       every Literal Ultima file has byte-level provenance.
 - [ ] Classify the 50-odd `type = "name"` entries in `lore/entities/u8.toml` (they show grey).
 - [ ] Go through `build/candidates.tsv`: frequent capitalised words that no entity covers yet,
       with per-game counts. Top real hits today: Stencil (hero of the Prima guide's story sections),
       Sprellic, Owen, Owings, Hierophant, Chaos. Most of the rest is noise.
-- [ ] Add `lore/entities/u4.toml` … `u7.toml`. Quick start: make every dialogue speaker a
+- [x] Add `lore/entities/u4.toml` … `u7.toml`. Quick start: make every dialogue speaker a
       `character` (the parsers already know who speaks), then curate.
 
 ## Phase 1: complete the in-game text, game by game
@@ -162,4 +178,5 @@ already skips missing files with a warning) and publishing only the map built fr
       side bar via the "Linked with" chips, could also be a URL.
 - [ ] Group or colour by game; timeline strip ordered by game.
 - [ ] Split data per game and lazy-load passages once the corpus passes ~10 MB.
-- [ ] GitHub Pages: a workflow that runs `python src/lore_build.py` and publishes `dist/`.
+- [x] GitHub Pages: a workflow that runs `python src/lore_build.py` and publishes `dist/`.
+      (Pages still has to be enabled in the repo settings.)

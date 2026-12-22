@@ -28,23 +28,25 @@ Areas to contribute:
 * Getting the text content of the games into .md files, and supplying them with tags, not in the files, but
   in the python files specific to each game, in the `src` folder.
 
-| Game           | Books               | Dialogue | Other | Status      |
-|----------------|---------------------|----------|-------|-------------|
-| Akalabeth      | TODO                | TODO     | TODO  | In progress |
-| Ultima 1       | TODO                | TODO     | TODO  | In progress |  
-| Ultima 2       | TODO                | TODO     | TODO  | In progress |  
-| Ultima 3       | TODO                | TODO     | TODO  | In progress |  
-| Ultima 4       | TODO                | TODO     | TODO  | In progress |  
-| Ultima 5       | TODO                | TODO     | TODO  | In progress |  
-| Ultima 6       | TODO                | TODO     | TODO  | In progress |  
-| Ultima 7       | TODO                | TODO     | TODO  | In progress |  
-| Ultima 7-2     | TODO                | TODO     | TODO  | In progress |  
-| Ultima 8       | Wordlist refinement | TODO     | TODO  | In progress |  
-| Ultima 9       | TODO                | TODO     | TODO  | In progress |  
-| Underworld 1   | TODO                | TODO     | TODO  | In progress |  
-| Underworld 2   | TODO                | TODO     | TODO  | In progress |  
-| Martian Dreams | TODO                | TODO     | TODO  | In progress |  
-| Savage Empire  | TODO                | TODO     | TODO  | In progress |  
+| Game           | Books  | Dialogue                  | Other                                          | Status          |
+|----------------|--------|---------------------------|------------------------------------------------|-----------------|
+| Akalabeth      | —      | —                         | —                                              | Not started     |
+| Ultima 1       | —      | —                         | Transcript (1986 remake); manual*              | Partial         |
+| Ultima 2       | —      | —                         | Transcript; manual*                            | Partial         |
+| Ultima 3       | —      | Transcript                | Manual*                                        | Partial         |
+| Ultima 4       | —      | Chatty NPCs               | Manual, History of Britannia, spellbook*       | Partial         |
+| Ultima 5       | —      | Loaded                    | Signs; manual, Book of Lore, spellbook*        | Partial         |
+| Ultima 6       | Loaded | All 200 NPCs              | Signs; manual, compendium*                     | Mostly complete |
+| Ultima 7       | Loaded | Loaded                    | Manual*                                        | Partial         |
+| Ultima 7-2     | Loaded | Loaded                    | Manual*                                        | Partial         |
+| Ultima 8       | Loaded | Unstructured string dumps | Manual, Lost Vale docs; cluebook, Prima guide* | Partial         |
+| Ultima 9       | —      | Loaded                    | Manual, spellbook*                             | Partial         |
+| Underworld 1   | Loaded | Loaded                    | Manual*                                        | Mostly complete |
+| Underworld 2   | Loaded | Loaded                    | Manual*                                        | Mostly complete |
+| Martian Dreams | —      | Loaded                    | —                                              | Partial         |
+| Savage Empire  | —      | Loaded                    | —                                              | Partial         |
+
+\* Local only: copyrighted text that is not committed, so the published map is built without it.
 
 
 * Running the tools to extract some word lists of the files, parsing through the word lists, removing and
