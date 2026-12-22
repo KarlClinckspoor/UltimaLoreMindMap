@@ -318,3 +318,212 @@ path = "Original/UW2/UW2-strings.json"
 title = "Underworld II strings (conversations, books, writings, cutscenes)"
 origin = "STRINGS.PAK from the user's copy of Ultima Underworld II, dumped to JSON by block; menus and item names skipped on parsing"
 url = ""
+
+# ---------------------------------------------------------------- Manuals and lore books
+# OCR of the boxed documentation. LOCAL ONLY (Original/*/manuals/ is gitignored): the build
+# skips them when absent, so the published site does not include them. The Ultima III
+# spellbooks are left out: the blackletter OCR is unreadable.
+
+[[source]]
+id = "u1-manual"
+game = "u1"
+type = "manual"
+canon = "official"
+parser = "prose"
+path = "Original/U1/manuals/manual.txt"
+strip = ['(?m)^\s*-?\s*\d+\s*-?\s*$']
+title = "Ultima I manual"
+origin = "OCR of the PDF in the repo owner's Ultima_123_manuals.zip; download location not recorded yet. LOCAL ONLY."
+url = ""
+
+[[source]]
+id = "u2-manual"
+game = "u2"
+type = "manual"
+canon = "official"
+parser = "prose"
+path = "Original/U2/manuals/manual.txt"
+strip = ['(?m)^\s*-?\s*\d+\s*-?\s*$']
+title = "Ultima II manual"
+origin = "OCR of the PDF in the repo owner's Ultima_123_manuals.zip; download location not recorded yet. LOCAL ONLY."
+url = ""
+
+[[source]]
+id = "u3-manual"
+game = "u3"
+type = "manual"
+canon = "official"
+parser = "prose"
+path = "Original/U3/manuals/manual.txt"
+strip = ['(?m)^\s*-?\s*\d+\s*-?\s*$']
+title = "Ultima III manual"
+origin = "OCR of the PDF in the repo owner's Ultima_123_manuals.zip; download location not recorded yet. LOCAL ONLY."
+url = ""
+
+[[source]]
+id = "u4-history"
+game = "u4"
+type = "manual"
+canon = "official"
+parser = "prose"
+path = "Original/U4/manuals/history_of_britannia.txt"
+strip = ['(?m)^\s*-?\s*\d+\s*-?\s*$']
+title = "The History of Britannia"
+origin = "OCR of the PDF in the repo owner's ultima_456_lorebooks.zip; download location not recorded yet. LOCAL ONLY."
+url = ""
+
+[[source]]
+id = "u4-manual"
+game = "u4"
+type = "manual"
+canon = "official"
+parser = "prose"
+path = "Original/U4/manuals/manual.txt"
+strip = ['(?m)^\s*-?\s*\d+\s*-?\s*$']
+title = "Ultima IV manual"
+origin = "OCR of the PDF in the repo owner's ultima_456_manuals.zip; download location not recorded yet. LOCAL ONLY."
+url = ""
+
+[[source]]
+id = "u4-spellbook"
+game = "u4"
+type = "manual"
+canon = "official"
+parser = "prose"
+path = "Original/U4/manuals/spellbook.txt"
+strip = ['(?m)^\s*-?\s*\d+\s*-?\s*$']
+title = "The Book of Mystic Wisdom (spellbook)"
+origin = "OCR of the PDF in the repo owner's ultimat_456_spellbooks.zip; download location not recorded yet. LOCAL ONLY."
+url = ""
+
+[[source]]
+id = "u5-booklore"
+game = "u5"
+type = "manual"
+canon = "official"
+parser = "prose"
+path = "Original/U5/manuals/book_of_lore.txt"
+strip = ['(?m)^\s*-?\s*\d+\s*-?\s*$', '(?m)^.*(The\s+Book\s+of\s+Lore|Warriors\s+of\s+Destiny)\s*$', '(?m)^\s*Page\s+\d+.*$']
+title = "The Book of Lore"
+origin = "OCR of the PDF in the repo owner's ultima_456_lorebooks.zip; download location not recorded yet. LOCAL ONLY."
+url = ""
+
+[[source]]
+id = "u5-manual"
+game = "u5"
+type = "manual"
+canon = "official"
+parser = "prose"
+path = "Original/U5/manuals/manual.txt"
+strip = ['(?m)^\s*-?\s*\d+\s*-?\s*$']
+title = "Ultima V manual"
+origin = "OCR of the PDF in the repo owner's ultima_456_manuals.zip; download location not recorded yet. LOCAL ONLY."
+url = ""
+
+[[source]]
+id = "u5-spellbook"
+game = "u5"
+type = "manual"
+canon = "official"
+parser = "prose"
+path = "Original/U5/manuals/spellbook.txt"
+strip = ['(?m)^\s*-?\s*\d+\s*-?\s*$']
+title = "Ultima V spellbook"
+origin = "OCR of the PDF in the repo owner's ultimat_456_spellbooks.zip; download location not recorded yet. LOCAL ONLY."
+url = ""
+
+[[source]]
+id = "u6-compendium"
+game = "u6"
+type = "manual"
+canon = "official"
+parser = "prose"
+path = "Original/U6/manuals/compendium.txt"
+strip = ['(?m)^\s*-?\s*\d+\s*-?\s*$']
+title = "Compendium"
+origin = "OCR of the PDF in the repo owner's ultima_456_lorebooks.zip; download location not recorded yet. LOCAL ONLY."
+url = ""
+
+[[source]]
+id = "u6-manual"
+game = "u6"
+type = "manual"
+canon = "official"
+parser = "prose"
+path = "Original/U6/manuals/manual.txt"
+strip = ['(?m)^\s*-?\s*\d+\s*-?\s*$']
+title = "Ultima VI manual"
+origin = "OCR of the PDF in the repo owner's ultima_456_manuals.zip; download location not recorded yet. LOCAL ONLY."
+url = ""
+
+[[source]]
+id = "u7-manual"
+game = "u7"
+type = "manual"
+canon = "official"
+parser = "prose"
+path = "Original/U7/manuals/manual.txt"
+strip = ['(?m)^\s*-?\s*\d+\s*-?\s*$']
+title = "Ultima VII manual"
+origin = "OCR of the PDF in the repo owner's ultima_7_manuals.zip; download location not recorded yet. LOCAL ONLY."
+url = ""
+
+[[source]]
+id = "u7p2-manual"
+game = "u7p2"
+type = "manual"
+canon = "official"
+parser = "prose"
+path = "Original/U7P2/manuals/manual.txt"
+strip = ['(?m)^\s*-?\s*\d+\s*-?\s*$']
+title = "Serpent Isle manual"
+origin = "OCR of the PDF in the repo owner's ultima_7_manuals.zip; download location not recorded yet. LOCAL ONLY."
+url = ""
+
+[[source]]
+id = "u9-manual"
+game = "u9"
+type = "manual"
+canon = "official"
+parser = "prose"
+path = "Original/U9/manuals/manual.txt"
+strip = ['(?m)^\s*-?\s*\d+\s*-?\s*$', '(?im)^.{0,8}Journal[se]:?\s*$']
+title = "Ultima IX manual"
+origin = "OCR of the PDF in the repo owner's ultima_ix_manual.zip; download location not recorded yet. LOCAL ONLY."
+url = ""
+
+[[source]]
+id = "u9-spellbook"
+game = "u9"
+type = "manual"
+canon = "official"
+parser = "prose"
+path = "Original/U9/manuals/spellbook.txt"
+strip = ['(?m)^\s*-?\s*\d+\s*-?\s*$', '(?m)^\s*G\d+\s*$']
+title = "Ultima IX spellbook"
+origin = "OCR of the PDF in the repo owner's ultima_ix_spellbook.zip; download location not recorded yet. LOCAL ONLY."
+url = ""
+
+[[source]]
+id = "uw1-manual"
+game = "uw1"
+type = "manual"
+canon = "official"
+parser = "prose"
+path = "Original/UW1/manuals/manual.txt"
+strip = ['(?m)^\s*-?\s*\d+\s*-?\s*$']
+title = "Ultima Underworld manual"
+origin = "OCR of the PDF in the repo owner's Ultima_Underworld_1_2_manual.zip; download location not recorded yet. LOCAL ONLY."
+url = ""
+
+[[source]]
+id = "uw2-manual"
+game = "uw2"
+type = "manual"
+canon = "official"
+parser = "prose"
+path = "Original/UW2/manuals/manual.txt"
+strip = ['(?m)^\s*-?\s*\d+\s*-?\s*$']
+title = "Ultima Underworld II manual"
+origin = "OCR of the PDF in the repo owner's Ultima_Underworld_1_2_manual.zip; download location not recorded yet. LOCAL ONLY."
+url = ""
