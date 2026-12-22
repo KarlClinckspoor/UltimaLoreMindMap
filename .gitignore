@@ -18,3 +18,10 @@ Original/**/*.htm
 Original/**/*.html
 Original/**/*_files/
 
+
+# Local working material: copyrighted scans, audio and Windows tool binaries
+toOCR/
+tools/
+
+# u8edit disassembly of the whole U8 usecode (14 MB); nothing in the build reads it
+Original/U8/usecode.json
